@@ -3,6 +3,7 @@ type: "scene"
 title: "I AM SÄNRRI"
 aliases:
   - "I Am Sänrri"
+  - "Overcompensate"
   - "WELCOME BACK TO TRENCH"
   - "Welcome Back to Trench"
 arc: "[[Prelude to Fire]]"

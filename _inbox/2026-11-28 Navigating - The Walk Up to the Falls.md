@@ -1,9 +1,12 @@
 ---
 type: "proposal"
 canon: "tentative"
-status: "draft 1, proposal; nothing here is canon until Millie approves the final draft and the Rulings Log records it"
+status: "draft 2, proposal; nothing here is canon until Millie approves the final draft and the Rulings Log records it"
 date: 2026-11-28
 source: "Millie, chat 2026-11-28 (\"Navigating, see the video\"; Tomori, the Cohort, Eri and Yuji get back to the Falls; a Laysrew)"
+aliases:
+  - "Navigating"
+  - "NAVIGATING: The Walk Up to the Falls"
 arc: "[[Prelude to Fire]]"
 language: "en"
 characters:
@@ -29,7 +32,7 @@ tags: [proposal, scene, navigating, laysrew, prelude-to-fire]
 # NAVIGATING: The Walk Up to the Falls
 
 > [!warning] Proposal only
-> This is a draft for Millie. It follows the end of [[I Am Sänrri]] (the dawn flight, the landing in the Whispering Meadow) and adapts the "Navigating" music video, which picks up exactly where the "Overcompensate" video stops. No lyrics are quoted. Song cues are in italics and describe, never quote. Where this note invents something to make the scene work, the list is at the bottom under **What this draft invents**.
+> This is a draft for Millie. It follows the end of [[I Am Sänrri]] (the dawn flight, the landing in the Whispering Meadow) and adapts the "Navigating" music video, which picks up where the "Overcompensate" video stops. No lyrics are quoted. Song cues are in italics and describe, never quote. Where this note invents something to make the scene work, the list is at the bottom under **What this draft invents**.
 
 ---
 
@@ -37,35 +40,35 @@ tags: [proposal, scene, navigating, laysrew, prelude-to-fire]
 
 *(The video begins on the arrival. Three of the clan walk out to meet them.)*
 
-The ikran came down into the Whispering Meadow one after another, and the reeds hummed for each of them and went quiet again. Rahaylo folded both wings and shook the Lake off them. Behind her the ikran that had come out of the Mangkwan country landed badly, the way animals land after a night under riders they do not know.
+The ikran dropped into the Whispering Meadow one after another, beating the fog flat over the shore. The reeds hummed under each pair of wings and went quiet again. Rahaylo folded tight against the damp and shook cold Lake water off her crests. Behind her, the ikran taken out of Mangkwan country came down heavy and off-balance, scrabbling in the mud the way tired mounts land under riders they do not know. Smells of woodsmoke and old ash clung to their hides even after the crossing.
 
-Sänrri stood in the shallows with the water over her ankles and looked at the mist where the Falls were hiding. She had a small crooked smile on her face. She could not remember putting it there.
+Sänrri stood in the shallows with water lapping over her ankles, looking up into the white wall where the Falls hid. Yellow pigment streaked her cheekbones, thinned at the edges by lake spray. A small, crooked smile sat on her mouth, though she could not remember putting it there.
 
-Three people were waiting where the reeds gave way to the trail. They had run down from the Falls in the dark and had arrived at the same moment, which meant they had been racing.
+Three figures waited where the reeds thinned into the forest trail. Their chests were still heaving from the run down in the dark, and they had reached the mud at the exact same second, which meant they had raced the whole way.
 
-Tsa'rawm reached the group first, with a strip of dried fish still in his mouth, and did not slow down. He hit Tsu'lan in the chest with both arms. Tsu'lan caught him, lifted him off the ground, and said, "I am fine, put me down, I am fine," and did not put him down, and did not let go either.
+Tsa'rawm got there first with a strip of dried fish clamped between his teeth and did not brake. He hit Tsu'lan square in the chest with both arms. Tsu'lan caught him, hoisted him clear off the ground, and said, "I am fine, put me down, I am fine," while holding him tighter and making no move to drop him.
 
-Atanvi stopped in front of her sister. She looked Kaymi over from the ear-tufts to the tail, slowly, like a healer reading a wound.
+Atanvi stopped two paces in front of her sister. She looked Kaymi over slowly, ear-tufts to tail, checking for limp or splint the way a healer reads a wound.
 
-"Mother says you did not let go of the Spear," she said.
+"Mother says you did not let go of the Spear," Atanvi said.
 
 "No," Kaymi said.
 
 "Good."
 
-Txewan came to Sänrri and stopped at arm's length with her hands up near her shoulders. "May I?"
+Txewan came up to Sänrri and stopped at arm's length, both hands raised near her collarbones. "May I?"
 
-Sänrri nodded. Txewan folded around her very carefully, as if Sänrri were something she had made and had not yet finished tuning.
+Sänrri nodded. Txewan folded around her with careful, light pressure, as if Sänrri were a stringed gourd she had carved herself and did not want to knock out of tune.
 
-"I said my name twice in the cave," Txewan said into her shoulder. "The first time was too small."
+"I said my name twice in the cave," Txewan murmured into her shoulder. "The first time was too small."
 
 "How was the second time?"
 
 "Loud. A bat left."
 
-Sänrri laughed. It came out cracked, and she held on to Txewan a moment longer than she had meant to.
+Sänrri laughed, the sound scraping dry in her throat, and kept her left hand on Txewan's back a beat longer than she had meant to.
 
-The mist sat low on the Spires, and Atanvi said nobody was flying into them in that. The herders would bring the ikran up when it lifted. They would walk.
+Mist hung low and thick against the Spires, swallowing the cliff faces halfway up. Atanvi squinted at the white ceiling and said nobody was flying into that blind. The herders would bring the ikran up once the wind shifted. They would walk.
 
 ---
 
@@ -73,61 +76,63 @@ The mist sat low on the Spires, and Atanvi said nobody was flying into them in t
 
 *(The song turns inward here. It is a long apology for being late and lost inside one's own head.)*
 
-They climbed in a line, the Cohort in the middle and the Scattered Ashes behind, a little apart, as they had traveled the whole way from the ash country. The trail went up through the forest in pieces. A root. A wet fern against her shin. The cold on her tail where the Lake had soaked it. Sänrri walked inside her own head and let her feet do the climbing, and somewhere on the second slope she bent down and picked up a leaf the size of her palm, rust red along one edge, and put it in the pouch at her hip without deciding to.
+They climbed single file, the Cohort in the middle and the Scattered Ashes trailing twenty paces behind, keeping the same quiet gap they had held since the ash country.
 
-When she tried to remember the last stretch of trail, Kaymi was cut out of it. The root was there, and the fern, and the cold, and no one at her right shoulder, like a weaving with one color pulled out of every row.
+The trail broke into pieces under Sänrri's feet. A slick root. A wet fern dragging cold across her shin. The heavy drip from her tail where the Lake had soaked it. She walked inside her own head and let her legs take the grade. Halfway up the second switchback, she crouched without deciding to, picked up a leaf the size of her palm with a rust-red edge, and tucked it into the woven pouch at her hip.
+
+When she tried to trace the last stretch of climb behind her, Kaymi was missing from it. The root was there, and the fern, and the wet moss, and empty fog at her right shoulder, like a belt with one dyed cord pulled clean out of every row.
 
 That was wrong. Kaymi had walked at her right shoulder since the ridge above the Mangkwan camp.
 
-Sänrri stopped. She turned all the way around.
+Sänrri stopped dead. She turned all the way around.
 
-Kaymi stood ten paces down the trail, the Crimson Spear across her back, her tail low and very still. She had stopped when Sänrri stopped, and she did not come any closer.
+Kaymi stood ten paces down the trail, the Crimson Spear slung across her back, her tail low and still in the ferns. She had halted the instant Sänrri did, and she made no move to close the gap.
 
 "I am here," Kaymi said. "I stayed back. I thought you might want to walk this part yourself."
 
-"I-I could not find you."
+Sänrri swallowed. "I-I could not find you."
 
-"I know." Kaymi did not move. "Look up the trail."
+"I know." Kaymi lifted her chin. "Look up the trail."
 
-Sänrri looked.
+Sänrri turned back.
 
-Where the path bent around a mossed boulder, a very small person stood in the exact middle of it, with a fist closed tight at the end of each arm. She had a gap where one front tooth should be and mud to the knees. Lì'may, who ran at everything, was standing still.
+Where the path bent around a mossed boulder, a very small person stood dead center in the mud. She had clay up to her knees, one hair ornament hanging crooked behind her left ear, and both fists squeezed shut at her sides. Lì'may, who charged at everything, was standing completely still.
 
 "I think I am seeing her," Sänrri said, to nobody.
 
-"You are not," said Kaymi.
+"You are not," Kaymi said.
 
-Lì'may waited until Sänrri was close enough that she did not have to shout. Then she held up the left fist and looked at it, and at Sänrri, and at it again.
+Lì'may waited until Sänrri walked close enough that she did not have to shout. She held up her left fist, looked down at it, looked up at Sänrri, and looked at the fist again.
 
 "You are late," she said.
 
 "I-I am sorry."
 
-"Grandmother said you would come when the white goes up. The white did not go up. So I came down." She considered. "Notä is behind me. Maybe. I ran."
+"Grandmother said you would come when the white goes up. The white did not go up. So I came down." She frowned toward the bend behind her. "Notä is back there. Maybe. I ran."
 
 "You ran," Sänrri agreed.
 
-"I kept the specimens." The fist opened. In the palm lay a flat grey pebble the size of a thumb joint, and it was nearly the twin of the one Sänrri had set down on the far shore. "This one is yours. It is very important. Nobody touched it. Notä touched it and I bit her."
+"I kept the specimens." Lì'may uncurled her fingers. In her muddy palm lay a flat grey river pebble the size of a thumb joint, nearly the twin of the one Sänrri had left on the far shore. "This one is yours. It is very important. Nobody touched it. Notä touched it and I bit her."
 
-Sänrri knelt in the trail, in the mud, without noticing that she had.
+Sänrri dropped to both knees in the wet mud without noticing she had moved.
 
-"Sa'nu," said Lì'may. "Up."
+"Sa'nu," Lì'may said. "Up."
 
 "Yes."
 
 "Up. UP."
 
-She lifted her. Lì'may locked both arms around her neck, and her gap-toothed mouth landed against Sänrri's collarbone, and for a breath it was not clear to either of them whether it was going to be a kiss or a bite. It was a kiss. Then the dots along Sänrri's cheekbones, which had stayed dark since the ash country, came up one at a time from jaw to temple, a pale blue-green, the color the mist takes at first light.
+Sänrri scooped her up. Lì'may locked both arms around her neck and pressed her mouth hard against Sänrri's collarbone. For half a second neither of them seemed certain whether it would be a kiss or a bite. It was a kiss. Along Sänrri's cheekbones, the bioluminescent dots that had stayed dark since the ash country came alight one by one from jaw to temple, a pale blue-green like mist at first light.
 
-Kaymi came up beside them. Lì'may studied her from the safety of Sänrri's hip for a long moment. Then she leaned out, took Kaymi's forearm in both hands, and bit down hard.
+Kaymi stepped up beside them. From the high ground of Sänrri's hip, Lì'may studied her for a long, unblinking second. Then she leaned out, seized Kaymi's forearm in both muddy hands, and bit down hard.
 
-Kaymi did not pull away. She looked at the small head, the gap tooth, the wet fierce eyes.
+Kaymi did not flinch or pull her arm back. She looked down at the small head, the crooked hair ornament, the wet fierce eyes.
 
-"That is fair," she said.
+"That is fair," Kaymi said.
 
-Lì'may let go and gave the arm a pat, as if it had been a very good arm.
+Lì'may let go and gave the arm two solemn pats, as if it had been a very good arm.
 
-Sänrri closed her hand around the pebble. It was warm from being held. She carried her daughter up the rest of the trail, and she did not remember it afterwards, and this time that did not frighten her. Someone was talking in her ear the whole way, about biting, and about a bird that had been rude to her, and about how a very strong warrior does not need to be told where the ladder is.
+Sänrri closed her left hand around the pebble. It was warm from Lì'may's fist. She carried her daughter up the rest of the trail, and afterward she could not remember a single bend of it, and this time the blank did not frighten her. A small voice talked straight into her ear the whole climb, about biting, and about a bird that had been rude to her, and about how the strongest warrior on Pandora does not need anyone to point out where the ladder is.
 
 ---
 
@@ -135,39 +140,39 @@ Sänrri closed her hand around the pebble. It was warm from being held. She carr
 
 *(The video shows Banditos closing in on the field from every side. Here it is the whole clan, on every platform.)*
 
-At the last bend the mist lifted all at once.
+At the final bend, the mist broke all at once.
 
-It does that perhaps three times a year, and the elders say Eywa does it on purpose, for one child, on one morning. Nobody on the platforms could say for which child this time. The Falls stood open under the morning from the roar of the water to the highest woodshaped bridge, and every face on the platforms turned toward the trail.
+It clears like that maybe three mornings a year, and the elders say Eywa opens the sky for one child on one morning, though nobody on the ledges could have named which child today. The Falls stood open from the white roar of the water to the highest woodshaped bridge, and far below, through the tear in the fog, a silver strip of the Lake caught the sun. Along every tier, faces turned toward the trail, yellow bands bright against the dark wood.
 
-Rängay came up behind Sänrri with her back straight and her jaw tight, as she had walked the whole way. At Kaymi she stopped and took in the Spear on Kaymi's back, the bite on Kaymi's arm, the yellow lines on Sänrri's face gone patchy with the Lake. Rängay said nothing. One slow nod, and she went on past, and the ear-tuft on her left side went up a finger's width and stayed there.
+Rängay came up behind Sänrri with her spine rigid and her jaw locked, the same posture she had carried out of the ash country. Beside Kaymi she paused. Her eyes moved over the Crimson Spear across Kaymi's back, the neat ring of tooth marks on Kaymi's forearm, the patchy yellow on Sänrri's face. Rängay spoke no word. She gave one slow nod and walked on, and her left ear-tuft ticked up a finger's width and stayed there.
 
-Lawarey stood at the rail of the lowest platform with a stone in each hand, counting under her breath, lips moving. The whole line did not interest her. Two people did. She found both, and began again from the start to make sure.
+At the rail of the lowest platform, Lawarey stood holding a stone in each hand, lips moving as she counted under her breath. She skipped right past the rest of the line. She was looking for two people. She found both, then started her count over from the beginning to be sure.
 
-Pxayu had seen her. Pxayu's ears went flat before she could stop them, and she did not move toward the rail. It was Apayì who put a hand between her shoulder blades and held it there.
+Pxayu saw her first. Pxayu's ear-tufts flattened tight against her skull, and her feet rooted to the mud below the steps. Apayì slid her palm flat between Pxayu's shoulder blades and kept it there.
 
-"She is looking," Apayì said. "I see that you are afraid. I am still here."
+"She is looking," Apayì said quietly. "I see that you are afraid. I am still here."
 
-At the foot of the steps Lawarey finished counting. She looked at her mothers. She turned her back on them, folded her arms, and pointed her nose at the sky.
+At the foot of the stairs, Lawarey finished counting. She looked straight at her mothers. Then she spun on her heel, crossed her arms over her chest, and pointed her nose at the upper bridge.
 
 "Hmph," she said.
 
-Pxayu made a sound like something tearing.
+A sharp, tearing sound broke out of Pxayu's throat.
 
-"She is angry," Apayì said. "That is the other thing. She is angry, not leaving."
+"She is angry," Apayì said, pressing her hand firmer against Pxayu's back. "Look at her tail. She is staying."
 
-They stood there. Lawarey's tail, at the back, had come around against her will and was wrapped twice around her own ankle. A few minutes later, without turning, she held out her left hand behind her with a smooth brown stone lying in it, and Pxayu took it, and neither of them said what it meant.
+Behind Lawarey's knees, her tail had curled twice around her own ankle against her will. Three heartbeats later, without turning her head, she reached her left hand back with a smooth brown stone resting in the palm. Pxayu stepped forward and closed her fingers over it, and neither of them said aloud what that stone meant.
 
-Mawpay did not cross the platform. She stood beside a row of water gourds with her hands behind her back, as straight as her mother.
+Mawpay stood straight as her mother beside a neat row of water gourds, both hands clasped behind her back.
 
-"I made water for the cave," she said, to the line in general. "You are early. It is the wrong temperature."
+"I brought water for the cave," she announced to the line at large. "You are early. It is the wrong temperature."
 
-Txafwe knelt and took her face in both hands. His voice would not hold, so he did not use it.
+Txafwe knelt in front of her and framed her face in both hands. His throat worked, and no sound came, so he stopped trying.
 
-"People are looking," said Mawpay.
+"People are looking," Mawpay said.
 
 "Yes," Txafwe said.
 
-He did not let go. Mawpay endured it with great dignity.
+He did not move his hands. Mawpay endured it with rigid dignity.
 
 ---
 
@@ -175,41 +180,41 @@ He did not let go. Mawpay endured it with great dignity.
 
 *(The song is almost over. The video shows no dance, but its last shot is the sky and everyone coming.)*
 
-Somewhere above, a hand drum was struck once, flat and dry.
+High on the third tier, a hand drum sounded once, flat and dry.
 
-Txafwe's head came up. All of the color went out of his marks. The last drums he had heard belonged to people who had bent the sacred rhythms until they screamed, and he had spent months learning to listen for the exact moment they went wrong.
+Txafwe's head snapped up. Every mark along his brow and cheekbones winked out. The last drums he had heard belonged to people who bent sacred rhythms until they screamed, and he had spent months listening for the exact beat where a song went rotten.
 
-Nìla sat on the platform above with a drum between her knees and her chin lifted. She was thirteen and had been trying to look as though she had not been waiting.
+Nìla sat cross-legged on the platform above with a hand drum wedged between her knees and her chin angled up. She was thirteen and doing her best to look as though she had not been sitting there since dawn.
 
-"It is the regular one," she told her father, loud enough to carry down the steps. "I checked."
+"It is the regular one," she called down to her father, loud enough to clear the waterfall. "I checked."
 
-She struck it again, and Txafwe let the breath out of him, and the beat went on, plain and unbothered, an ordinary beat a daughter had taught herself.
+She struck the hide again. Txafwe's shoulders dropped, his ear-tufts unpinned, and his fingers loosened on Mawpay's cheeks. Above them, the beat rolled on, plain and unhurried, an ordinary rhythm a daughter had practiced by herself.
 
-A bone flute came in, thin and ragged and happy. Others followed. A second drum joined Nìla's, then a third.
+A bone flute slid in over the drum, thin and ragged and bright. Another answered from the far bridge. A second drum joined Nìla's, then a third.
 
-Pamyaw stood at the foot of the steps with her empty hands at her sides. The Mangkwan had taken her instruments the first week. Nìla leaned over the rail and dropped a flute into them without comment. Pamyaw turned it over. She put it to her mouth, played a single note, and frowned at it.
+At the foot of the steps, Pamyaw stood with her empty hands hanging at her sides. The Mangkwan had taken her instruments on the first week. Nìla leaned over the rail and dropped a carved flute straight into Pamyaw's palms without a word. Pamyaw turned the bone over once, put it to her mouth, blew a single clean note, and frowned at it.
 
-"This is interesting," she said, and played another.
+"This is interesting," she said, and blew another.
 
-Then the platforms went loose.
+Then the platforms broke loose.
 
-There are no steps in the laysrew, and no one to lead it. The clan came off the planks and into the open space under the highest bridge, jumping, spinning, slamming into each other and bouncing off, shouting. Tsa'rawm lowered a shoulder and put Tsu'lan into the middle of it before he could object. Tsu'lan went down, came up laughing, and for the first time since the Mangkwan ridge he did not look at the tree line before he looked at anyone else. The children had their own ring to one side, with a wall of grown-ups standing around it to catch whatever flew out. Lì'may went into it like a thrown rock.
+There are no steps in the laysrew and nobody to lead it. The clan poured off the planks into the open flat beneath the highest bridge, leaping, spinning, slamming shoulder to shoulder and bouncing back out, shouting over the water. Tsa'rawm dropped a shoulder and shoved Tsu'lan straight into the middle before he could brace. Tsu'lan went down in the dirt, came up laughing, and for the first time since the Mangkwan ridge he looked at the faces around him before checking the tree line. To one side, the children claimed their own ring with a circle of grown-ups standing guard to catch whoever flew out. Lì'may launched into it like a thrown stone.
 
-On the lowest platform the tsahìk sat on a woven mat with both hands in a bowl of cool water and her eyes half shut. 'Ipxerey lifted one wet finger toward Sänrri.
+On the lowest platform, 'Ipxerey sat on a woven mat with both hands submerged in a bowl of cold water and her eyes half closed. She lifted one wet finger toward Sänrri.
 
-"You borrowed me," she said. "I would like to be borrowed less."
+"You borrowed me," the tsahìk said. "I would like to be borrowed less."
 
 "I-I will ask first."
 
-"You did ask." The finger came down. "Ask less loudly."
+"You did ask." The finger dropped back into the bowl. "Ask less loudly."
 
-Sänrri stood at the edge of the platform with the pebble in her left hand and the leaf in her pouch. The noise pressed on her ear-tufts until they lay flat against her skull. She did not go in. Few stay still when the drums begin, and she was one of the few.
+Sänrri stood at the edge of the planks with Lì'may's pebble warm in her left palm and the red-edged leaf tucked at her hip. Under the crash of drums and shouting, her ear-tufts pressed flat against her skull. She stayed out of the ring. Few stay still when the drums start, and she was one of the few.
 
-Kaymi came and stood beside her. She did not take her hand. She did not say that Sänrri did not have to, because both of them knew.
+Kaymi stepped up to her left side. She left Sänrri's hand alone, and she did not tell her she could stay out, because both of them already knew.
 
-Sänrri's left foot was already moving against the planks, half a beat behind the drums. Kaymi looked at it, and set her own foot down, and kept the same count.
+Sänrri's left foot was already tapping against the wood, half a beat behind the drums. Kaymi glanced down at it, set her own foot to the planks, and matched the count.
 
-Back at the last bend of the trail, the Scattered Ashes stood together in the shadow of the first platform. Syayvi had a hand on her stomach. Nobody went down to them, and nobody told them to leave.
+Down at the final bend of the trail, the Scattered Ashes stood together in the cool shadow under the lowest platform. Syayvi rested her left hand over her stomach. Nobody went down to meet them, and nobody told them to leave.
 
 ---
 
@@ -223,11 +228,11 @@ Everything below was made up to make the scene work. Each item is a proposal and
 - **Kaymi falling back ten paces on purpose.** Canon says only that she stayed beside Sänrri.
 - **Lì'may escaping to the trail** and the pebble. The vault ends the previous scene with Sänrri leaving a flat grey pebble on the far shore, so this one is a different, similar pebble. Notä is an original character by @lindholm_lizzie and the credit stays attached.
 - **The leaf in Sänrri's pouch.** She collects natural specimens, and she is a collector in the vault. A pouch is invented.
-- **Lawarey's stone** is a ruling by her own rule (the stones are her rulings, meaning known only to her). What this one means is left open.
+- **Lawarey's stone** is a ruling by her own rule (the stones are her comfort objects and silent language, meaning known only to her). What this one means is left open.
 - **Txafwe's flinch at the first drum.** The vault says the Mangkwan twisted sacred rhythms and that he is a rhythm-keeper. This applies it.
 - **Pamyaw's flute.** The vault says she lost her instruments in captivity and that her flute-work is flawless.
 - **'Ipxerey's hands in the water.** A small payoff from the cave scene, where she carried Sänrri's voice and fell.
-- **The mist lifting.** The Lake note says a lifting mist on a significant day reads as auspicious. Nobody here names the child.
+- **The mist lifting.** The Lake note says a mist that lifts on a significant day is read as auspicious. Nobody here names the child.
 - **The Scattered Ashes at the last bend.** How the clan receives the exiles is an open question. This draft only has them listen from a distance, and no one speaks to them.
 - **The laysrew is held at once, on arrival.** The vault says the dance happens at bonding ceremonies, victory feasts and after long mourning. A homecoming is not on that list, so Millie should decide if it counts.
 
