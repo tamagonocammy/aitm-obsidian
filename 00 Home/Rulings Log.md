@@ -302,6 +302,12 @@ Millie's ruling in the project thread: the Three Laws of Eywa (the Na'vi Way) ar
 
 - **"Bandito" (Twenty One Pilots) is confirmed as the main theme of the [[Astikasya]] clan.** Millie approved it in chat on 2026-11-28. Source note: `_inbox/2026-11-28 Bandito as Astikasya Theme.md`. Added to the Songs line under "Twenty One Pilots overlay".
 
+## Ruled on 2026-11-29: ikran colors
+
+- **Eykran, Tsa'rawm's ikran, is orange.** Millie's reason: a nod to Pochita, the orange chainsaw devil dog of *Chainsaw Man*. See [[Tsa'rawm]].
+- **Towa, Sänrri's ikran, is blue.** Millie's wording: "literally Trash the Dragon." Sänrri's note is not edited yet.
+- No other ikran has a ruled color. The rest are being workshopped; nothing is canon until Millie rules.
+
 ## Standing rules
 
 See [[Canon Rules]]. Above all: nothing is invented. If the files do not say it and Millie has not ruled it, it is an open question.
