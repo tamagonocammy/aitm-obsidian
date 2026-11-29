@@ -52,6 +52,8 @@ At dawn Sänrri wakes under the roots, and Kaymi is still awake beside her with 
 
 The Overcompensate note has Sänrri return to the Falls changed and tell the clan about Tunskxe and Yoko'fya. The clan takes it as a good omen, since Toruk Makto only rise in times of great sorrow, and two of them chose to speak to the clan's tsakarem. *(Era: Overcompensate)*
 
+After the landing in the Whispering Meadow, the scene [[Navigating]] follows the walk up to the Falls: three greeters at the reeds, a trail where Sänrri loses the stretch of memory beside Kaymi, the clan's platforms, and a free dance on arrival. *(Era: Overcompensate)*
+
 Sänrri teaches the lesson to the Nine first and then to the whole clan before the Siege, so they are ready for what is coming. [[Tìmeyo]] and Kerevi share one system, which makes their will stronger because they already live the inner fight every day. Kerevi knows the Mangkwan technique but would never use it on clanmates, because of [[Syayvi]]. *(Era: Clancy)*
 
 The arc ends with the clan leaving to fight beside Jake Sully, weeks before the Siege. Those left behind are 'Ipxerey, [[Nika]] and [[Earth House]], Tsu'lan, Syayvi and the Scattered Ashes, the elders and the children. *(Era: Clancy; Siege note: Before the Siege)*
