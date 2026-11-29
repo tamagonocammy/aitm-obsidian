@@ -42,7 +42,7 @@ aliases:
 - Tìmeyo and Kerevi are a DID system and share one note. 'Awll took Nì'syu's name and knows who she is. Txewì is a nickname for Txewan.
 - When a character has two profiles, the long Master List version is the profile.
 - The nine arcs, in order: [[A Torchlight]], [[The Great Games]], [[The Thanator and the Slinger]], [[Scattered Ashes, Burning Hearts]] (a flashback arc), [[The Reckoning]], [[Ambition and Hope — The Ones Who Know All]] (working title), [[Prelude to Fire]], [[Siege of the Falls]], [[The Wild Hunt]].
-- [[Welcome Back to Trench]] is Overcompensate and belongs to Prelude to Fire. [[The Great Games Legacy]] belongs to The Great Games. [[Kava with the Nine]] and [[The Night the Warriors Lost Their Dignity]] are side stories.
+- [[I Am Sänrri]] is Overcompensate and belongs to Prelude to Fire. [[The Great Games Legacy]] belongs to The Great Games. [[Kava with the Nine]] and [[The Night the Warriors Lost Their Dignity]] are side stories.
 - Ivan is dead; the two Spears against him were Rewon and Tsu'ong. Till is dead, killed by Tsa'rawm and Ketxe with the AMP suit chainsaw Tsa'rawm stole and made his own (ceramic, non-magnetic).
 - Mizi: burned, blinded by shrapnel and fallen from a cliff, all canon. She lives, almost a ghost.
 - Siege: casualties are heavy but not among named characters; whether a main character dies is undecided. The Occupation lasts days to weeks. The fighting lasts two to four hours over the Lake, maybe more inside. Chuchu's moment is outside the Falls.
@@ -301,6 +301,14 @@ Millie's ruling in the project thread: the Three Laws of Eywa (the Na'vi Way) ar
 ## Ruled on 2026-11-28: the Astikasya theme
 
 - **"Bandito" (Twenty One Pilots) is confirmed as the main theme of the [[Astikasya]] clan.** Millie approved it in chat on 2026-11-28. Source note: `_inbox/2026-11-28 Bandito as Astikasya Theme.md`. Added to the Songs line under "Twenty One Pilots overlay".
+
+## Ruled on 2026-11-28: Ketxe's three selves
+
+- **Ketxe has three selves**, after a fan chart Millie shared that splits Reze into Jane, Reze and Bomb. **Rina'** (seed) is the real, honest, cynical one who still wants connection and a normal life. **Lrrtok** (smile) is the gentle face people see first. **Pxorna'** (episoth, the exploding seed) is the self made for war under Varang. All three are [[Ketxe]]; the chart names stay out of the story.
+- The names are Reykunyu words, checked live on 2026-11-28. Reykunyu itself gives *pxorna'* the etymology *pxor* (explode) plus *rina'* (seed).
+- **The names are canon but personal:** only Ketxe and [[Tsu'ong]] know them. [[Sänrri]] and the clan never hear them.
+- **Varang's control over Ketxe was forced tsaheylu.** She already knows it from the inside, so she is among the first to receive Sänrri's teaching on resisting and mastering it.
+- Everything else in the source note (the Siege beats, the twins, Notä) stays a proposal. Source note: `_inbox/2026-11-28 Ketxe's Three Selves.md`.
 
 ## Standing rules
 

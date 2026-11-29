@@ -81,7 +81,7 @@ Carried over from the end of the Story Timeline, word for word.
 ## Scene placement
 
 - [x] **Ruled 2026-11-12:** [[Kava with the Nine]] and [[The Night the Warriors Lost Their Dignity]] are side stories, offshoots like filler episodes in an anime. They carry `kind: side story` and need no era. [[The Great Games Legacy]] was first ruled a side story, then moved into the arc [[The Great Games]].
-- [x] **Ruled 2026-11-12:** [[Welcome Back to Trench]] is Overcompensate. It sits in [[Overcompensate — The Homecoming]], in the arc [[Prelude to Fire]].
+- [x] **Ruled 2026-11-12:** [[I Am Sänrri]] is Overcompensate. It sits in [[Overcompensate — The Homecoming]], in the arc [[Prelude to Fire]].
 - [x] **Ruled 2026-11-12:** [[Scattered Ashes, Burning Hearts]] is a flashback arc, so the twins' exile stays in the Prologue chronologically.
 - [ ] **'Awll and the exile.** Your summary of arc 4 has 'Awll going into exile with Syayvi and Tìmeyo. The Timeline's Prologue names only the twins. Which is right, or did 'Awll join them later?
 <!-- story:end -->

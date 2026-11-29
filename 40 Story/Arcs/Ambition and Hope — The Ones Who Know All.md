@@ -118,7 +118,7 @@ From Millie's canon integration brief of 2026-11-12. These lines are confirmed c
 ## Still open
 
 - [x] Conflict on the lesson's wording: the Era note says Tunskxe teaches "will" and Yoko'fya teaches hope, while the Rulings Log says the lesson recovers "ambition" and "hope." This synopsis follows the Rulings Log, and the Era line still says "will." **Ruled 2026-11-12:** no conflict; will is the force, ambition and hope are its projection.
-- [ ] Conflict on Overcompensate: the spine ruling makes Sänrri's return to the Falls Overcompensate, while the 2026-11-11/12 ruling makes Welcome Back to Trench Overcompensate and places it in Prelude to Fire.
+- [ ] Conflict on Overcompensate: the spine ruling makes Sänrri's return to the Falls Overcompensate, while the 2026-11-11/12 ruling makes I Am Sänrri Overcompensate and places it in Prelude to Fire.
 - [ ] Where the place is that lets Sänrri reach Eywa.
 - [ ] How Roneyu helps Sänrri. The Era note says "perhaps" and gives no method.
 - [ ] Whether Roneyu's escape is the same night as their help, as the Era note says, since the profile does not date their escape.

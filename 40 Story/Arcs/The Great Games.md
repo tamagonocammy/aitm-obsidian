@@ -52,7 +52,7 @@ Sänrri trains as tsakarem under 'Ipxerey. The character notes later call her 'I
 
 The Rulings Log says The Great Games Legacy belongs to this arc. It also places The Great Games second in the nine arcs, after A Torchlight. *(Rulings Log)*
 
-The Rulings Log also places Overcompensate outside this arc. Welcome Back to Trench is the Overcompensate scene, and it belongs to Prelude to Fire. *(Rulings Log)*
+The Rulings Log also places Overcompensate outside this arc. I Am Sänrri is the Overcompensate scene, and it belongs to Prelude to Fire. *(Rulings Log)*
 
 ## Who is in it
 
