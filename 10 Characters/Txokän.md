@@ -40,6 +40,11 @@ He is not lazy. He only appears lazy because his sense of energy conservation is
 
 He watches out for Teysaw in the specific way of someone who would never describe themselves as watching out for anyone. He notices when she has been carrying something too long. He does not ask her about it directly. He appears next to her with food and stays there until the silence shifts to something lighter. Teysaw does not acknowledge this pattern. Neither does he. This is a functional system.
 
+## Relvä
+
+> [!info] Ruled on 2026-11-29
+> Relvä is **white**. Soul's white hair. No markings, temperament or bond details are ruled yet (see [[Rulings Log]], "Ruled on 2026-11-29: ikran colors").
+
 ## Appears in
 
 ```base

@@ -28,6 +28,11 @@ canon: "confirmed"
 
 **Personality:** Firm, stoic and determined, with a strong sense of duty and justice. Kayan is a natural leader who guides his family with wisdom and determination, though his cold exterior masks a deeply emotional and caring nature. His imposing presence and calm voice have the power to appease conflicts with just a few words, though he can be blunt to the point of rudeness when dealing with those who don't take their responsibilities seriously. Despite his serious exterior, he has a profound love for his family and clan, expressed through small gestures of protection and unwavering loyalty to those he considers his own. His tendency to get attached to others easily makes him fiercely protective, hating to see people get hurt, especially those under his care. As Eyfuwen's right hand and the clan's *mowarsiyu* (advisor to the Olo’eyktan), he takes his role with absolute seriousness, believing that leadership requires sacrifice and constant vigilance. His relationship with his adopted siblings Tsa'rawm, Lamaytxa, and Sänume reveals his capacity for deep familial bonds, while his relationship with Txolaw provides the perfect balance between his driven nature and his mate's peaceful approach to life. Though he maintains professional distance during clan duties, those closest to him know he would give everything to protect his family, even at the cost of his own well-being. He was initially considered to bear the weight of the Balanced Spear, but he relinquished the honor due to him finding someone more worthy: his sister-in-law Rewon.
 
+## Tswalay
+
+> [!info] Ruled on 2026-11-29
+> Tswalay is **charcoal black**. Aki's black suit. No markings, temperament or bond details are ruled yet (see [[Rulings Log]], "Ruled on 2026-11-29: ikran colors").
+
 ## Relationships
 
 - **Blood siblings (chosen family):** [[Tsa'rawm]], [[Lamaytxa]], [[Sänume]]

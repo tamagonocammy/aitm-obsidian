@@ -40,6 +40,11 @@ What she is learning, at this particular age, in this particular season of her l
 
 At Sheltering Falls she found Txewan. Or Txewan found her. The exact sequence is unclear because it happened in the way quiet things happen: without announcement. They were simply near each other and then they were near each other in a way that mattered. Two people who have learned to make themselves smaller than they are, recognizing the shape of it in someone else. Sìltsyu did not try to fix Txewan. Txewan did not try to fix Sìltsyu. They sat together in the place where the mist rises and both of them, for a little while, put down something they had been carrying. This is among the more significant things that happened during the Troupe's visit, and neither of them said a word about it to anyone else.
 
+## Nawra
+
+> [!info] Ruled on 2026-11-29
+> Nawra is **soft black with silver edging**. Tsubaki's dark hair; silver for her blades. No markings, temperament or bond details are ruled yet (see [[Rulings Log]], "Ruled on 2026-11-29: ikran colors").
+
 ## Appears in
 
 ```base

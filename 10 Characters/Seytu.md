@@ -55,6 +55,11 @@ He performs with two instruments simultaneously: a specific technique he develop
 >
 > He performs with two instruments simultaneously: a specific technique he developed from Anurai bone-drumming tradition combined with a stringed complement, the symmetry of two instruments played in balance a reflection of everything he believes about how things should be. When it is working correctly, it is one of the most technically precise things the Troupe does. When it is not working correctly, the audience can tell because Seytu goes very still in the middle of a piece, recalibrates, and continues. He has never, publicly, failed to recalibrate.
 
+## Kxì've
+
+> [!info] Ruled on 2026-11-29
+> Kxì've is **black with three white stripes**. Kid's hair. No markings, temperament or bond details are ruled yet (see [[Rulings Log]], "Ruled on 2026-11-29: ikran colors").
+
 ## Appears in
 
 ```base

@@ -43,6 +43,11 @@ At Sheltering Falls, Kxayì looked at Pakì within approximately four minutes of
 
 She is younger than Yezì by enough that the distance matters and close enough that it does not divide them. Yezì has always been her gravity. Pakì has always been Yezì's reminder that gravity is not the only force worth understanding. They are a system. They are not a simple one.
 
+## Tsyeri
+
+> [!info] Ruled on 2026-11-29
+> Tsyeri is **sunny gold**. Patty and Liz are sisters, so their ikran are a matched pair. No markings, temperament or bond details are ruled yet (see [[Rulings Log]], "Ruled on 2026-11-29: ikran colors").
+
 ## Appears in
 
 ```base

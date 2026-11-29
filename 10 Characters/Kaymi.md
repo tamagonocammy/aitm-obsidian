@@ -57,6 +57,11 @@ The Crimson Spear she carries is not a comfortable weight. It is exactly the rig
 > [!quote]- Earlier version — AITM_02_Samaya_Family_Profiles
 > **Personality:** Brave and fierce warrior with unmatched vigilance over those she protects. As *eyktanay* (olo'eyktan-in-waiting), Kaymi balances clan leadership responsibilities with her protective nature, often shadowing her family from hidden vantage points throughout Sheltering Falls. Her bond with her ikran, Rahaylo, is legendary, enabling aerial maneuvers that make even experienced hunters marvel. With her sister Atanvi, she maintains a silent, supportive presence, respecting her transition while leaving small tokens of shared history. Her relationship with Sänrri represents a perfect balance - the analytical former scientist complementing Kaymi's instinctive approach to Pandora's challenges. As an aunt, she trains Rawìl with stern perfectionism while secretly supporting Notä's inventive spirit, testing her creations on actual hunts. The adoption of Lì'may revealed her gentler side - the fierce warrior who once tracked palulukan solo now crafts elaborate tales of "The Strongest Warrior on Pandora" for her daughter's ears alone. Since the Scattered Ashes' arrival, Kaymi established careful surveillance of the exiles, particularly Syayvi, whom she both respects and considers a potential threat. This vigilance has softened only with the news of Syayvi's pregnancy. As she prepares for eventual leadership, Kaymi has begun balancing her protective instincts with a broader vision for the clan's future, gradually transforming from individual protector to guardian of the Astikasya's unique balance of tradition and innovation. As *eyktanay*, she currently serves as the **Brazen** among the Nine Spears, she leads the elite warrior cadre that protects the Astikasya, wielding the **Crimson Spear** as both symbol and weapon of her commitment to defend their gentle kingdom.
 
+## Rahaylo
+
+> [!info] Ruled on 2026-11-29
+> Rahaylo is **white with blue, red and yellow accents and green sensor-glow**. Millie: Samaya ikran take the colors of their original mecha. Rahaylo follows the Gundam Aerial Rebuild. No markings, temperament or bond details are ruled yet (see [[Rulings Log]], "Ruled on 2026-11-29: ikran colors").
+
 ## Relationships
 
 - **Parents:** [[Eyfuwen]] & [['Ipxerey]]

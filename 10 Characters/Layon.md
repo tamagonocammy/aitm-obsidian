@@ -38,6 +38,11 @@ What runs underneath, at the age he is, not yet fully adult, still closer to the
 
 His rhythms are infectious in the clinical sense — they get into people's bodies without asking permission, and before they know it they are moving. He played for the first time by the central fire at Sheltering Falls and watched Syulang's face transform and then watched Katirì, who knows rhythm the way other people know breathing, go very still and then smile. Layon counted this as one of his better performances. It was.
 
+## Txampì
+
+> [!info] Ruled on 2026-11-29
+> Txampì is **bright blue with black star-shaped markings**. Black☆Star's blue hair; the markings keep it apart from Towa. No markings, temperament or bond details are ruled yet (see [[Rulings Log]], "Ruled on 2026-11-29: ikran colors").
+
 ## Appears in
 
 ```base
