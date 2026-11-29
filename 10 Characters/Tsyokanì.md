@@ -65,6 +65,11 @@ He is learning, slowly, that being known is not the same as being in danger.
 
 - **Okxa**, not Okka: ruled by Millie, 2026-11-12. The archived files disagreed (Local_Only_Core AITM_00 has Okxa, Master List_cleaned has Okka). The old spelling stays as an alias.
 
+## Hayu
+
+> [!info] Ruled on 2026-11-29
+> Hayu is **black**. Yuta's black uniform and hair. No markings, temperament or bond details are ruled yet (see [[Rulings Log]], "Ruled on 2026-11-29: ikran colors").
+
 ## Appears in
 
 ```base

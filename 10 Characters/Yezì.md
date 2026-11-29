@@ -43,6 +43,11 @@ At Sheltering Falls, she found Sänume. The initial dynamic was two people being
 
 Her relationship with Pakì is the longest relationship in her life and the most important and also the most exasperating and she would not change a single thing about it. When she says she would not change a single thing she means approximately eight specific things she would change, none of which she would actually change if given the option.
 
+## Folrä
+
+> [!info] Ruled on 2026-11-29
+> Folrä is **warm tan**. Matched pair with Tsyeri; tan instead of orange so Eykran stays the only orange. No markings, temperament or bond details are ruled yet (see [[Rulings Log]], "Ruled on 2026-11-29: ikran colors").
+
 ## Appears in
 
 ```base

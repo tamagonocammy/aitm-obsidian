@@ -26,6 +26,11 @@ canon: "confirmed"
 
 **Personality:** Zìsaw presents herself with a mysterious appearance that initially intimidates others, especially younglings like Notä, but this facade masks her surprisingly kind, easygoing nature. Originally from the renowned Aranahe clan, she brought their masterful dyeing and artistic techniques when she joined the Astikasya, becoming both the clan's premier body artist and master tailor. Using natural dyes and pigments from Pandora's flora, she creates intricate face paints and body art that help clan members express their spiritual journeys and personal growth, each design crafted to strengthen their connection to Eywa. Her night-oriented lifestyle stems from her inability to rise early - a trait that led her to abandon traditional learning paths in favor of developing her artistic gifts under moonlight and bioluminescence. Despite her somewhat intimidating look, Zìsaw maintains gentle patience with clan younglings, especially when helping them design their first ceremonial markings or crafting special garments for rites of passage. Her observant nature allows her to intuitively understand what designs and clothing will best serve each clan member's spiritual and practical needs, often knowing what they require before they can articulate it themselves. As both artist and clothier, she blends traditional Aranahe techniques with innovative Astikasya aesthetics, creating distinctive looks that capture the misty, luminescent beauty of Sheltering Falls. Though she speaks little about her reasons for leaving the Aranahe, her art speaks volumes, each creation telling stories that words cannot express while helping forge the Astikasya's unique visual identity that honors both tradition and adaptation.
 
+## Mìktu
+
+> [!info] Ruled on 2026-11-29
+> Mìktu is **steel grey**. PA-san's black clothes and mixing desk. Her official color is unconfirmed. No markings, temperament or bond details are ruled yet (see [[Rulings Log]], "Ruled on 2026-11-29: ikran colors").
+
 ## Relationships
 
 - **Origin clan:** Aranahe

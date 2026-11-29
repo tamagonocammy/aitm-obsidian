@@ -80,6 +80,11 @@ The passage below was missing from the vault's profile; it is restored from the 
 
 He lost his left eye in battle, a wound he wears with complete and slightly unnerving nonchalance — he wears a carved bone **eye patch** inlaid with bioluminescent clan markings, crafted by Zìsaw and Txolaw together, its patterns integrated seamlessly into the scar tissue around the socket, which glows faintly at night. Kxayì thinks this is the coolest thing she has ever seen. Anake has told at least fifteen different stories about how it happened, none of them true, all of them with Tsa'rawm's enthusiastic blessing. Rewon was the only one who saw him in the days right after the injury. She has never spoken about what that was like. He knows she remembers. Neither of them needs to say anything about it. *(Avatar_ Into the Mists - Master List_cleaned, end of his Personality paragraph)*
 
+## Eykran
+
+> [!info] Ruled on 2026-11-29
+> Eykran is **orange**. Millie's reason: Pochita, the orange chainsaw devil dog of *Chainsaw Man*, who Denji carries with him. No markings, temperament or bond details are ruled yet.
+
 ## Relationships
 
 - **Blood siblings (chosen family):** [[Kayan]], [[Lamaytxa]], [[Sänume]]

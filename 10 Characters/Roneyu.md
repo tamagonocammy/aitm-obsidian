@@ -139,6 +139,11 @@ They are learning.
 >
 > They are learning.
 
+## Txewm
+
+> [!info] Ruled on 2026-11-29
+> Txewm is **black**. Already in the vault: Txewm is large and dark-winged. Color only; his temperament and the bond are in the sections above (see [[Rulings Log]], "Ruled on 2026-11-29: ikran colors").
+
 ## Appears in
 
 ```base
