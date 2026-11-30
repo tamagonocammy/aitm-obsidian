@@ -47,6 +47,11 @@ Her bioluminescence pulses with rhythm when she plays, not a steady glow but som
 > [!quote]- Earlier version — AITM_06_Other_Characters_and_Lore
 > **Personality:** Tìfyaw is a charismatic and extroverted Na'vi, renowned for her ability to play traditional instruments with a unique and modern style. She's a musical innovator, blending ancient Na'vi sounds with rhythms inspired by human music she's heard. Her contagious energy and talent have made her a popular figure at clan celebrations. Despite her apparent confidence, Tìfyaw internally struggles with the pressure of maintaining her image and sometimes seeks solitary moments to reconnect with Eywa through her music. She mentors Txewan in music and life in general, and was the one who gave Txewan and Atanvi the idea to commune with Eywa to change their gender, something she did herself years ago. She's quite fond of alcohol, which annoys her partner, Waynhì, but amuses the children. This fondness for drinking often leads to comical situations, with Waynhì trying to keep her in check during clan gatherings, while the younger Na'vi find her tipsy antics highly entertaining.
 
+## Lurtu
+
+> [!info] Ruled on 2026-11-29
+> Lurtu is **dusty mauve with a green flash**. Kikuri's mauve-pink hair and green dress (Bocchi the Rock! Wiki). No markings, temperament or bond details are ruled yet (see [[Rulings Log]], "Ruled on 2026-11-29: ikran colors").
+
 ## Relationships
 
 - **Partner:** [[Waynhì]]

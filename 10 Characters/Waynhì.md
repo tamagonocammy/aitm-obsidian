@@ -60,6 +60,11 @@ What Waynhì is, underneath all of it, is someone who loves so much and so serio
 > [!quote]- Earlier version — AITM_06_Other_Characters_and_Lore
 > **Personality:** Waynhì is a proud, frank, and serious Na'vi, known for her strict approach, especially towards younger clan members. Despite her stern exterior, she's driven by good intentions, believing her demanding nature pushes the clan to excel. As a skilled weaver and storyteller, she takes her role in preserving clan history seriously. Waynhì has a keen eye for talent, recognizing Txewan's musical gift early on, though her poor communication often led to misunderstandings between them. Her tsundere nature is most evident with her sister Katirì, whom she often criticizes while deeply caring for her - she'll never admit that she expanded her weaving lessons partly to give Katirì a proper place to teach rhythm and music. She always saves time for her sister's musical friends to practice, even while pretending she finds their sessions disruptive. Despite her age, she still sleeps with small carved ikran toys, though she'd be mortified if anyone discovered this. Waynhì struggles to balance tradition with necessary change, often finding herself challenged by the younger generation she guides. Her complex relationships with Katirì, Txewan, and Tìfyaw showcase her multifaceted personality - from strict mentor to caring sister to exasperated friend trying to keep Tìfyaw's drinking in check during clan gatherings.
 
+## Txi'ra
+
+> [!info] Ruled on 2026-11-29
+> Txi'ra is **black with red**. Seika's black shirt with red straps (Bocchi the Rock! Wiki). No markings, temperament or bond details are ruled yet (see [[Rulings Log]], "Ruled on 2026-11-29: ikran colors").
+
 ## Relationships
 
 - **Sibling:** [[Katirì]]

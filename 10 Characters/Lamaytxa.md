@@ -28,6 +28,11 @@ canon: "confirmed"
 
 **Personality:** Extroverted and energetic, always looking for ways to have fun and make others laugh. Lamaytxa is a skilled hunter, known for her audacity and ability to face challenges with a smile. Her sense of humor is legendary in the clan, capable of easing tensions even in the most difficult situations. Despite her playful nature, she's incredibly astute in hunting, using innovative tactics that often surprise both her prey and companions alike. Her name means "flood," as she was rescued from one after the RDA flooded her home, and was adopted by Kayan and Tsa'rawm as their sister. She speaks in a very archaic manner and tends to lie and think herself very important. Adept in using weapons like the bow and arrow, she mostly prefers the spear-thrower, and knives of her own making. She’s also adept in the art of blood-letting and blood in general, though it’s unknown where she has learnt this. She recently has taken an interest in a certain Sky Person of the Resistance - Kobeni Higashiyama, as she thinks she’s “funny for a pinkskin.”, often scaring the girl to oblivion, much to her laughter. She doesn’t trust humans like her younger sister Sänume, aside from three people: Kobeni, Chuchu, and 'Silver-hand’ Nika.
 
+## Fenwì
+
+> [!info] Ruled on 2026-11-29
+> Fenwì is **deep crimson**. The Blood Devil (Power). Drawn from the devils, as Millie directed. No markings, temperament or bond details are ruled yet (see [[Rulings Log]], "Ruled on 2026-11-29: ikran colors").
+
 ## Relationships
 
 *Lamaytxa*

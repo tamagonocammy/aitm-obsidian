@@ -310,6 +310,82 @@ Millie's ruling in the project thread: the Three Laws of Eywa (the Na'vi Way) ar
 - **Varang's control over Ketxe was forced tsaheylu.** She already knows it from the inside, so she is among the first to receive Sänrri's teaching on resisting and mastering it.
 - Everything else in the source note (the Siege beats, the twins, Notä) stays a proposal. Source note: `_inbox/2026-11-28 Ketxe's Three Selves.md`.
 
+## Ruled on 2026-11-29: ikran colors
+
+- **Eykran, Tsa'rawm's ikran, is orange.** Millie's reason: a nod to Pochita, the orange chainsaw devil dog of *Chainsaw Man*. See [[Tsa'rawm]].
+- **Towa, Sänrri's ikran, is blue.** Millie's wording: "literally Trash the Dragon." See [[Sänrri]].
+- **The guiding idea (Millie, 2026-11-29):** the Samaya ikran take the colors of their original mecha. Chainsaw Man ikran draw from the devils (Bomb, Chainsaw, War, Blood), with liberties, since almost all use black somewhere. The Bocchi the Rock!, MyGO!!!!! and Ave Mujica ikran carry the show colors at higher contrast, because their Na'vi selves are muted. Räyä is Yoru's bird form as an ikran.
+- **How these were chosen.** Millie gave the direction above and the exact colors for Hawnyu (yellow), Fe'pey (pale green) and Yawntu (pink and purple), then approved the workshop proposal (`vault-drafts/2026-11-29-ikran-color-proposals.md`) on 2026-11-29. Where she gave only a direction, the shade below comes from that proposal. Mecha palettes come from kit reviews and builder descriptions, not official color charts; MyGO!!!!! colors are the official image colors.
+- Only colors are ruled. No markings, temperaments or bonds are canon unless a note already says so. Each rider's note has a short ikran section.
+
+**Witch from Mercury**
+
+- [[Kaymi]]: Rahaylo is white with blue, red and yellow accents and green sensor-glow.
+- [[Atanvi]]: Payri is white, grey and black with a reflective green.
+- [['Ipxerey]]: Txalmä is white with a black underside and red bioluminescent spots.
+- [[Eyfuwen]]: Torya is pink and white.
+- [[Tsu'ong]]: Nìwak is red, dominant.
+- [[Mìreya]]: Tsawla is deep red.
+
+**Chainsaw Man**
+
+- [[Rewon]]: Räyä is black with one red marking.
+- [[Lamaytxa]]: Fenwì is deep crimson.
+- [[Sänume]]: Payarä is pale rose.
+- [[Kayan]]: Tswalay is charcoal black.
+- [[Txolaw]]: Keyna is white.
+- [[Ketxe]]: Kxäng is black with red flare markings.
+
+**Bocchi the Rock!**
+
+- [[Txewan]]: Kxeyo is hot pink with a darker rose back.
+- [[Syulang]]: Kxarì is red, on the crimson side.
+- [[Tswesya]]: Lokxtu is dark navy.
+- [[Katirì]]: Peynu is bright sunflower yellow with orange flecks.
+- [[Tìfyaw]]: Lurtu is dusty mauve with a green flash.
+- [[Zìsaw]]: Mìktu is steel grey.
+- [[Waynhì]]: Txi'ra is black with red.
+- [['Eweyn]]: Sìltu is a soft pink, lighter than Txewan's Kxeyo.
+- [[Mitsìyo]]: Moey is a soft pink, lighter than Txewan's Kxeyo.
+- [[Tse'hayu]]: Ìkìtä' is a soft pink, lighter than Txewan's Kxeyo.
+
+**MyGO!!!!! and Ave Mujica**
+
+- [[Apayì]]: Fiay is soft candy pink.
+- [[Pamyaw]]: Frrsay is fresh leaf green, warm and saturated.
+- [[Pxayu]]: Awsun is pale butter yellow.
+- [[Rängay]]: 'Eyeng is cool lavender.
+- [[Syayvi]]: Tìfnu is deep blue-black.
+- [[Txafwe]]: Tximya is sea blue to teal.
+- [[Tìmeyo]]: Fe'pey is pale mint, cool and almost silvery.
+- [[Nì'syu]]: Hawnyu is deep golden yellow, amber at the wing edges.
+- [[Yawyay]]: Yawntu is pink fading to violet from belly to wingtip.
+
+**Soul Eater**
+
+- [[Roneyu]]: Txewm is black.
+- [[Teysaw]]: Sìkaya is pale yellow.
+- [[Seytu]]: Kxì've is black with three white stripes.
+- [[Layon]]: Txampì is bright blue with black star-shaped markings.
+- [[Txokän]]: Relvä is white.
+- [[Pakì]]: Tsyeri is sunny gold.
+- [[Yezì]]: Folrä is warm tan.
+- [[Sìltsyu]]: Nawra is soft black with silver edging.
+- [[Paysìn]]: Srakat is deep purple.
+
+**Jujutsu Kaisen**
+
+- [[Tsyokanì]]: Hayu is black.
+
+**Still open (nothing ruled)**
+
+- [[Tsu'lan]]'s Kxatu: Millie says Yuji has no personal color but red. Options if wanted: red, salmon pink, or red with black markings.
+- [[Yukeyo]]'s Syäwem, [[Yueyla]]'s Eywll, [[Nika]]'s Morrigan: no design source confirmed. [[Narayra]] has no ikran in her note.
+- The Rawìl, Notä, Eantu and Tulìpey ikran (Telisi, Temek, Pxayvi, Tsyìra) are OCs by @lindholm_lizzie, so their colors are her call. The children's ikran wait for Millie.
+- Ikran names for Teysaw and Seytu differ between the Wild Hunt arc (Skar, Kivä) and their notes (Sìkaya, Kxì've); the notes' names are used here.
+- Mìreya's Tsawla, Zìsaw's Mìktu, the Soul Eater riders and the Hitori family set follow the proposal and rest on my memory of the designs, not a checked color source; Millie can change any of them.
+
+
 ## Standing rules
 
 See [[Canon Rules]]. Above all: nothing is invented. If the files do not say it and Millie has not ruled it, it is an open question.

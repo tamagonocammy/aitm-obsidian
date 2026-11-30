@@ -46,6 +46,11 @@ At the Falls she meets Kaymi and they take each other's full measure in about fo
 
 Tsu'lan she greets by name before he introduces himself. His expression is worth every calculation she made to be here for it.
 
+## Srakat
+
+> [!info] Ruled on 2026-11-29
+> Srakat is **deep purple**. Blair's purple. No markings, temperament or bond details are ruled yet (see [[Rulings Log]], "Ruled on 2026-11-29: ikran colors").
+
 ## Appears in
 
 ```base

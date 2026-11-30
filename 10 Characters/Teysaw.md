@@ -44,6 +44,11 @@ At Sheltering Falls, she encountered Rewon. The recognition was immediate and mu
 
 She carries a faint scar along her left brow from a territorial encounter two seasons past that the Troupe does not discuss in detail. She is right-handed but learned to play left-handed as a backup, in case. This is very Teysaw.
 
+## Sìkaya
+
+> [!info] Ruled on 2026-11-29
+> Sìkaya is **pale yellow**. Maka's yellow vest and ash-blond hair. No markings, temperament or bond details are ruled yet (see [[Rulings Log]], "Ruled on 2026-11-29: ikran colors").
+
 ## Appears in
 
 ```base

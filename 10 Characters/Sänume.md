@@ -28,6 +28,11 @@ canon: "confirmed"
 
 **Personality:** Intelligent and observant, always analyzing everything happening around her. Sänume is a young apprentice healer, fascinated by plants and their healing properties, and dreams of following in the footsteps of her clan's great healers. Her sharp mind allows her to see connections that others overlook, which has led her to discover new medicinal properties in common plants. Her rivalry (and romantic love) with 'Eweyn drives her to constantly improve. She has a hatred towards humans, except for Sänrri. She's very protective of her family, especially Tsa'rawm and her niece and nephew. Has a troubled relationship and traumatic experiences with her defunct mother, Txalay, who she has omissive trauma. She's 'Ipxerey's finest student, and is often with her as her right hand woman alongside Mìreya and Sänrri. Kind of bratty. She currently is followed by a pack of *nantang* (viperwolves) that like her and play with her off their own whims, but she does not determine them as pets, but as a part of a whole.
 
+## Payarä
+
+> [!info] Ruled on 2026-11-29
+> Payarä is **pale rose**. Nayuta's pink-tinted hair. No markings, temperament or bond details are ruled yet (see [[Rulings Log]], "Ruled on 2026-11-29: ikran colors").
+
 ## Relationships
 
 - **Blood siblings (chosen family):** [[Tsa'rawm]], [[Kayan]], [[Lamaytxa]]
