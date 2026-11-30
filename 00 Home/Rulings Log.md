@@ -380,11 +380,18 @@ Millie's ruling in the project thread: the Three Laws of Eywa (the Na'vi Way) ar
 **Still open (nothing ruled)**
 
 - [[Tsu'lan]]'s Kxatu: Millie says Yuji has no personal color but red. Options if wanted: red, salmon pink, or red with black markings.
-- [[Yukeyo]]'s Syäwem, [[Yueyla]]'s Eywll, [[Nika]]'s Morrigan: no design source confirmed. [[Narayra]] has no ikran in her note.
+- [[Yukeyo]]'s Syäwem and [[Yueyla]]'s Eywll: no design source confirmed. ([[Nika]]'s Morrigan is ruled; see the follow-up below.) [[Narayra]] has no ikran in her note.
 - The Rawìl, Notä, Eantu and Tulìpey ikran (Telisi, Temek, Pxayvi, Tsyìra) are OCs by @lindholm_lizzie, so their colors are her call. The children's ikran wait for Millie.
 - Ikran names for Teysaw and Seytu differ between the Wild Hunt arc (Skar, Kivä) and their notes (Sìkaya, Kxì've); the notes' names are used here.
 - Mìreya's Tsawla, Zìsaw's Mìktu, the Soul Eater riders and the Hitori family set follow the proposal and rest on my memory of the designs, not a checked color source; Millie can change any of them.
 
+
+## Follow-up on 2026-11-29: Morrigan
+
+- **[[Nika]]'s ikran Morrigan is gunmetal grey, lighter on the back and charcoal underneath, with crimson patches on the crest, shoulders, chest and hips, and red eyes.** Millie approved this on 2026-11-29 after sharing the Book 3 cover.
+- **Credit stays attached: the Morrigan design comes from *The Morrigan* by Jerkus** (a Mobile Suit Gundam: The Witch from Mercury fanfic on AO3, in which Morrigan is the Gundam Sabina Fardin and Nika Nanaura pilot). Millie's wording: it comes from the fanfic by Jerkus, who also built fan gunplas of it. The name Morrigan was already in Nika's note.
+- Grey is the main color and red only an accent, so it stays apart from [[Tsu'ong]]'s Nìwak (mostly red) and [[Mìreya]]'s Tsawla (deep red).
+- **Not ruled:** the red thread of glow trailing from a wing, as in the cover art. It is a proposal until Millie says so.
 
 ## Standing rules
 
