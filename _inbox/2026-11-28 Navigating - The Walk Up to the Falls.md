@@ -1,12 +1,9 @@
 ---
 type: "proposal"
-canon: "tentative"
-status: "draft 2, proposal; nothing here is canon until Millie approves the final draft and the Rulings Log records it"
+canon: "confirmed"
+status: "accepted"
 date: 2026-11-28
 source: "Millie, chat 2026-11-28 (\"Navigating, see the video\"; Tomori, the Cohort, Eri and Yuji get back to the Falls; a Laysrew)"
-aliases:
-  - "Navigating"
-  - "NAVIGATING: The Walk Up to the Falls"
 arc: "[[Prelude to Fire]]"
 language: "en"
 characters:
@@ -31,8 +28,8 @@ tags: [proposal, scene, navigating, laysrew, prelude-to-fire]
 
 # NAVIGATING: The Walk Up to the Falls
 
-> [!warning] Proposal only
-> This is a draft for Millie. It follows the end of [[I Am Sänrri]] (the dawn flight, the landing in the Whispering Meadow) and adapts the "Navigating" music video, which picks up where the "Overcompensate" video stops. No lyrics are quoted. Song cues are in italics and describe, never quote. Where this note invents something to make the scene work, the list is at the bottom under **What this draft invents**.
+> [!success] Accepted
+> Approved by Millie on 2026-11-29 and recorded in the [[Rulings Log]]. The scene itself now lives at [[Navigating]]; this note is kept as the record of what was invented. This was a draft for Millie. It follows the end of [[I Am Sänrri]] (the dawn flight, the landing in the Whispering Meadow) and adapts the "Navigating" music video, which picks up where the "Overcompensate" video stops. No lyrics are quoted. Song cues are in italics and describe, never quote. Where this note invents something to make the scene work, the list is at the bottom under **What this draft invents**.
 
 ---
 
@@ -218,7 +215,7 @@ Down at the final bend of the trail, the Scattered Ashes stood together in the c
 
 ---
 
-## What this draft invents
+## What this draft invents (accepted 2026-11-29)
 
 Everything below was made up to make the scene work. Each item is a proposal and can be cut without breaking anything else.
 
@@ -236,7 +233,7 @@ Everything below was made up to make the scene work. Each item is a proposal and
 - **The Scattered Ashes at the last bend.** How the clan receives the exiles is an open question. This draft only has them listen from a distance, and no one speaks to them.
 - **The laysrew is held at once, on arrival.** The vault says the dance happens at bonding ceremonies, victory feasts and after long mourning. A homecoming is not on that list, so Millie should decide if it counts.
 
-## Where this sits (for Millie to decide)
+## Where this sits (ruled 2026-11-29: a separate scene right after [[I Am Sänrri]], in Prelude to Fire)
 
 The Story Timeline puts "Navigating" as the full comeback to the Falls and the start of the prelude to Fire and Ash. The vault's Rulings Log says the return to the Falls is "Overcompensate," and the Open Questions Index records a conflict over which scene is Overcompensate.
 

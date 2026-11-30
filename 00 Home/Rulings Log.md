@@ -389,3 +389,13 @@ Millie's ruling in the project thread: the Three Laws of Eywa (the Na'vi Way) ar
 ## Standing rules
 
 See [[Canon Rules]]. Above all: nothing is invented. If the files do not say it and Millie has not ruled it, it is an open question.
+
+## Ruled on 2026-11-29: Navigating
+
+Accepted from `_inbox/2026-11-28 Navigating - The Walk Up to the Falls.md`. Millie approved the final draft in chat. The scene is [[Navigating]].
+
+- **Navigating is its own scene, right after [[I Am Sänrri]].** I Am Sänrri stays Overcompensate and ends with the landing in the meadow. Navigating covers the physical arrival, the walk up to the Falls and the free dance, in [[Prelude to Fire]], era [[Overcompensate — The Homecoming]]. The two scenes are not merged.
+- **Song and video map.** "Navigating" is the walk up. The video's three greeters are Atanvi, Tsa'rawm and Txewan. The vanishing companion becomes a gap in Sänrri's memory, with Kaymi falling back ten paces on purpose. The familiar face far off is Lì'may, and the many Banditos coming toward the field are the whole clan.
+- **The free dance is held on arrival.** A homecoming counts as an occasion for the laysrew in this scene. Nobody speaks to the Scattered Ashes; they listen from the last bend.
+- **The invented details in the draft are accepted**: the mist too thick for ikran, the ten paces, Lì'may's escape to the trail and the pebble, the leaf in Sänrri's pouch, Lawarey's stone (its meaning stays hers), Txafwe's flinch at the first drum, Pamyaw's flute, 'Ipxerey's hands in the water, and the mist lifting without anyone naming the child. Credits stay: Notä is by @lindholm_lizzie.
+- **Not ruled:** how the clan formally receives the Scattered Ashes later, and whether *laysrew* is confirmed as Na'vi (it is a vault coinage; Reykunyu has only *srew*).
