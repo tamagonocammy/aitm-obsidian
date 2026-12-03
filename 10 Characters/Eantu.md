@@ -23,11 +23,15 @@ canon: "confirmed"
 
 > [!abstract] At a glance
 > **Family:** Son of [[Tsu'ong]] & [[Ketxe]], twin of [[Tulìpey]]
-> **Key Traits:** Proud with Tipani heritage arrogance. Complex dynamic with [[Rawìl]] & [[Anake]] (respect + competition). Volatile relationship with [[Notä]] (mirrors parents' dynamic). Tall with natural agility. Fiercely protective of twin [[Tulìpey]] while teasing her about [[Rawìl]] crush.
+> **Key Traits:** Fifteen, proud, Tipani to the bone. The bully who is not quite the bully. Bristles at [[Mìreya]]'s son [[Rawìl]] without knowing why, and tests him. Runs missions with Rawìl and [[Anake]]. Bickers with [[Notä]] the way their parents once did. Shows loyalty through challenges. Protects [[Tulìpey]] and teases her about Rawìl.
 
 ## Profile
 
-**Personality:** Eantu is a proud and adventurous young Na'vi, embodying the spirit of his Tipani heritage while maintaining that characteristic arrogance that makes him both endearing and infuriating to his peers. He's developed a complex dynamic with Rawìl and Anake - deep respect mixed with constant competition, their trio infamous for missions that combine Tipani stealth with increasingly wild schemes. His relationship with Notä is particularly volatile, their bickering sessions legendary within the clan (much to everyone's amusement, as it mirrors their parents' dynamic perfectly). Despite his often jerky exterior, Eantu's loyalty to his friends is absolute, even if he shows it through challenges and competitive spirit rather than open affection. His tall stature and natural agility make him a promising hunter, though his perpetual need to prove himself often leads to increasingly reckless decisions. Like his father, he carries himself with perhaps too much pride, but unlike Tsu'ong, he channels it into a fierce protectiveness of his chosen circle - even if he'd rather eat a banana fruit than admit it. His relationship with his twin sister Tulìpey is especially complex - fiercely protective while also being the first to tease her about her obvious feelings for his best friend.
+**Personality:** Eantu is fifteen and proud, Tipani to the bone, with the arrogance that goes with it, which makes him both endearing and infuriating. He is the bully who is not quite the bully: he tests people, and he comes to respect the ones who pass. His father Tsu'ong once challenged Atanvi for Mìreya and was humiliated, and Mìreya is Rawìl's mother. Eantu bristles at Mìreya's son without knowing why, and the adults know. He is also checking out the boy his twin Tulìpey has a crush on. His respect for Rawìl arrives through something Rawìl does, and not through anything Rawìl says.
+
+He, Rawìl and Anake are known for missions that combine Tipani stealth with wilder and wilder schemes, and the three of them respect each other and compete at the same time. He bickers with Notä, and the clan enjoys it because it looks like their parents' old pattern. His loyalty to his friends is total, and he shows it through challenges and competing instead of affection. He is agile and a promising hunter, and his need to prove himself pushes him into reckless choices. Like Tsu'ong he carries too much pride, but he points it at protecting the people he picked, and he would rather eat a banana fruit than admit it.
+
+With Tulìpey, he is loud about the test and she is precise about the target, and neither lets the other lie. He protects her fiercely and is the first to tease her about her obvious feelings for his best friend.
 
 ## Relationships
 

@@ -23,11 +23,15 @@ canon: "confirmed"
 
 > [!abstract] At a glance
 > **Family:** Son of [[Tsa'rawm]] & [[Rewon]]
-> **Key Traits:** Silver-tongued prankster who dreams of becoming Olo'eyktan of his own clan. Supernatural archery from secret late-night practice. Uses humor to make others stronger. Best friends with [[Rawìl]]. Believes making people laugh makes them stronger. Secretly terrified of being seen as "just the funny one."
+> **Key Traits:** Fifteen, the clan clown. Pranks look improvised but are scouted and planned twice, a habit from [[Rewon]]. Practices archery in secret at night. Chivalrous to women, over-politely and badly. Feeds people. Grins when he is frightened. Dreams of becoming Olo'eyktan of his own clan. Best friend of [[Rawìl]].
 
 ## Profile
 
-**Personality:** Anake is the clan's undisputed class clown, channeling his boundless energy into elaborate pranks and schemes that either delight or exhaust those around him. While his mischievous nature and silver tongue (inherited from both parents) make him seem carefree, he harbors serious ambitions - to one day become Olo'eyktan of his own great clan. Unlike others who might resent Rawìl's inevitable leadership of the Astikasya, Anake sees it as motivation to forge his own path, setting his sights on either founding a new clan or earning leadership of the Zeswa through merit. This seemingly impossible dream only fuels his determination; when Anake sets a goal, he pursues it with unstoppable resolve hidden beneath layers of jokes and laughter. His supernatural archery skills aren't just talent but the result of secret late-night practice sessions where he drops the clown act and pushes himself to exhaustion. He genuinely believes that making people laugh makes them stronger, often using humor to defuse his mother Rewon's intensity or help Rawìl relax when his cousin gets too caught up in responsibilities. His deepest fear is being seen as "just" the funny one, driving him to perfect his warrior skills in private while maintaining his lighthearted facade in public.
+**Personality:** Anake is fifteen and the clan's clown, and his pranks look improvised when they are not. He scouts the ground and plans each one twice, a habit from his mother Rewon, who checks her work twice. The jokes and the silver tongue are his father Tsa'rawm's face, and the careful hands are Rewon's. He practices archery late at night, alone, until he is exhausted, and he hides it because a joke is allowed to fail and shown skill gets measured. What he is afraid of is being seen as only the funny one.
+
+He wants to be Olo'eyktan of a clan of his own. Rawìl will lead the Astikasya, so Anake looks for another road, either founding a new clan or earning the leadership of the Zeswa. Rawìl is his best friend, and Anake keeps joking to loosen him up when he gets too caught up in responsibilities. He does the same to take the edge off Rewon's intensity.
+
+He is chivalrous with women. He carries things for Mìreya, Sänrri and Kaymi, over-politely and badly, and gets flustered doing it, and Kxayì and Notä refuse his help on principle. He feeds people. Tsa'rawm grew up not knowing whether there would be food, and Anake cannot watch someone go hungry, so he cooks for friends after a bad day, for the younger kids and for anyone he is sorry to, with Rewon's care in the measuring. When he is frightened he grins, and it is the same reflex as the joke that cracks in his voice during the Siege of the Falls.
 
 ## Relationships
 
