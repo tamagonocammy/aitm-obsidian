@@ -30,7 +30,7 @@ Hissing is how a Na'vi scolds a child. Growls and snarls are kept for older teen
 
 Forest Na'vi have an instinct to sleep higher off the ground.
 
-- **Vault today:** no sleeping custom exists. [[Sheltering Falls]] has trees molded into platforms across cliff levels. [[Notes from Na'viteri]] lists *swaynivi* "family hammock," a word that has not been rechecked on Reykunyu for this note. [[Warming the Falls]] proposes a warm platform with a heated stone ring and a heavy sleeping hide.
+- **Vault today:** no sleeping custom exists. [[Sheltering Falls]] has trees molded into platforms across cliff levels. [[Notes from Na'viteri]] lists *swaynivi* "family hammock," a word confirmed on Reykunyu (family hammock, from soaia "family" plus nivi "sleeping hammock", Na'viteri 2015-07-31). [[Warming the Falls]] proposes a warm platform with a heated stone ring and a heavy sleeping hide.
 - **Touches:** the Three Laws of Eywa. Beds are shaped wood, not stacked stone. Anything lifted to a high bed is lifted by hand or rope without a pulley.
 
 ## 4. Casual and caring tsaheylu
