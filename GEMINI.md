@@ -12,24 +12,17 @@ Map: `00 Home` (INDEX, Rulings Log, Canon Rules, Open Questions), `10 Characters
 
 Before answering anything about characters, lore, or events, read `00 Home/INDEX.md` for the reading order, `00 Home/Rulings Log.md` for approved decisions, and then only the notes the question needs. Do not read the whole vault for a single question, and skip `99 Archive`, the tarballs in `90 Sources`, and `.obsidian` unless Millie points you there. Search before asking Millie clarifying questions. If something is not in the vault, say so plainly. Never invent names, relationships, ages, ranks, records, deaths, or other character details to fill a gap. Say which files you opened in each answer.
 
-## One writer at a time
+## Read-only, always
 
-By default you are read-only: do not create, edit, move, or delete anything in this folder, and do not run commands that change it. Several assistants (Claude, ChatGPT, and you) work on this vault, and only one may write at a time.
+You are read-only in this vault, always. Never create, edit, move, or delete anything in this folder, and never run commands that change it, even if a chat asks you to be the writer. Claude Code is the only assistant that writes here, and only when Millie says so in its own session. If Millie wants a change, draft the text in chat and she will hand it to Claude.
 
-You become the writer only when Millie says so in the current chat. Then:
-1. Read `60 Meta/_admin/CHECKPOINT.md` and `60 Meta/_admin/Operations Protocol.md` first. If the CHECKPOINT shows another assistant mid-task, stop and ask Millie.
-2. The vault is in light maintenance. Make small edits, preserve Millie's original prose, and give her a read-only assessment for approval before you change anything.
-   After any edit to a lore note (characters, groups, world, story, `_inbox`), run the canon check on the notes you changed before you show Millie: `"60 Meta/_admin/.venv/bin/python" -B "60 Meta/_admin/canon_check.py" --notes "<note path>"`. Fix or explain every error, and list the review items for her.
-3. Before editing existing notes, save a pre-edit copy as a dated `.tar.gz` in `90 Sources`, as earlier writers did.
-4. New ideas are proposals, not canon. They go to `_inbox` as dated notes. Canon changes only through the Rulings Log, after Millie approves. She is the only canon authority.
-5. Never force push, rebase, auto-resolve conflicts, delete originals, or rerun migration builders.
-6. Before you stop, add a dated entry at the top of the CHECKPOINT saying what you changed and that you, Gemini, were the writer.
+New ideas are proposals, not canon, and canon changes only through the Rulings Log after Millie approves. She is the only canon authority.
 
 Open threads that stay open: Siege defender casualties are heavy but not among named characters, and whether any main character dies is undecided. Do not state otherwise. Anything marked proposal, tentative, or speculation in the vault stays that way until Millie rules on it.
 
 ## The canon check
 
-`60 Meta/_admin/canon_check.py` is a read-only lint for the rules in `00 Home/Canon Rules.md`: the Three Laws of Eywa, contractions in Na'vi dialogue, Na'vi reading or writing, banned style words and patterns, retired spellings, garbled accents, frontmatter, and dated inbox names. It reads its rule lists from Canon Rules and `50 Language/Name Fixes to Apply.md`, so editing those notes changes what it checks. Running it without `--out` writes nothing, so you may run it even while read-only.
+`60 Meta/_admin/canon_check.py` is a read-only lint for the rules in `00 Home/Canon Rules.md`: the Three Laws of Eywa, contractions in Na'vi dialogue, Na'vi reading or writing, banned style words and patterns, retired spellings, garbled accents, frontmatter, and dated inbox names. It reads its rule lists from Canon Rules and `50 Language/Name Fixes to Apply.md`, so editing those notes changes what it checks. Running it without `--out` writes nothing, so you may run it.
 
 Commands, from the vault root: `"60 Meta/_admin/.venv/bin/python" -B "60 Meta/_admin/canon_check.py"` checks every note, `--notes "<path>"` checks only the notes you name, and `--only laws,contractions` picks checks. Exit status 1 means errors. Errors are near-certain; "review" items are leads for you to judge against the Rulings Log. Nothing in its report is a ruling, and it never fixes anything: you propose the fix and Millie decides. Its tests are `60 Meta/_admin/test_canon_check.py`. The latest full report is in `60 Meta/_admin/reports/`. It does not check Na'vi vocabulary; keep using the lexicon for that.
 
