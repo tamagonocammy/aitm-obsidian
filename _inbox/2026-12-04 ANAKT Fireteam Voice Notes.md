@@ -47,7 +47,7 @@ Recorded here as a proposal. They become canon when she has them added to the [[
 - **Hyunwoo** is Hyuna's twin brother, and Luka killed him on purpose in the AU. The series has it as an accident, and the AU departs from that.
 - **Till** stays ISFP in the AU. The series' INFP is a source difference, not a fix.
 - **Sua and Ivan** stay siblings in the AU, as the vault has them.
-- **The Segyein** become the RDA, so war instead of the entertainment industry. Millie suggested generals or scientists and left the details to me. The vault already has scientists in that role: Dr. Heperu built Luka's body and Dr. Phan built Hyuna's. My proposal is that Till's owner URAK is a stand-in of the same kind, an RDA science-division handler who kept Till as a prized subject, with the stage-parent manner turned into a lab-and-brass one. The name and rank are still open. [inferred]
+- **The Segyein** become the RDA, so war instead of the entertainment industry. Millie suggested generals or scientists and left the details to me. The vault already has scientists in that role: Dr. Heperu built Luka's body and Dr. Phan built Hyuna's. My proposals for each guardian are in the stand-ins section below. The names and ranks are still open. [inferred]
 - **Card birthdays and ages** carry into the AU.
 - **Recoms read and write.** All of them were humans, so Ivan's books and Till's lettered graffiti are fine. Think Recom Quaritch. Na'vi watchers cannot read it.
 - **Luka's body.** The ailments (heart, asthma, migraines, purple fingertips) belong to the human body. The Recom body does not have them. Luka still keeps things about himself that he hates.
@@ -82,7 +82,7 @@ For each: how they sound, the habit that makes a line theirs, and what they woul
 - **Sound.** Rough, hot-tempered, swears at the aliens, refuses orders [wiki]. He is also the gentlest talker in the group about the one person he likes. Fans note he is selfless and shy with Mizi and does not chase her the way Ivan chases him [fan].
 - **Habits.** Humming, already in the vault. Writing songs [card]. Graffiti [card]. Flower art [card].
 - **Graffiti as a Na'vi-world problem.** Canon graffiti is lettering. Na'vi do not write, so Till's marks in a Mangkwan camp could be ash smears and shapes, and the raiders read them as clan marks, while Mizi reads the letters. [inferred, optional]
-- **Hates** URAK, his owner, who treated him as a stage parent would [card, wiki]. In the AU URAK becomes an RDA figure (see Millie's answers).
+- **Hates** URAK, his owner, who treated him as a stage parent would [card, wiki]. In the AU Urak becomes an RDA officer (see the stand-ins section).
 - **Would not say.** A plain sentence about being hurt. It comes out as noise, a song, a flower left somewhere.
 
 ### Sua, The Clematis
@@ -98,19 +98,21 @@ For each: how they sound, the habit that makes a line theirs, and what they woul
 - **Temper.** She slaps when she is overloaded and apologizes after. [wiki] Keep it rare and keep it hers.
 - **Would not say.** She does not name Sua unless someone else does first.
 
-### Stand-ins for the Segyein owners (proposal, roles only)
+### Stand-ins for the Segyein guardians (proposal, roles only)
 
-Millie said to make these up, and that the Segyein become the RDA, with generals or scientists. I give roles and manner and leave the names to her. Canon facts come from TV Tropes [wiki].
+Millie said to make these up, with the Segyein becoming the RDA and the roles being generals or scientists, and she pointed me to the wiki's Segyein section, which I had skimmed and now read in full. Canon facts are [wiki]. I give roles and manner and leave names to her. The vault already has two of them: **Dr. Heperu** (Luka's body) and **Dr. Phan** (Hyuna's body), and they match their canon roles closely, so I kept them as the scientists.
 
-- **Till's owner URAK.** Canon: a stage-parent type who stayed in Till's life; Till dislikes URAK by name on his card. AU: an RDA science-division handler who kept Till as a prized subject. Already proposed above.
-- **Sua's owner Nigeh.** Canon: Sua's alien "mother", who raised her like a doll that does not talk back. Her older adopted sister Hia was Nigeh's pet as well. Nigeh also marketed Sua and Ivan as models. AU: an RDA officer-guardian, the kind who raises a child for a program and calls it family. Keeps the "mother" word in Sua's mouth as something flat and careful. Because Sua and Ivan are siblings in the AU, Millie may want a single guardian for both; that is her call.
-- **Ivan's owner Unsha.** Canon: bought Ivan as a present for his wife, showed him off as a trophy, and later called Ivan an investment that was worth the loss. AU: an RDA general or procurement officer who thinks of Ivan as an asset on a ledger. This fits Ivan's "ignorance and disrespect" dislike: he has spent his life being talked about by someone who never used his name.
-- **Heperu** (Luka's owner in canon) is already Dr. Heperu in the vault as the scientist behind Luka's body. Nothing to add.
+- **Heperu (Luka's guardian).** Canon: adopted Luka to use him as a weapon against Phan, whom he once worked under and envies. He trained Luka harshly, once by stopping his heart temporarily. AU: already Dr. Heperu. His inferiority complex toward Phan is the motive for building the reprintable Luka, which sits well with the 2026-11-16 ruling that Luka is the ANAKT's selling point.
+- **Phan (Hyuna's guardian).** Canon: considered the most superior being, indifferent to the humans, did not watch Alien Stage, and forgot Hyuna's gender entirely. AU: already Dr. Phan. The note to carry is the indifference: Hyuna was built by someone who never thought of her afterward.
+- **Nigeh (Sua's guardian, called "Mother").** Canon: a narcissist who raised her humans as emotionless dolls. She made Sua's death about herself and replaced Sua with a lookalike once the attention faded. Her older adopted human, Hia, is her pet too. AU: an RDA officer-guardian who raises children for a program and keeps the title "Mother". Because Sua and Ivan are siblings in the AU, whether they share a guardian is Millie's call.
+- **Unsha (Ivan's guardian).** Canon: modeled on a mafia leader, runs illegal business, bought Ivan as a birthday present for his wife, and is neglectful rather than violent. He treats his humans as products. He is also Urak's rival over business territory. After Ivan's death he spoke well of him in the interview and, per the wiki, stopped sending more humans to the show. AU: an RDA general who runs a black-market side business and treats Ivan as an asset. Coldness without cruelty is the register.
+- **Urak (Till's guardian).** Canon: greedy, born low, insecure about looking human-like, a stage-mom type who beat Till to suppress his rebellion and entered the show to get money. He is implied to have raped Till or allowed it as punishment [wiki, a flashback; handle carefully]. AU: a lower-born RDA officer chasing a payout, Unsha's rival. This replaces my earlier "science-division handler" idea, which did not fit his greed.
+- **Shine (Mizi's guardian).** Not asked about, but she is in the same section. Canon: gentle, jellyfish-like, loved Mizi in her own way, accidentally crushed Mizi's mother and then bought her. AU: an RDA figure who was kind to Mizi without understanding her. Millie decides whether Mizi gets one at all.
 
 ## 4. Open questions for Millie
 
-- [ ] Names and ranks for the three stand-ins, and whether Sua and Ivan share one guardian in the AU.
-- [ ] Name and rank for URAK's stand-in is the first of those three.
+- [ ] Names and ranks for the RDA stand-ins of Nigeh, Unsha, Urak and Shine, and whether Sua and Ivan share one guardian in the AU.
+- [ ] Whether Mizi has a guardian in the AU at all.
 
 ## 5. Possible theme: "No Chances" (Twenty One Pilots)
 
