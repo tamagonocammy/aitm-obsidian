@@ -142,11 +142,13 @@ How it can show on the page [inferred, for Millie to take or leave]:
 Millie's idea, 2026-12-04: after the Siege they are furious about the lost investment, not the lost children. These are voice sketches of a few lines each, not a scene. The dead and the living are as the vault has them: Sua, Ivan, Till and Hyuna dead, Mizi alive and lost in the mist, Luka escaped. All four speak with contractions. [invented]
 
 - **Nigeh** hears that Sua is dead and asks how the recruitment footage will be handled. "Do we still have her last interview? It's going to test beautifully." The replacement is already in the building.
-- **Unsha** pulls up Ivan's file. "Three years of training, two placements, and he's lost on a ridge to a family with a one-armed crossbow? Find me whoever approved that deployment." He does not ask who Notä is.
+- **Unsha** pulls up Ivan's file. "Years of training, and he's lost to a family with a one-armed crossbow? Find me whoever approved that deployment." He does not ask who Notä is.
 - **Urak** takes it the loudest, and the worst of it is arithmetic. "That boy cost me more than your whole quarter. You lost my investment on what? On a waterfall?" He is also the first to ask whether a recording of Till's last song exists, because dead artists sell.
 - **Phan** does not react. A staff officer has to remind Phan that Hyuna was theirs.
 - **Heperu** is the only one who goes quiet, and only because Luka is the one asset still out there. He asks for the backup logs first, before the casualty list.
 - **Shine** asks whether Mizi was found and if she has eaten. She means it. Nothing in her sentence is about Mizi as a person, which is the point of the emphasis above.
+
+**Checked against the vault (2026-12-04).** The deaths this sketch relies on are already established: Sua (Txewan), Hyuna (Kaymi), Ivan (Rewon, Tsu'ong and the defenders, per the Rulings Log and [[Ivan]]) and Till (Tsa'rawm and Ketxe) in the Siege of the Falls arc and the 2026-11-12 rulings, Mizi alive, and Luka escaping to die at the end of the Wild Hunt. Ardmore dies in *Fire and Ash* before the Occupation (ruled 2026-11-16). The open thread is only about the *defenders*: casualties among them are heavy but not among named characters, and whether any main Astikasya character dies is undecided. This sketch kills no defender and states nothing on that. **Invented and not in the vault:** Till's "last song" recording, Sua's "last interview" footage, the replacement already in the building, and the idea that Ivan was lost to a crossbow-wielding family in general terms (the Ivan note names Notä's crossbow, but not a place). Everything the guardians say is invented. Mark it a what-if until Millie rules.
 
 Ardmore is already dead, so none of them has a boss left to report the loss to. That is part of why they sound so petty: they are arguing over ledgers with nobody left to audit them.
 
