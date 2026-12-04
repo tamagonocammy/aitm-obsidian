@@ -120,11 +120,27 @@ Millie said to get inventive and yes to Mizi having a guardian. Everything in th
 - **Ties to what the vault already has.** Heperu and Phan stay as the scientists. Ardmore sits above all of them, which fits the 2026-11-16 ruling that the ANAKT are her own unit; these four are the people who raised the six before she used them. [invented]
 - **Voice.** All four are Sky People and use contractions. None should sound like a villain in a speech. Each one is courteous about the child they harmed, which is how the harm shows.
 
+#### Millie's answers on the guardians, and her emphasis (chat, 2026-12-04)
+
+Her "yes" answered my two questions, so I read it this way. Correct me if I misread it.
+
+- **Sua and Ivan share one guardian.** I put Colonel Nigeh in that seat, since she is the one the humans call "Mother". Unsha's canon traits (ledger talk, neglect, a business on the side) do not disappear; he stays in the proposal above as the general who bankrolls the program and holds the contracts, and the guardian role for both siblings is Nigeh's. [inferred, easy to flip]
+- **Shine killing Mizi's mother at the purchase stays.** [Millie's yes]
+- **The emphasis Millie asked for:** the RDA humans are as alienated from humanity as the Segyein are. She wants that to show in how they talk and act, so the AU's "aliens" are not only the sky-blue ones.
+
+How it can show on the page [inferred, for Millie to take or leave]:
+
+- **Their words come from a ledger.** They say asset, loss, return, unit, acclimation, placement, and they say them gently. A Recom is a "unit" and a child in the Gardens is a "placement". Nobody on the RDA side ever says the word "person" about the Recoms.
+- **They have no Earth in them.** They do not hum, cook, swear in a mother tongue or mention a home. Earth is a market, a posting, a place a transport leaves from. Compare any Sky People character the vault already writes warmly, and the gap is visible.
+- **Contractions stay, warmth does not.** They use contractions as Sky People do. The register is clipped, polite and procedural, and it sits oddly beside Hyuna's loud mess or Mizi's chatter.
+- **They mirror the Segyein.** The Segyein treat humans as pets for an entertainment industry. These RDA officers treat Recoms and Na'vi the same way for a war industry. Same hands, different uniforms.
+- **Quaritch is the model.** A Recom Quaritch is a human who has stopped being one while still wearing the shape. That is the register here: not cartoon cruelty, but a person who has lost the ability to see the child in front of them.
+- **The Recoms are the ones who hold on.** Ivan's books, Till's songs, Sua's stars, Mizi's flowers and toothbrush are human things kept alive by the people the RDA made. That reversal is the strongest use of the emphasis.
+
 ## 4. Open questions for Millie
 
-- [ ] Approve, change or reject the invented ranks and roles above.
-- [ ] Do Sua and Ivan share one guardian in the AU? As written they have Nigeh and Unsha separately.
-- [ ] Keep or drop the canon event of Shine killing Mizi's mother at the purchase.
+- [ ] Approve, change or reject the invented ranks and roles, and the Nigeh-as-shared-guardian reading above.
+- [ ] Does Unsha stay as the general who holds the contracts, or is he dropped now that Nigeh covers both siblings?
 
 ## 5. Possible theme: "No Chances" (Twenty One Pilots)
 
