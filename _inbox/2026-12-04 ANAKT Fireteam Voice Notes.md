@@ -47,6 +47,9 @@ Recorded here as a proposal. They become canon when she has them added to the [[
 - **Hyunwoo** is Hyuna's twin brother, and Luka killed him on purpose in the AU. The series has it as an accident, and the AU departs from that.
 - **Till** stays ISFP in the AU. The series' INFP is a source difference, not a fix.
 - **Sua and Ivan** stay siblings in the AU, as the vault has them.
+- **The Segyein** become the RDA, so war instead of the entertainment industry. Millie suggested generals or scientists and left the details to me. The vault already has scientists in that role: Dr. Heperu built Luka's body and Dr. Phan built Hyuna's. My proposal is that Till's owner URAK is a stand-in of the same kind, an RDA science-division handler who kept Till as a prized subject, with the stage-parent manner turned into a lab-and-brass one. The name and rank are still open. [inferred]
+- **Card birthdays and ages** carry into the AU.
+- **Recoms read and write.** All of them were humans, so Ivan's books and Till's lettered graffiti are fine. Think Recom Quaritch. Na'vi watchers cannot read it.
 - **Luka's body.** The ailments (heart, asthma, migraines, purple fingertips) belong to the human body. The Recom body does not have them. Luka still keeps things about himself that he hates.
 
 ## 3. Voice notes per member
@@ -79,7 +82,7 @@ For each: how they sound, the habit that makes a line theirs, and what they woul
 - **Sound.** Rough, hot-tempered, swears at the aliens, refuses orders [wiki]. He is also the gentlest talker in the group about the one person he likes. Fans note he is selfless and shy with Mizi and does not chase her the way Ivan chases him [fan].
 - **Habits.** Humming, already in the vault. Writing songs [card]. Graffiti [card]. Flower art [card].
 - **Graffiti as a Na'vi-world problem.** Canon graffiti is lettering. Na'vi do not write, so Till's marks in a Mangkwan camp could be ash smears and shapes, and the raiders read them as clan marks, while Mizi reads the letters. [inferred, optional]
-- **Hates** URAK, his owner, who treated him as a stage parent would [card, wiki]. The AU needs a stand-in for the Segyein. That choice is Millie's.
+- **Hates** URAK, his owner, who treated him as a stage parent would [card, wiki]. In the AU URAK becomes an RDA figure (see Millie's answers).
 - **Would not say.** A plain sentence about being hurt. It comes out as noise, a song, a flower left somewhere.
 
 ### Sua, The Clematis
@@ -97,9 +100,8 @@ For each: how they sound, the habit that makes a line theirs, and what they woul
 
 ## 4. Open questions for Millie
 
-- [ ] What stands in for the Segyein and for Till's owner URAK?
-- [ ] Do the card birthdays and ages carry into the AU?
-- [ ] Do Recoms read and write in the AU (Ivan, Till's graffiti), with Na'vi unable to read it?
+- [ ] Name and rank for Till's owner's RDA stand-in (role proposed above).
+- [ ] Which Segyein stand-ins, if any, the others need (Nigeh and Unsha in canon are Sua's and Ivan's owners). I have not researched them and have not mapped them.
 
 ## 5. Possible theme: "No Chances" (Twenty One Pilots)
 
