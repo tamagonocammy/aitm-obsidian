@@ -90,6 +90,35 @@ Voice notes: [[Astikasya Accent Reference#Sänrri te Tsawtral Hikari'ite]]
 - **Towa** (her ikran) is **blue**, ruled by Millie on 2026-11-29: "literally Trash the Dragon" (Twenty One Pilots). Pale or dark shade not ruled. See [[Rulings Log]]. The name is Japanese but sounds Na'vi as well, and it is a Hololive reference (TMT). Ruled by Millie, 2026-11-11; the Character Database's *Zìsya* is superseded.
 - When drunk everything becomes extremely interesting and needs a thorough explanation, and she sings. (ruled by Millie, 2026-11-14; see [[Rulings Log]])
 - **Height (ruled 2026-11-23):** 2.58 m as an adult (human base 155 cm; × 5/3). See [[Rulings Log]] ("Ruled on 2026-11-23: Na'vi heights").
+- **Ruled 2026-11-24 (friends):** with [[Ketxe]] she is the most well-behaved girl in class and Ketxe is the bad influence; she never stops being well-behaved and she loves her friend. [[Tsu'ong]] and Ketxe accept her because she is headstrong, kind, means it, and has no hidden agenda. [[Tsu'lan]] and [[Tsa'rawm]] are protective of her in a "dumb friend" way, for example shoving food at her ("yo dreamwalker taste this").
+- **Ruled 2026-11-28 (forced tsaheylu):** Ketxe knows forced tsaheylu from the inside, so she is among the first to receive Sänrri's teaching on resisting and mastering it.
+- **Ruled 2026-11-24 and 2026-11-26 (warm platform):** the warm platform custom is approved, with Sänrri's kotatsu skirt. The custom is called *somtskxe*. See [[Sheltering Falls]] and the scenes in `_inbox/2026-11-22 Warm Platform Scenes.md`.
+- **Epithet, chosen by Millie 2026-11-30:** **Yapayä Rolyu**, *Singer of the Mist*, the affectionate name her friends use. *yapay* "mist" with the genitive *-ä*, then *rol* "sing" with *-yu* "one who does it". Every piece parses on Reykunyu (2026-11-30), but "singer of mist" is our title, not an attested idiom. Everyday order: *Rolyu yapayä*.
+
+## Proposals (not canon)
+
+> [!warning] Proposals, not canon
+> Everything under this heading is a proposal. It becomes canon only when Millie rules and the Rulings Log records it.
+
+### The Unseized (formal epithet, still open)
+
+Na'vi has no word for "seize". Neighbors on Reykunyu: *spe'e* capture, *stä'nì* catch, *yìm* bind, *fyep* grasp, *äzan si* force.
+
+1. **Ke spawne'ea Sänrri**, *the uncaptured Sänrri* (recommended). Negated passive participle of *spe'e*, like *apawnon* and *alawnonu* in the Nine's titles.
+2. **Sänrri a tsaheylul ke tsun spe'e**, *Sänrri, whom the bond cannot capture*.
+3. *Layroa Sänrri*, *free Sänrri*. Not recommended: *alayro* is already Ketxe's title.
+
+Options 1 and 2 are grammatical but not attested idioms.
+
+### Optional tender form
+
+**Rolyutsyìp**, *little singer*. *-tsyìp* is free on nouns, but it is not attested on *-yu* words.
+
+### Open: her ikran's name
+
+Her frontmatter lists the ikran as Towa and the body says Zìsya. Towa is the name used in the Rulings Log (blue, 2026-11-29). Which is right is Millie's call.
+
+Source: project draft `2026-11-30-sanrri-epithets-proposal.md` (words checked live on Reykunyu 2026-11-30).
 
 ## Appears in
 

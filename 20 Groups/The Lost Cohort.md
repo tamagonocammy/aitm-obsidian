@@ -42,3 +42,7 @@ views:
       - note.status
       - note.mbti
 ```
+
+## Notes
+
+- **Ruled 2026-11-24:** Sänrri's line to Apayì, "We were lost together", answers the open question above about why the group is called Lost. The 20 relationship arrows between Sänrri, Rängay, Pxayu, Apayì and Pamyaw are in [[Relationship Lore]] ("Lost Cohort arrows").

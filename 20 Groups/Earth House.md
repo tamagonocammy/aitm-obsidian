@@ -48,3 +48,12 @@ views:
       - note.status
       - note.mbti
 ```
+
+## Proposals (not canon)
+
+> [!warning] Proposals, not canon
+> Everything under this heading is a proposal. It becomes canon only when Millie rules and the Rulings Log records it.
+
+### Chocolate at the Falls
+
+Chocolate is a human treat the Astikasya have never tasted. Earth House people are the natural source: [[Ojelo Gabel]] could turn it into a bet, [[Lilique Kadoka Lipati]] and [[Martin Upmont]] could count it, [[Chuchu]] could hide that she saved it. The options, the game research and the reaction sketches are in [[Food & Cuisine]] and [[Nika]], under Proposals.

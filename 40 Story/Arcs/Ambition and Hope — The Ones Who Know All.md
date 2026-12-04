@@ -161,3 +161,14 @@ views:
       - note.language
       - note.status
 ```
+
+## Proposals (not canon)
+
+> [!warning] Proposals, not canon
+> Everything under this heading is a proposal. It becomes canon only when Millie rules and the Rulings Log records it.
+
+### Sänrri's teaching as the third half of the consent rule
+
+If the childhood stages on [[Education]] are accepted, children learn two halves of consent (ask first, and the other person may refuse) and nobody teaches the third half, what to do when your no is ignored. Sänrri's teaching on resisting forced tsaheylu would fill that gap. Open: whether it counts as the third half.
+
+Source: `_inbox/2026-12-04 How Children Learn Kuru Consent.md`.

@@ -37,6 +37,19 @@ canon: "confirmed"
 - **Old bond:** [[Sänrri]] (helped Tomori transition into Na'vi body at RDA Sci-Ops)
 - **Unspoken bond:** Miri (he is rebuilding her prosthetic as a silent thank-you)
 
+## Proposals (not canon)
+
+> [!warning] Proposals, not canon
+> Everything under this heading is a proposal. It becomes canon only when Millie rules and the Rulings Log records it.
+
+### Chocolate for the Nine (scene draft)
+
+Millie's idea, 2026-12-04: Nika brings chocolate for the Nine, [[Nì'syu]], [[Mìreya]], [[Syulang]] and [[Sänrri]] (thirteen pieces), and they are okay with it. Millie said in chat that chocolate is safe for Na'vi; that is not yet in the Rulings Log. In the draft she takes the foil off in the stairwell so no metal reaches Na'vi hands (Three Laws), and the scene falls after the Siege, in the circle of [[Kava with the Nine]]. Where she got the bar is left unsaid and is open.
+
+The scene draft (`2026-12-04 Chocolate with the Nine`, a scene) is on Millie's computer in `_inbox`, not yet in the backup repo, and stays its own file.
+
+Source: project draft `2026-12-04-chocolate-with-the-nine.md`.
+
 ## Appears in
 
 ```base
