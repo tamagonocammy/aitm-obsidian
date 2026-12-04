@@ -34,7 +34,11 @@ Nobody spoke for a few seconds.
 
 "I think so, ma'am."
 
-"Pull it before someone decides to be sentimental and file it under personal effects. It tested beautifully." She turned her cup a quarter turn on its saucer. "And have Placements send up the new girl's profile. Dark hair. She'll want the dress."
+"Who did it?"
+
+"A Spear, ma'am. Txewan, according to the field report."
+
+"Txewan." Nigeh tried the name once and laughed, a short bright burst, and covered her mouth with two fingers. "Ha! Oh, the poor thing. Does Txewan know what that cost us? A little knife, a little mist, and Txewan will go to bed pleased." She dabbed at one eye. "Pull it before someone decides to be sentimental and file it under personal effects. It tested beautifully." She turned her cup a quarter turn on its saucer. "And have Placements send up the new girl's profile. Dark hair. She'll want the dress."
 
 The aide wrote it down. He wrote it exactly the way she'd said it.
 
@@ -42,9 +46,17 @@ General Unsha had his reading glasses on and was scrolling through a spreadsheet
 
 "General, the deployment order came from the late Gen. Ardmore's office," the aide said.
 
-"Then I'd like her signature on the loss, and I'll bill her estate." He smiled at the room. He had a pleasant smile. "That's a joke, Major. You can stop looking at me like that."
+"The field report names Rewon and Tsu'ong as the Spears who finished him, General."
+
+"Rewon and Tsu'ong." Unsha put the glasses down. "HA! They'll hang that on a wall, I suppose. Poor creatures. They won an afternoon and they think they won the war." He shook his head with real tenderness. "Then I'd like her signature on the loss, and I'll bill her estate." He smiled at the room. He had a pleasant smile. "That's a joke, Major. You can stop looking at me like that."
 
 Major Urak had been looking at the table. He was a big man in a uniform that hadn't been tailored for him, and his knuckles, resting on the tabletop, were scarred white across the tops. "Till," he said. The word came out low. Then it didn't. "That boy cost me more than your whole quarter. I put six years into him. Six! I fed him, I trained him, I sat through every one of his tantrums, and you want to tell me he's dead on a rock behind a waterfall? You lost my investment on what? On a WATERFALL?" His hand came down. The tea in Nigeh's cup shivered. "On what--"
+
+"Who?" Urak said.
+
+"Tsa'rawm and Ketxe, Major. Tsa'rawm used an AMP suit chainsaw." The aide checked the line twice. "Ours, sir. He stole it."
+
+Urak stared at him. Then he barked a laugh, one flat note, and slapped the table again. "HA! He STOLE it. My boy goes down to RDA property, with RDA steel, and that creature thinks it's a gift from his god. Put the chainsaw on the loss report. Put it on, I want it itemized." His voice cracked on the last word, and he glared at the room as if it had done that.
 
 "A waterfall, Major," said Unsha mildly. "A very large one."
 
@@ -76,9 +88,15 @@ He'd said nothing since he sat down. He was a thin, careful man with one pen in 
 
 "Unit Luka. Is he conscious?"
 
-"He's sedated, Doctor. The surgeons say the facial wounds will take time. He kept asking for you."
+"He's sedated, Doctor. The surgeons say the facial wounds will take time. He kept asking for you. And he keeps saying a name, sir, when the sedation thins."
 
-His pen hand moved toward his pocket and stopped. "I'll want the backup logs before I see him," he said. "All of them. The last three sync points, and the one from the night before the push. Bring them to my office, not the infirmary."
+"Which?"
+
+"Tomori."
+
+Heperu said it back quietly. "Tomori." Then he laid his pen on the clean sheet of paper and squared it to the edge.
+
+His eyes stayed on the pen. "I'll want the backup logs before I see him," he said. "All of them. The last three sync points, and the one from the night before the push. Bring them to my office, not the infirmary."
 
 "The casualty list, sir--"
 
@@ -114,6 +132,7 @@ Urak stayed in his chair. He was counting on his fingers, one hand and then the 
 
 - **Established in the vault:** the four ANAKT deaths and their killers (see the Siege arc note and the 2026-11-12 rulings), Mizi alive and missing, Luka escaped to RDA lines wounded, Ardmore dead before the Occupation (ruled 2026-11-16), Dr. Heperu and Dr. Phan as the scientists behind Luka's and Hyuna's bodies.
 - **Taken from the wiki [wiki]:** each guardian's manner. Nigeh's narcissism and replacement habit, Unsha's ledger coldness and rivalry with Urak, Urak's greed and temper, Phan forgetting Hyuna (and who she was), Heperu's focus on Luka, Shine's real, uncomprehending care for Mizi.
+- **Added on Millie's note (2026-12-04):** the guardians laugh ("HA!") at the Spears who killed their units and pity them in the same breath. In the vault: Txewan killed Sua; Rewon and Tsu'ong were the two Spears against Ivan; Tsa'rawm and Ketxe killed Till with the AMP suit chainsaw Tsa'rawm stole (Rulings Log). Hyuna's killer, Kaymi, is not named because Phan does not ask. Luka murmuring "Tomori" under sedation ties to the 2026-11-16 ruling that his fixation on Tomori/Sänrri mirrors Quaritch's on Jake.
 - **Invented, not in the vault or the wiki:** the Bridgehead briefing room, every rank and the aide, Nigeh's MOTHER pin, the replacement girl, the interview in the white dress, "Placements", Urak's six years with Till, Unsha's four-year cost for Ivan, the late Gen. Ardmore's office signing the deployment order, Phan's one leg, Luka asking for Heperu and the sync points, Shine's soup line, and the filing of the losses.
 - **Unsha's and Urak's rivalry** comes from the wiki (competing business territory). The loss-filing argument is invented.
 - **The emphasis Millie asked for:** these RDA humans are as alienated from humanity as the Segyein. The ledger words, the absence of any Earth, and nobody in the room using the word "person" are how the scene shows it.
