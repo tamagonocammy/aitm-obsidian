@@ -137,10 +137,23 @@ How it can show on the page [inferred, for Millie to take or leave]:
 - **Quaritch is the model.** A Recom Quaritch is a human who has stopped being one while still wearing the shape. That is the register here: not cartoon cruelty, but a person who has lost the ability to see the child in front of them.
 - **The Recoms are the ones who hold on.** Ivan's books, Till's songs, Sua's stars, Mizi's flowers and toothbrush are human things kept alive by the people the RDA made. That reversal is the strongest use of the emphasis.
 
+#### After the Siege: how the guardians react (sketch, invented)
+
+Millie's idea, 2026-12-04: after the Siege they are furious about the lost investment, not the lost children. These are voice sketches of a few lines each, not a scene. The dead and the living are as the vault has them: Sua, Ivan, Till and Hyuna dead, Mizi alive and lost in the mist, Luka escaped. All four speak with contractions. [invented]
+
+- **Nigeh** hears that Sua is dead and asks how the recruitment footage will be handled. "Do we still have her last interview? It's going to test beautifully." The replacement is already in the building.
+- **Unsha** pulls up Ivan's file. "Three years of training, two placements, and he's lost on a ridge to a family with a one-armed crossbow? Find me whoever approved that deployment." He does not ask who Notä is.
+- **Urak** takes it the loudest, and the worst of it is arithmetic. "That boy cost me more than your whole quarter. You lost my investment on what? On a waterfall?" He is also the first to ask whether a recording of Till's last song exists, because dead artists sell.
+- **Phan** does not react. A staff officer has to remind Phan that Hyuna was theirs.
+- **Heperu** is the only one who goes quiet, and only because Luka is the one asset still out there. He asks for the backup logs first, before the casualty list.
+- **Shine** asks whether Mizi was found and if she has eaten. She means it. Nothing in her sentence is about Mizi as a person, which is the point of the emphasis above.
+
+Ardmore is already dead, so none of them has a boss left to report the loss to. That is part of why they sound so petty: they are arguing over ledgers with nobody left to audit them.
+
 ## 4. Open questions for Millie
 
-- [ ] Approve, change or reject the invented ranks and roles, and the Nigeh-as-shared-guardian reading above.
-- [ ] Does Unsha stay as the general who holds the contracts, or is he dropped now that Nigeh covers both siblings?
+- [x] Ranks and roles, the Nigeh-as-shared-guardian reading and Unsha as the contract holder: approved in chat 2026-12-04 ("yeah yea"). Still a proposal until she has them added to the [[Rulings Log]].
+- [ ] Does the post-Siege reaction sketch match what you had in mind, or should it become a full scene?
 
 ## 5. Possible theme: "No Chances" (Twenty One Pilots)
 
