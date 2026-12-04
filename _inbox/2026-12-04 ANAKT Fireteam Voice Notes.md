@@ -98,10 +98,19 @@ For each: how they sound, the habit that makes a line theirs, and what they woul
 - **Temper.** She slaps when she is overloaded and apologizes after. [wiki] Keep it rare and keep it hers.
 - **Would not say.** She does not name Sua unless someone else does first.
 
+### Stand-ins for the Segyein owners (proposal, roles only)
+
+Millie said to make these up, and that the Segyein become the RDA, with generals or scientists. I give roles and manner and leave the names to her. Canon facts come from TV Tropes [wiki].
+
+- **Till's owner URAK.** Canon: a stage-parent type who stayed in Till's life; Till dislikes URAK by name on his card. AU: an RDA science-division handler who kept Till as a prized subject. Already proposed above.
+- **Sua's owner Nigeh.** Canon: Sua's alien "mother", who raised her like a doll that does not talk back. Her older adopted sister Hia was Nigeh's pet as well. Nigeh also marketed Sua and Ivan as models. AU: an RDA officer-guardian, the kind who raises a child for a program and calls it family. Keeps the "mother" word in Sua's mouth as something flat and careful. Because Sua and Ivan are siblings in the AU, Millie may want a single guardian for both; that is her call.
+- **Ivan's owner Unsha.** Canon: bought Ivan as a present for his wife, showed him off as a trophy, and later called Ivan an investment that was worth the loss. AU: an RDA general or procurement officer who thinks of Ivan as an asset on a ledger. This fits Ivan's "ignorance and disrespect" dislike: he has spent his life being talked about by someone who never used his name.
+- **Heperu** (Luka's owner in canon) is already Dr. Heperu in the vault as the scientist behind Luka's body. Nothing to add.
+
 ## 4. Open questions for Millie
 
-- [ ] Name and rank for Till's owner's RDA stand-in (role proposed above).
-- [ ] Which Segyein stand-ins, if any, the others need (Nigeh and Unsha in canon are Sua's and Ivan's owners). I have not researched them and have not mapped them.
+- [ ] Names and ranks for the three stand-ins, and whether Sua and Ivan share one guardian in the AU.
+- [ ] Name and rank for URAK's stand-in is the first of those three.
 
 ## 5. Possible theme: "No Chances" (Twenty One Pilots)
 
