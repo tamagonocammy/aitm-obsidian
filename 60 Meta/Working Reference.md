@@ -65,7 +65,7 @@ The Haykxas are a chosen family: Kayan adopted Tsa\'rawm, and Lamaytxa and Sänu
   ----------- -------------- ------------- ------------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------
   Tsa\'rawm   Denji          Adult         The Thunderous (Scarred Spear)                    Carries a chainsaw stolen from an AMP suit; expert direhorse rider; executed Till in the Siege; mate of Rewon
   Rewon       Asa Mitaka     Adult         The Unerring (Balanced Spear)                     Calm voice of reason; best archer of the family; face scar from her first thanator, the day she met Tsa\'rawm
-  Kayan       Aki Hayakawa   Adult         Mowarsiyu (advisor to the Olo\'eyktan)            Stoic, blunt, deeply attached; gave the Balanced Spear to Rewon and declined the title of Tenth Spear
+  Kayan       Aki Hayakawa   Adult         Mowarsiyu (advisor to the Olo\'eyktan)            Controlled, blunt, deeply attached; gave the Balanced Spear to Rewon and declined the title of Tenth Spear
   Txolaw      Angel Devil    Adult         Spiritual sensitive; crafter of the Nine Spears   Legendarily lazy; avoids touch except Kayan\'s; transitioned through the Eye of Eywa
   Lamaytxa    Power          Adult         Hunter and blood-letter                           Speaks archaically, lies freely, very self-important; fond of Kobeni (\"funny for a pinkskin\")
   Sänume      Nayuta         Young adult   Healer apprentice                                 \'Ipxerey\'s finest student; trailed by a nantang pack she does not call pets; trauma from her late mother Txalay (Makima); partner and rival of \'Eweyn
@@ -121,7 +121,7 @@ Both groups were held in Mangkwan captivity under Varang. They escaped and retur
 
   Name     Source          Role                 Key notes
   -------- --------------- -------------------- --------------------------------------------------------------------------------------------------------------------------------
-  Rängay   Taki Shiina     Spiritual musician   Stern, strict about ritual; transitioned through the Eye of Eywa; mate of Txafwe; mother of Nìla (13) and Mowpay (11)
+  Rängay   Taki Shiina     Spiritual musician   Stern, strict about ritual; transitioned through the Eye of Eywa; mate of Txafwe; mother of Nìla (13) and Mawpay (11)
   Pxayu    Soyo Nagasaki   Nurturer             Deep fear of abandonment; mimicked Mangkwan ceremonies in captivity and was horrified by it; mother of Lawarey (10) with Apayì
   Apayì    Anon Chihaya    Social perceptive    Kept spirits alive in captivity; posed as Mangkwan to reach Tsu\'lan and arrange the rescue
   Pamyaw   Raana Kaname    Wandering spirit     Joined because Sänrri \"made things interesting\"; no stated mate or family

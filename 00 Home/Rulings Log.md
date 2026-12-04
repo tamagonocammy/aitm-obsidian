@@ -406,3 +406,10 @@ Accepted from `_inbox/2026-11-28 Navigating - The Walk Up to the Falls.md`. Mill
 - **The free dance is held on arrival.** A homecoming counts as an occasion for the laysrew in this scene. Nobody speaks to the Scattered Ashes; they listen from the last bend.
 - **The invented details in the draft are accepted**: the mist too thick for ikran, the ten paces, Lì'may's escape to the trail and the pebble, the leaf in Sänrri's pouch, Lawarey's stone (its meaning stays hers), Txafwe's flinch at the first drum, Pamyaw's flute, 'Ipxerey's hands in the water, and the mist lifting without anyone naming the child. Credits stay: Notä is by @lindholm_lizzie.
 - **Not ruled:** how the clan formally receives the Scattered Ashes later, and whether *laysrew* is confirmed as Na'vi (it is a vault coinage; Reykunyu has only *srew*).
+
+## Ruled on 2026-12-04: Kayan is controlled, not cold
+
+- **Kayan is not detached.** His calm is effort. Underneath it he feels every loss and every risk at full strength, gets attached easily, and is afraid of losing his people. This follows the Chainsaw Man wiki's Aki, whose "air of cold detachment" is a façade over a man who cries for his comrades, and Millie's ruling today ("he's not nonchalant, he's very chalant, he's a Hayakawa").
+- **How it shows:** he keeps every day full, hides it when he is ill so nobody fusses over him, and holds everything in until it comes out all at once in sobbing or shouting. This agrees with the 2026-11-14 ruling that he cries over each sibling when drunk.
+- **Wording:** Kayan's note and the Working Reference now say "controlled" where they said "stoic" and "cold". Older records (AU Analysis, the drunk-personalities inbox note) keep their original wording.
+- **Not ruled:** any backstory for his family loss; the wiki's Gun Devil loss has no Na'vi counterpart in the vault.
