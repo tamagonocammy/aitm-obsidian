@@ -101,7 +101,7 @@ How it can show on the page **[inferred]**:
 
 ### After the Siege
 
-The guardians' reaction is a scene: [[2026-12-04 Loss Report - The Guardians After the Siege]]. It rests on what the vault already has (Sua, Hyuna, Ivan and Till dead, Mizi alive and missing, Luka escaped wounded to RDA lines, Ardmore dead, Tomori Takamatsu as the former RDA Sci-Ops scientist who is now Sänrri) and kills no defender. In draft 2 the guardians are corporate and comfortable until the aide names Tomori Takamatsu as the one who taught the Falls to resist the forced tsaheylu, and then they are afraid; the RDA learning this is an invention, not a ruling. whether any named Astikasya character dies is still undecided.
+The guardians' reaction is a scene: [[2026-12-04 Loss Report - The Guardians After the Siege]]. It rests on what the vault already has (Sua, Hyuna, Ivan and Till dead, Mizi alive and missing, Luka escaped wounded to RDA lines, Ardmore dead, Tomori Takamatsu as the former RDA Sci-Ops scientist who is now Sänrri) and kills no defender; whether any named Astikasya character dies is still undecided. In draft 3 the guardians are corporate and comfortable. They already know who Tomori Takamatsu is, because they kept tabs on her and filed her as low priority on a note that relays Quaritch calling her "a small thing", and they are afraid that the small thing is the one who beat them. The scene ends on a teased Quaritch: a file-access line and an unanswered comm light. The file, the note and the tease are inventions, not rulings.
 
 ### Possible theme: "No Chances" (Twenty One Pilots)
 
