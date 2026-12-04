@@ -109,10 +109,22 @@ Millie said to make these up, with the Segyein becoming the RDA and the roles be
 - **Urak (Till's guardian).** Canon: greedy, born low, insecure about looking human-like, a stage-mom type who beat Till to suppress his rebellion and entered the show to get money. He is implied to have raped Till or allowed it as punishment [wiki, a flashback; handle carefully]. AU: a lower-born RDA officer chasing a payout, Unsha's rival. This replaces my earlier "science-division handler" idea, which did not fit his greed.
 - **Shine (Mizi's guardian).** Not asked about, but she is in the same section. Canon: gentle, jellyfish-like, loved Mizi in her own way, accidentally crushed Mizi's mother and then bought her. AU: an RDA figure who was kind to Mizi without understanding her. Millie decides whether Mizi gets one at all.
 
+#### Proposed ranks and roles (invented for the AU, Millie's go-ahead 2026-12-04)
+
+Millie said to get inventive and yes to Mizi having a guardian. Everything in this block is my invention, so it is **[invented]** and not canon. I kept the canon names as human surnames, the way the vault already does for Dr. Heperu and Dr. Phan, so the cast stays recognizable. Nothing below contradicts a canon fact above; it adds rank, setting and manner.
+
+- **Colonel Nigeh, Gardens program director.** She runs the recruitment and public side of the Gardens, the glossy brochures and the "family" language. She is addressed as "Mother" by the children in her charge and nobody else may use it. When Sua dies she gives interviews for a month and then forgets the name. Her office has a wall of framed faces, with a replacement hung the same week.
+- **General Unsha, quartermaster and procurement.** He controls the supply line and runs a salvage and trade side business out of it, which is where his rivalry with Urak comes from. Ivan came to the household as a gift for his wife, and the card's adoption day is that day. He speaks about people in ledger words (assets, losses, returns) and says them politely. After Ivan's death he writes the loss off and, privately, stops adopting.
+- **Major Urak, Gardens training officer.** Promoted from the ranks and never let forget it. He is chasing a bonus tied to the program's results and treats Till's talent as the way to get it. He resents Unsha's easy money and Unsha's polish. Violent, loud, and always counting what Till has earned him. Handle his worst canon act as off the page, as the note says above.
+- **Dr. Shine, Gardens child-welfare and acclimation scientist.** The soft-spoken one. Her cruelty is that she does not notice she has done anything. She loved Mizi as a prized animal and kept her comfortable, so Mizi arrived in the Gardens not understanding how bad the world was. Her office has a tank of floating things, a small nod to her jellyfish look in canon. If Millie keeps the canon event of Mizi's mother dying by Shine's carelessness, it happens at the purchase, and Shine remembers only that Mizi looked pitiful.
+- **Ties to what the vault already has.** Heperu and Phan stay as the scientists. Ardmore sits above all of them, which fits the 2026-11-16 ruling that the ANAKT are her own unit; these four are the people who raised the six before she used them. [invented]
+- **Voice.** All four are Sky People and use contractions. None should sound like a villain in a speech. Each one is courteous about the child they harmed, which is how the harm shows.
+
 ## 4. Open questions for Millie
 
-- [ ] Names and ranks for the RDA stand-ins of Nigeh, Unsha, Urak and Shine, and whether Sua and Ivan share one guardian in the AU.
-- [ ] Whether Mizi has a guardian in the AU at all.
+- [ ] Approve, change or reject the invented ranks and roles above.
+- [ ] Do Sua and Ivan share one guardian in the AU? As written they have Nigeh and Unsha separately.
+- [ ] Keep or drop the canon event of Shine killing Mizi's mother at the purchase.
 
 ## 5. Possible theme: "No Chances" (Twenty One Pilots)
 
