@@ -1,0 +1,11 @@
+# Kept out of git, same as push-vault-to-github.sh
+.DS_Store
+.obsidian/
+.venv/
+__pycache__/
+90 Sources/
+_backup_*
+99 Archive/*.pdf
+99 Archive/*.docx
+catppuccin-bandito-mocha/
+*.terminal
