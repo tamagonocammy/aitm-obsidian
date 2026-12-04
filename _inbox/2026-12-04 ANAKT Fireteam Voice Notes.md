@@ -139,6 +139,8 @@ How it can show on the page [inferred, for Millie to take or leave]:
 
 #### After the Siege: how the guardians react (sketch, invented)
 
+Millie asked for a full scene on 2026-12-04: [[2026-12-04 Loss Report - The Guardians After the Siege]].
+
 Millie's idea, 2026-12-04: after the Siege they are furious about the lost investment, not the lost children. These are voice sketches of a few lines each, not a scene. The dead and the living are as the vault has them: Sua, Ivan, Till and Hyuna dead, Mizi alive and lost in the mist, Luka escaped. All four speak with contractions. [invented]
 
 - **Nigeh** hears that Sua is dead and asks how the recruitment footage will be handled. "Do we still have her last interview? It's going to test beautifully." The replacement is already in the building.
