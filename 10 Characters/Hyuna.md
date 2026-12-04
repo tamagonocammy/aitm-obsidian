@@ -31,6 +31,25 @@ Hyuna was the radiant, terrifying heart of the ANAKT Fireteam: a paradox of bril
 - **Twisted bond:** [[Luka]] (killed her twin brother Hyunwoo; she could never stop orbiting him)
 - **Killed by:** [[Kaymi]] (died laughing; given warrior's burial)
 
+## Voice and personality notes (proposal, 2026-12-04)
+
+> [!note] Proposal, not canon
+> From Millie's *3D LIVE Alien Stage Museum in 2372* card, TV Tropes **[wiki]**, Tumblr fan posts **[fan]** (fan interpretation) and my own reasoning **[inferred]**. Millie's chat answers of 2026-12-04 are marked as such and are not yet in the [[Rulings Log]]. Recoms use contractions in speech. Group-wide material (the RDA guardians, the alienation emphasis, the theme) is in [[ANAKT Fireteam]].
+
+**Card [card].** ID 020126. Born Sep 5, age 27. 181 cm, 67 kg, RH+A. ANAKT Garden, 49th generation, The Human Rebels. Likes: Cigs and Booze. Dislikes: Unknown. Skill: Copycat. Human-body figures, not applied to the Na'vi body.
+
+**Millie's answers (chat, 2026-12-04).** Hyunwoo was Hyuna's *twin* brother, and Luka killed him on purpose in the AU. The series has it as an accident (Hyunwoo's head hit a rock in a fight Luka caused) **[wiki]**, and the AU departs from that.
+
+**Sound.** Loud, warm, cool-big-sister. Teasing nicknames ("sweetheart"), no sense of personal space, nuzzles and kisses faces **[wiki]**. She laughs too loud for the room.
+
+**Habits.** Lollipops (canon oral fixation) **[wiki]**, plus cigs and booze from her card **[card]**. Sunglasses when she breaks into somewhere **[wiki]**. The left prosthetic leg is already in this note.
+
+**Copycat [card].** She mimics. Give her the habit of repeating another character's phrase back in that character's voice, which is how she teases Ivan and how she mocks a Mangkwan captain safely **[inferred]**. It also lets her pick up Na'vi phrasing faster than the others.
+
+**Under it.** A sad clown: the cool, goofy, rebellious older sister hides a brother she lost years ago **[wiki]**. She does not talk about Hyunwoo. She talks about Luka as a bet she keeps placing **[inferred]**. She would not make a direct plea; she jokes toward it and stops.
+
+**Guardian.** Dr. Phan, canon's indifferent "most superior" scientist who forgot Hyuna entirely, is already the scientist behind her body in the vault; see [[ANAKT Fireteam]] **[wiki]**.
+
 ## Appears in
 
 ```base

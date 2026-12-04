@@ -35,6 +35,27 @@ canon: "confirmed"
 
 - **Status.** Dead (confirmed by Millie, 2026-11-12). Before Luka, no Recom had more Astikasya against him.
 
+## Voice and personality notes (proposal, 2026-12-04)
+
+> [!note] Proposal, not canon
+> From Millie's *3D LIVE Alien Stage Museum in 2372* card, TV Tropes **[wiki]**, Tumblr fan posts **[fan]** (fan interpretation) and my own reasoning **[inferred]**. Millie's chat answers of 2026-12-04 are marked as such and are not yet in the [[Rulings Log]]. Recoms use contractions in speech. Group-wide material (the RDA guardians, the alienation emphasis, the theme) is in [[ANAKT Fireteam]].
+
+**Card [card].** ID 010310. Adoption day Feb 14, age 22. 186 cm, 78 kg, RH+B. ANAKT Garden, 50th generation. Likes: Classic Literature. Dislikes: Ignorance and Disrespect. Skill: Starting a fire using rocks. Human-body figures, not applied to the Na'vi body.
+
+**Millie's answers (chat, 2026-12-04).** Ivan and Sua stay siblings in the AU, as this note has them. In the series they are not related by blood; Ivan treats Sua like a little sister and she finds him annoying **[wiki]**.
+
+**Sound.** Mannerly, helpful, smiling. Fans read him as the "good boy" of the group, kind to fans **[fan]**. The smile covers a man who thinks he cannot feel ordinary things **[wiki]**. With Till and Sua he is a loving bully **[wiki]**.
+
+**Habits.** Counts and corrects: in [[2026-12-01 Bone-Reading]] he does the math on the bid out loud. He pokes, nudges and follows Till to get him to look at him, and ruins the flowers Mizi gave Till **[fan, wiki]**.
+
+**Fire with rocks [card].** In a camp he is the one who gets a fire going without anyone's tools. Rock on rock stays clear of the Three Laws of Eywa, and in Mangkwan hands it does not matter anyway.
+
+**A tell for Na'vi watchers.** Ivan reads. A Na'vi who sees him with a page learns something about Sky People **[inferred, from the Canon Rule that Na'vi do not read or write]**. Millie confirmed that Recoms read and write, since they were humans.
+
+**Would not say.** "I love you." He says "you're careless," "you forgot the strap," "your left hand is bleeding" **[inferred]**.
+
+**Guardians.** In canon Unsha bought him as a birthday gift for his wife and treated him as an asset. In the AU Nigeh is the guardian Sua and Ivan share, and Unsha stays as the general who holds the contracts; see [[ANAKT Fireteam]] **[inferred, approved in chat]**.
+
 ## Appears in
 
 ```base

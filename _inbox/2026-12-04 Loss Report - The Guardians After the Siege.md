@@ -16,7 +16,7 @@ characters:
 # Loss Report (scene proposal)
 
 > [!note] Proposal, not canon
-> Full scene for Millie, built from the sketch in [[2026-12-04 ANAKT Fireteam Voice Notes]]. The guardians' ranks and roles, their lines, and every object in the room are invented. The ANAKT outcomes are the vault's: Sua, Ivan, Till and Hyuna dead in the Siege, Mizi alive and missing, Luka escaped wounded to RDA lines. Ardmore is already dead. No defender dies and no named Astikasya character is touched. The scene stays a what-if until Millie rules. Every speaker is a Sky People human and uses contractions; no Na'vi is in the room.
+> Full scene for Millie, built from the sketch in [[ANAKT Fireteam]] and the character notes. The guardians' ranks and roles, their lines, and every object in the room are invented. The ANAKT outcomes are the vault's: Sua, Ivan, Till and Hyuna dead in the Siege, Mizi alive and missing, Luka escaped wounded to RDA lines. Ardmore is already dead. No defender dies and no named Astikasya character is touched. The scene stays a what-if until Millie rules. Every speaker is a Sky People human and uses contractions; no Na'vi is in the room.
 
 ## Loss Report
 
