@@ -56,7 +56,7 @@ Major Urak had been looking at the table. He was a big man in a uniform that had
 
 "Tsa'rawm and Ketxe, Major. Tsa'rawm used an AMP suit chainsaw." The aide checked the line twice. "Ours, sir. He stole it."
 
-Urak stared at him. Then he barked a laugh, one flat note, and slapped the table again. "HA! He STOLE it. My boy goes down to RDA property, with RDA steel, and that creature thinks it's a gift from his god. Put the chainsaw on the loss report. Put it on, I want it itemized." His voice cracked on the last word, and he glared at the room as if it had done that.
+Urak stared at him. Then he barked a laugh, one flat note, and slapped the table again. "HA! He STOLE it. My boy goes down to RDA property, with an RDA blade, and that creature thinks it's a gift from his god. Put the chainsaw on the loss report. Put it on, I want it itemized." His voice cracked on the last word, and he glared at the room as if it had done that.
 
 "A waterfall, Major," said Unsha mildly. "A very large one."
 
