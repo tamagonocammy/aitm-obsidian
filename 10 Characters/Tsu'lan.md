@@ -86,6 +86,9 @@ Voice notes: [[Astikasya Accent Reference#Tsu'lan te Palu'vul Sayran'itan]]
 
 - **Ruled 2026-11-16:** Luka's kuru is severed at the end of the Wild Hunt and Tsu'lan carries it back to the Falls. Dying, Luka tells the hunters he is printed and there are more of him above. Tsu'lan cuts it, a parallel to Yuji ending Mahito in *Jujutsu Kaisen Modulo* (chapter 22).
 - **Height (ruled 2026-11-23):** 2.92 m as an adult (human base 175 cm; 173 in source, +2 adult; × 5/3). See [[Rulings Log]] ("Ruled on 2026-11-23: Na'vi heights").
+- **Ruled 2026-11-21 (trivia pass):** he failed the Tsahìk's plant-lore lessons. He cannot hold the long spoken lists of plant uses and cures, and the clan knows it. All of that lore is oral. (Source idea: his fanbook stress item, failing a science subject.)
+- **Ruled 2026-11-24:** protective of [[Sänrri]] in a "dumb friend" way, for example shoving food at her.
+- **Ruled 2026-11-26 (Choso):** Choso is a Death Painting and helps the Disaster curses until his fight with Yuji (Tsu'lan). He is Mangkwan. Through the forced tsaheylu he realizes Tsu'lan is his little brother and that he has many other siblings, the Spears, and he helps them. He also bonds with [[Lamaytxa]] over their blood. His Na'vi name is not chosen.
 
 ## Appears in
 

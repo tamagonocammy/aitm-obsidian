@@ -59,6 +59,10 @@ Rules and exceptions: [[Na'vi Name Case Forms]]
 
 ![[Proverbs and Sayings of the Falls#Tse'hayu — the cook, the blunt perfectionist]]
 
+## Notes
+
+- **Ruled 2026-11-24:** is fussy about the stew at the warm platform (see [[Sheltering Falls]]). Millie liked this on 2026-11-22.
+
 ## Appears in
 
 ```base

@@ -50,6 +50,10 @@ Rules and exceptions: [[Na'vi Name Case Forms]]
 
 ![[Proverbs and Sayings of the Falls#Mitsìyo — the weaver, the clan's emotional anchor]]
 
+## Notes
+
+- **Ruled 2026-11-24:** weaves the big covers for the warm platform custom (see [[Sheltering Falls]]). Millie liked this on 2026-11-22.
+
 ## Appears in
 
 ```base
