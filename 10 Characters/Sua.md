@@ -34,6 +34,23 @@ canon: "confirmed"
 
 **The longer story:** [[Relationship Lore#Txewan's secret: she killed Sua|Txewan's secret: she killed Sua]]
 
+## Voice and personality notes (proposal, 2026-12-04)
+
+> [!note] Proposal, not canon
+> From Millie's *3D LIVE Alien Stage Museum in 2372* card, TV Tropes **[wiki]**, Tumblr fan posts **[fan]** (fan interpretation) and my own reasoning **[inferred]**. Millie's chat answers of 2026-12-04 are marked as such and are not yet in the [[Rulings Log]]. Recoms use contractions in speech. Group-wide material (the RDA guardians, the alienation emphasis, the theme) is in [[ANAKT Fireteam]].
+
+**Card [card].** ID 020211. Born Dec 22, age 23. 158 cm, 48 kg, RH+B. ANAKT Garden, 50th generation. Likes: MIZI, Songs, Stars. Dislikes: Something unfamiliar. Skill: Fast at mental calculations. Human-body figures, not applied to the Na'vi body.
+
+**Millie's answers (chat, 2026-12-04).** Sua and Ivan stay siblings in the AU. They share one guardian: Colonel Nigeh, whom the humans call "Mother"; see [[ANAKT Fireteam]]. On the cards Sua is one year older than Ivan (23 against 22), and in the series they are not related by blood **[card, wiki]**.
+
+**Sound.** Quiet, straight, short. She answers directly and rarely adds to it **[wiki]**. Soft and flat; in [[2026-12-01 Bone-Reading]] her bid is four words.
+
+**Habits.** Stars, songs, mental arithmetic **[card]**. She dislikes something unfamiliar **[card]**, which fits her refusal of the Mangkwan paint above: a new ritual, new faces, and a new body on top of that **[inferred]**. She is jealous in small, specific ways; canon has her give Till a dissected beetle as a gift **[wiki]**.
+
+**With Mizi.** The only voice that changes: warm, a little possessive. With Ivan she treats him as an annoyance **[wiki]**.
+
+**Would not say.** Anything about herself as someone who matters. She plans for Mizi **[wiki]**.
+
 ## Appears in
 
 ```base
