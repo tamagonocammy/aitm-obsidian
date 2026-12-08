@@ -187,3 +187,25 @@ Open: in the Siege, Luka forces a bond on [[Sänrri]]; does she hold, half hold 
 
 Source: Millie's chat of 2026-12-08, folded in from an inbox note that has been removed.
 
+### How Tunskxe and Yoko'fya learned to resist a forced bond
+
+The question: Sänrri learns resistance from the two ancient Toruk Makto, but how did they know it? Being Toruk Makto cannot be the whole answer, since Jake is Toruk Makto and still folds under Varang. Millie's reading: the toruk bond gives an experience, and an experience becomes teachable only once someone who lived through it names it. She calls it the scar. Everything below is proposal.
+
+**Tunskxe survived it.** Once he was held inside another will, in a bond that felt like home, and he fought his way out by holding on to who he was. That is the "will" half: a person who knows what it was to be taken, and what it took to return. Who held him, when, and how are not set.
+
+**Yoko'fya witnessed it.** She was never seized herself. Through Eywa she felt everyone who was, one by one, and refused to let it go on. That is the "hope" half, which fits the ruling that Tunskxe teaches ambition and Yoko'fya teaches hope. Whether what she felt traces back to the Mangkwan, whose founder Txomì is her mate in the 2026-11-15 ruling, is open.
+
+**Together it becomes a teaching.** One lived through it and one carried everyone else's. Counsel is the form that lets a bond survived by one person reach someone who never was seized, which is how Sänrri receives it and how she passes it on to the Nine and then the clan. Jake had the toruk experience but never the lesson, and in the deleted scene he also had no body left.
+
+**Why the Na'vi forgot it.** The Rulings Log says the knowledge is old and largely forgotten. Under this proposal it was learned the hard way by these two, then fell out of use because living in balance gave the Na'vi little reason to keep a defense against another mind, so the childhood teaching on [[Education]] never included it.
+
+**Source parallels.** Checked against the Gurren Lagann wiki's Episode 26 summary: the Anti-Spiral traps the crew in multiverses they cannot leave while they keep their intelligence, and Simon is pulled out by Lord Genome telling him Nia is waiting. The same episode shows the Anti-Spiral laying a hand on Nia's head and draining her through pain, which is the closest image to the Mangkwan's forced bond. Two things to note: the trap is illusion and an argument about sacrifice, not "perfect lives," and Simon's way out comes with counsel from another person, which supports the counsel idea. Kyubey's contract is from memory, not re-checked: it offers a wish while withholding what the contract does. My search returned only excerpts.
+
+Open:
+- [ ] Who or what held Tunskxe, and when? The 2026-11-12 ruling leaves the circumstances of the founding unset, so this must not contradict that.
+- [ ] Did Tunskxe and Yoko'fya know each other in life? The ruling says not to invent it. Here they could combine the teaching only inside Eywa.
+- [ ] Does what Yoko'fya felt include the Mangkwan's forced bonds, given Txomì?
+- [ ] Is "the scar" Millie's word for the teaching, or only a figure for it?
+
+Source: Millie's chat of 2026-12-08.
+
