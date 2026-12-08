@@ -62,6 +62,20 @@ Rules and exceptions: [[Na'vi Name Case Forms]]
 
 - Drunk Syayvi belongs to the flashback arc (Scattered Ashes, Burning Hearts): her cold dignity cracks and she laughs like the girl from before the exile. In the Siege era she is pregnant and does not drink. (ruled by Millie, 2026-11-14; see [[Rulings Log]])
 - **Height (ruled 2026-11-23):** 2.58 m as an adult (human base 155 cm; × 5/3). See [[Rulings Log]] ("Ruled on 2026-11-23: Na'vi heights").
+- **Ruled in chat 2026-12-03:** Sìlpey te Kilvay Syayvi'itu is the child of Syayvi and [[Nì'syu]], born **after the Siege**, some months after the Siege and the Wild Hunt (days apart). "Kilvay" is Syayvi's family line. Gender, pronouns and transition are **not established**, so the ending is -'itu. Source name: Hazuki Togawa (Millie's own coinage, not checked against any anime source). Temperament: quiet, calm like Syayvi, and "a very uppity baby" (read as: wants to be held up and carried). Older lines calling Sìlpey "their son" are the earlier version. Sìlpey has no note of their own yet; Millie chose to keep them inside their parents' notes for now (2026-12-04). See [[Rulings Log]].
+
+## Proposals (not canon)
+
+> [!warning] Proposals, not canon
+> Everything under this heading is a proposal. It becomes canon only when Millie rules and the Rulings Log records it.
+
+### Sìlpey, the baby
+
+1. **Syayvi's cold dignity gives out in front of the baby.** She uses the voice she used for the Scattered Ashes and gets a baby laugh in answer. Small, domestic, and in the vault's register.
+2. **A quiet baby who wants carrying.** Sìlpey does not cry for attention. They go still and lift both arms, which works on everyone in the clan and makes the send-off scene's sling natural.
+3. **Markings and looks:** open. A baby's markings could follow either parent or neither, and no vault note rules it.
+
+Source: `_inbox/2026-12-03 Sìlpey (Hazuki Togawa) Character Proposal.md`. Open: birth date, a newborn naming custom, and whether Sìlpey appears in the send-off scene or only later.
 
 ## Appears in
 

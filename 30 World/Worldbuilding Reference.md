@@ -380,3 +380,64 @@ Updated 2026-11-12 from the [[Rulings Log]]. See the arcs [[The Reckoning]], [[A
 ---
 
 This is a living document. The Astikasya adapt, so should their story.
+
+## Proposals (not canon)
+
+> [!warning] Proposals, not canon
+> Everything under this heading is a proposal. It becomes canon only when Millie rules and the Rulings Log records it.
+
+Na'vi species headcanons, from Millie's chat of 2026-12-03:
+
+### Families have a scent
+
+Each Na'vi family has a general scent. Clan members use it to tell whose child or relative someone is, even without knowing the exact face.
+
+- **Vault today:** nothing on family scent.
+- **Touches:** the Haykxa siblings are adopted and "basically blood" (Rulings Log), Lì'may is adopted, and Sänrri arrived as a human. Open question for Millie: does an adopted child take on the family scent over time, and if so, who notices first?
+
+### Hissing and growling
+
+Hissing is how a Na'vi scolds a child. Growls and snarls are kept for older teens and adults of similar age.
+
+- **Vault today:** nothing. Tsa'rawm roars in [[Kava with the Nine]], but that is a shout and not a scolding.
+- **Touches:** nothing. It could be a species default with clan or personal exceptions.
+
+### Forest Na'vi sleep high
+
+Forest Na'vi have an instinct to sleep higher off the ground.
+
+- **Vault today:** no sleeping custom exists. [[Sheltering Falls]] has trees molded into platforms across cliff levels. [[Notes from Na'viteri]] lists *swaynivi* "family hammock," a word confirmed on Reykunyu (family hammock, from soaia "family" plus nivi "sleeping hammock", Na'viteri 2015-07-31). [[Warming the Falls]] proposes a warm platform with a heated stone ring and a heavy sleeping hide.
+- **Touches:** the Three Laws of Eywa. Beds are shaped wood, not stacked stone. Anything lifted to a high bed is lifted by hand or rope without a pulley.
+
+### Casual and caring tsaheylu
+
+Na'vi with ikran sometimes make tsaheylu casually, without going on a flight. Loved ones also use tsaheylu to understand each other's pain and to care for each other in body and feeling.
+
+- **Vault today:** tsaheylu between lovers appears only in single cases. Txolaw forged Kayan's spear through their private mating bond ([[Txolaw]]). Syayvi learned 'Awll's secret through their bond ([[Scattered Ashes, Burning Hearts]]). Tsa'rawm talks with his direhorses through a continuous bond ([[Tsa'rawm]]). Tsu'lan calms frightened animals through his ([[Tsu'lan]]). Yueyla's bond opens only halfway ([[Yueyla]]).
+- **Touches:** Millie's ruling that tsaheylu is a consenting bond and that the Mangkwan force it through pain, and the parallel of forced tsaheylu as seizing. This item makes the forced bond worse for the Na'vi, since they are used to opening completely. It fits the ruling that the Na'vi never had to fight inside the bond. The Astikasya still never start a forced tsaheylu, and Kiri's exception stands.
+
+### Animal bonds bleed over
+
+Bonding with an animal can spread its behavior into the bond: cravings, territorial moods and similar. Na'vi who bond often with ikran eat more fish and birds and spend more time at height.
+
+- **Vault today:** nothing. The ikran color rulings leave temperaments and bond details open.
+- **Touches:** the consenting-bond ruling and the seizing parallel. The bleed-over should stay mutual and soft, so it never reads as one will taking over another.
+
+### Preparing for battle together
+
+Before a battle, warriors help each other dress and paint, as a bonding ritual right before they commune with Eywa and go out to fight.
+
+- **Vault today:** the ceremonial layer exists. A child's first yellow mark is painted by an elder, and a new Olo'eyktan or Tsahìk is painted yellow and washed clean in the Lake ([[Astikasya Yellow]]). Kaymi repaints Sänrri's yellow lines in [[Prelude to Fire]]. Zìsaw is the clan's body artist ([[Zìsaw]]). The Siege notes say war paint is worn for ceremony in peace and for survival during the Occupation ([[Siege of the Falls]]).
+- **Touches:** the Three Laws. Outfits have no metal clasps or armor. The Occupation contrast could be played against this ritual.
+
+### Other source characters considered (from 2026-11-15)
+
+- **Kamina** (*Gurren Lagann*): needs workshopping; Millie watched TTGL long ago.
+- **Makima** (*Chainsaw Man*): not added; the sexy villainess role is Varang's.
+- **Choso** (*Jujutsu Kaisen*): yes, but how is open. **(Claude)** Options: he joins the Wild Hunt (the Troupe plus whoever joins), or he comes from Tsu'lan's settlement destroyed by the RDA and insists he is Tsu'lan's brother.
+- **Medusa** (*Soul Eater*): maybe after the Hunt; Roneyu's Mangkwan birth is the hook. Needs more information first.
+- **Sabina** (*Witch from Mercury*): a cameo at most; on Earth, probably still working for the RDA while Nika leads the Resistance.
+- **Eliza and Shima** (*Bocchi*, Sick Hack): not bad; Millie needs to know them better. Shima gives trans-man vibes.
+- **Mana Sumida** (sumimi): on hold until after the MyMuji season; probably not added.
+
+Source: `_inbox/2026-12-03 Na'vi Species Headcanons.md` and `_inbox/2026-11-15 Txomi and Other Source Characters.md`. Choso was ruled on 2026-11-26 (see [[Hostile Forces]]).
