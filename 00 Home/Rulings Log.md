@@ -112,7 +112,7 @@ From Millie's brief for the gender and pronoun metadata. The working list of ope
 
 ## Ruled on 2026-11-14: the Nine when drunk
 
-Accepted from `_inbox/2026-11-14 Drunk Personalities of the Nine.md`. These apply wherever the characters drink, main story or derivative stories. Each line is also on that character's note.
+Accepted from `_inbox/retired/2026-11-14 Drunk Personalities of the Nine.md`. These apply wherever the characters drink, main story or derivative stories. Each line is also on that character's note.
 
 - Biggest change to smallest, among the Nine: Txewan, Atanvi, Rewon, Ketxe, Tsu'ong, Tsu'lan, Kaymi, Tsa'rawm. Syayvi drinks only in the flashback arc; in the Siege era she is pregnant and does not.
 - Txewan turns into Tìfyaw when drunk, losing her stutter as she does when performing; that is why she drinks so slowly.
@@ -123,7 +123,7 @@ Accepted from `_inbox/2026-11-14 Drunk Personalities of the Nine.md`. These appl
 
 ## Ruled on 2026-11-15: Narayra, the Falls thread and the Hunt's riders
 
-Accepted from `_inbox/2026-11-15 Narayra and the Falls Thread.md`.
+Accepted from `_inbox/retired/2026-11-15 Narayra and the Falls Thread.md`.
 
 - **New character: [[Narayra]]** (Narayra te Ikutxo Tosiwi'ite; source Maki Shiina). [[Rängay]]'s older sister and the Astikasya's envoy to other Na'vi clans. Never seen until days after the Siege; away for the captivity, the Occupation and the Siege; comes home after Sarentu storytellers spread the news of the Nine Spears. She is the clan's critic in [[The Wild Hunt]].
 - **The Wild Hunt cross-cuts with a Falls thread:** Sänrri's silence ("The Contract"); Rängay shut out of Sänrri's shelter ("Her song is gone."); Narayra's arrival just after Tsu'lan leaves; Kaymi, Tsu'ong, Ketxe and Syayvi answering her; Lì'may's *"Sa'nu is not Na'vi! Sa'nu is not human! Sa'nu is MY SA'NU!"*; Rängay's backslide; the two questions side by side at the Hunt's return.
@@ -131,13 +131,13 @@ Accepted from `_inbox/2026-11-15 Narayra and the Falls Thread.md`.
 - **The Siege and the Hunt are days apart**, like *The Way of Water* and *Fire and Ash*. Lì'may is still three.
 - **The Hunt's "nine" is the Flying Troupe** (Teysaw, Txokän, Layon, Sìltsyu, Seytu, Yezì, Pakì, Paysìn, Roneyu). The Hunt is the Troupe plus whoever joins: Tsu'lan, Yukeyo and Tsyokanì.
 - **[[Miri Sugo]] is a deserter who was found** by the clan's warriors (not ambushed) and told to go to Nika. Who found him is still open, since there were not yet nine Spears.
-- **The Cohort cracks in the Falls thread** (accepted from `_inbox/2026-11-15 Falls Thread Fallout - Cohort and Families.md`): Sänrri's silence; Rängay's hurt at the door turns to rage; Pamyaw tells Apayì her playing is all fear; Pxayu tells Rängay what she was really demanding from the Cohort; Apayì goes to Sänrri's shelter and finds the **songcords** Sänrri has been knotting alone, a song she will not sing aloud (the AITM stand-in for Tomori's lyrics, since Na'vi do not write); Sänrri breaks.
+- **The Cohort cracks in the Falls thread** (accepted from `_inbox/retired/2026-11-15 Falls Thread Fallout - Cohort and Families.md`): Sänrri's silence; Rängay's hurt at the door turns to rage; Pamyaw tells Apayì her playing is all fear; Pxayu tells Rängay what she was really demanding from the Cohort; Apayì goes to Sänrri's shelter and finds the **songcords** Sänrri has been knotting alone, a song she will not sing aloud (the AITM stand-in for Tomori's lyrics, since Na'vi do not write); Sänrri breaks.
 - **The families answer Narayra:** 'Ipxerey defends Sänrri as strategy (*"We needed her."*); Eyfuwen points out the Founder's line runs through him; Mìreya out-argues her; Atanvi faces her without stuttering; Txewan carries the evening song at the fire in Sänrri's place; Sänume snaps; Tsa'rawm is loud; Kayan grants a procedural point and sides with the clan; Lamaytxa exaggerates; Syulang feeds her; 'Eweyn draws her opinions as the Sky People liaison.
 - **Syayvi and Nì'syu are not related.** AITM keeps 'Awll taking her twin's name but drops the *Ave Mujica* blood-relation twist entirely; they are mates from different families (Kilvay and Pxeon). Twists of that kind in the new series are ignored. See `60 Meta/MyMuji Season Plan.md`.
 
 ## Ruled on 2026-11-16: why the ANAKT exists
 
-Accepted from `_inbox/2026-11-16 Why the ANAKT Exists.md`.
+Accepted from `_inbox/retired/2026-11-16 Why the ANAKT Exists.md`.
 
 - **The ANAKT is Ardmore's own unit.** General Ardmore built it because Quaritch, persona non grata to her for his vendetta against Jake Sully, was costing her a fortune and ignoring the rest of the war. The ANAKT answer to her alone.
 - **The Mangkwan play:** Ardmore sneers at the Mangkwan in public and uses them in private. She puts the ANAKT in Mangkwan colors (red, black and ash) and gives them carte blanche, so the Mangkwan see a better, RDA-backed leadership than Varang.
@@ -153,7 +153,7 @@ Accepted from `_inbox/2026-11-16 Why the ANAKT Exists.md`.
 
 ## Ruled on 2026-11-17: the Ke'awa origin and AFOP mappings
 
-Accepted from `_inbox/2026-11-17 Ke'awa Origin and AFOP Mappings.md`.
+Accepted from `_inbox/retired/2026-11-17 Ke'awa Origin and AFOP Mappings.md`.
 
 - **The Astikasya began as the Ke'awa Kame'tire** of *Avatar: Frontiers of Pandora*, the branch that left the Kame'tire in 2138 because they did not trust Mokasa after the Sarentu massacre.
 - **The old name, revived:** the Astikasya are an ancient clan founded by Tunskxe, long since absorbed into the Kame'tire, with only the Samaya line keeping the Founder's memory. The 2138 leavers take back that name. Young as a people, ancient at the root.
@@ -189,7 +189,7 @@ Millie approved all of the following in chat and asked for it to be recorded as 
 
 ## Ruled on 2026-11-23: Na'vi heights
 
-- Millie ruled the adult heights of the cast below. Source note: `_inbox/2026-11-23 Navi Heights from the Reze Poster.md`.
+- Millie ruled the adult heights of the cast below. Source note: `_inbox/retired/2026-11-23 Navi Heights from the Reze Poster.md`.
 - **Scale.** H(Na'vi) = H(human counterpart) × 5/3, rounded to two decimals, one factor for everyone, no split by sex. Calibration 1.65 m human = 2.75 m Na'vi (Astra, 2026-11-12). This is an AU design convention, not the Avatar Wiki average (male 292 cm, females about 2.8 m).
 - **Adult adjustment (conservative).** Source heights are mostly of teenagers and AITM's cast are adults. Teenage girls in the source keep their height; teenage boys in the source get +2 cm human before the conversion; characters already adult in the source are unchanged.
 - **Exceptions chosen by Millie.** Txewan has a late growth spurt and ends up almost as tall as her bond siblings [[Atanvi]] and [[Tsa'rawm]], still the shortest of the three. 'Eweyn has no source height; she is shorter than Txewan and of average adult height for 18 to 20.
@@ -233,19 +233,19 @@ Millie approved all of the following in chat and asked for it to be recorded as 
 
 Millie approved the pending inbox notes in the project chat ("all approved", 2026-11-24). Her approval settles what each note proposes. The choices it cannot settle stay open and are listed at the end of each part. Sources stay in `_inbox`.
 
-**Lost Cohort relationship chart** (`_inbox/2026-11-24 Lost Cohort Relationship Chart.md`).
+**Lost Cohort relationship chart** (`_inbox/retired/2026-11-24 Lost Cohort Relationship Chart.md`).
 - The 20 arrows between Sänrri, Rängay, Pxayu, Apayì and Pamyaw are approved as written in the note, including the lines marked extrapolated. Spoken lines carry no contractions.
 - Sänrri's line to Apayì, "We were lost together", answers why the group is called Lost.
 - Pet names: Apayì calls Sänrri *ma oeyä 'eylan* and Pxayu *ma yawnetu*. Na'vi has no regular diminutive system, so no clipped names.
 - Still open: the sweet fruit Pamyaw trades hunts for (her note says "tawtute fruit", but Reykunyu lists tawtute as "Skyperson"). The live parser was not rerun on the pet-name phrases, and Kelutral was not checked on diminutives.
 
-**Warming the Falls and the Warm Platform scenes** (`_inbox/2026-11-22 Warming the Falls.md`, `_inbox/2026-11-22 Warm Platform Scenes.md`).
+**Warming the Falls and the Warm Platform scenes** (`_inbox/retired/2026-11-22 Warming the Falls.md`, `_inbox/2026-11-22 Warm Platform Scenes.md`).
 - The warm platform custom with Sänrri's kotatsu skirt is approved: a board on short legs over the heated stone ring, a heavy cover to the floor, the materials mapped in the note, and the rule never to use Fire Seed near the ring.
 - Mitsìyo weaves the big covers and Tse'hayu is fussy about the stew (Millie liked both on 2026-11-22; now approved).
 - The scenes stay drafts. The warm platform, board, covers and stew rules are invented for them.
 - Still open: whether the Falls has a cold season or only cold mist and nights; whether the settlement is inside the mountain or on its cliff faces; where the scenes fall in the timeline; whether the nantang keep their own habits; whether the custom gets a Na'vi name. No Na'vi phrase is composed until she chooses.
 
-**Ketxe and Sänrri; Tsu'ong and Ketxe** (`_inbox/2026-11-15 Ketxe y Sänrri, Tsu'ong apoya a Ketxe.md`).
+**Ketxe and Sänrri; Tsu'ong and Ketxe** (`_inbox/retired/2026-11-15 Ketxe y Sänrri, Tsu'ong apoya a Ketxe.md`).
 - Ketxe is the bad-influence school friend and Sänrri the most well-behaved girl in class who always goes along. Sänrri never stops being well-behaved, and she loves her friend. The idea comes from Millie's friend Amy.
 - Tsu'ong backs Ketxe completely.
 - Ketxe and Tsu'ong accept Sänrri because she is headstrong, kind, means it, and has no hidden agenda.
@@ -300,7 +300,7 @@ Millie's ruling in the project thread: the Three Laws of Eywa (the Na'vi Way) ar
 
 ## Ruled on 2026-11-28: the Astikasya theme
 
-- **"Bandito" (Twenty One Pilots) is confirmed as the main theme of the [[Astikasya]] clan.** Millie approved it in chat on 2026-11-28. Source note: `_inbox/2026-11-28 Bandito as Astikasya Theme.md`. Added to the Songs line under "Twenty One Pilots overlay".
+- **"Bandito" (Twenty One Pilots) is confirmed as the main theme of the [[Astikasya]] clan.** Millie approved it in chat on 2026-11-28. Source note: `_inbox/retired/2026-11-28 Bandito as Astikasya Theme.md`. Added to the Songs line under "Twenty One Pilots overlay".
 
 ## Ruled on 2026-11-28: Ketxe's three selves
 
@@ -308,7 +308,7 @@ Millie's ruling in the project thread: the Three Laws of Eywa (the Na'vi Way) ar
 - The names are Reykunyu words, checked live on 2026-11-28. Reykunyu itself gives *pxorna'* the etymology *pxor* (explode) plus *rina'* (seed).
 - **The names are canon but personal:** only Ketxe and [[Tsu'ong]] know them. [[Sänrri]] and the clan never hear them.
 - **Varang's control over Ketxe was forced tsaheylu.** She already knows it from the inside, so she is among the first to receive Sänrri's teaching on resisting and mastering it.
-- Everything else in the source note (the Siege beats, the twins, Notä) stays a proposal. Source note: `_inbox/2026-11-28 Ketxe's Three Selves.md`.
+- Everything else in the source note (the Siege beats, the twins, Notä) stays a proposal. Source note: `_inbox/retired/2026-11-28 Ketxe's Three Selves.md`.
 
 ## Ruled on 2026-11-29: ikran colors
 
@@ -399,7 +399,7 @@ See [[Canon Rules]]. Above all: nothing is invented. If the files do not say it 
 
 ## Ruled on 2026-11-29: Navigating
 
-Accepted from `_inbox/2026-11-28 Navigating - The Walk Up to the Falls.md`. Millie approved the final draft in chat. The scene is [[Navigating]].
+Accepted from `_inbox/retired/2026-11-28 Navigating - The Walk Up to the Falls.md`. Millie approved the final draft in chat. The scene is [[Navigating]].
 
 - **Navigating is its own scene, right after [[I Am Sänrri]].** I Am Sänrri stays Overcompensate and ends with the landing in the meadow. Navigating covers the physical arrival, the walk up to the Falls and the free dance, in [[Prelude to Fire]], era [[Overcompensate — The Homecoming]]. The two scenes are not merged.
 - **Song and video map.** "Navigating" is the walk up. The video's three greeters are Atanvi, Tsa'rawm and Txewan. The vanishing companion becomes a gap in Sänrri's memory, with Kaymi falling back ten paces on purpose. The familiar face far off is Lì'may, and the many Banditos coming toward the field are the whole clan.

@@ -52,7 +52,7 @@ Rules and exceptions: [[Na'vi Name Case Forms]]
 
 ## Notes
 
-- **Ruled 2026-11-15 (Wild Hunt, Falls thread):** In the Falls thread she tells Apayì that her playing is all fear. See `_inbox/2026-11-15 Falls Thread Fallout - Cohort and Families.md`.
+- **Ruled 2026-11-15 (Wild Hunt, Falls thread):** In the Falls thread she tells Apayì that her playing is all fear. See `_inbox/retired/2026-11-15 Falls Thread Fallout - Cohort and Families.md`.
 - **Height (ruled 2026-11-23):** 2.50 m as an adult (human base 150 cm; × 5/3). See [[Rulings Log]] ("Ruled on 2026-11-23: Na'vi heights").
 - **Ruled 2026-11-26 (the sweet fruit):** the fruit she trades hunts for is *utumauti*, "banana fruit" in the project lexicon (a real Pandoran fruit, Millie says). It replaces "tawtute fruit", because Reykunyu lists *tawtute* as "Skyperson". Checked against the lexicon copy only; the live parser was not reachable that day.
 - Her arrows with the Cohort are in [[Relationship Lore]].

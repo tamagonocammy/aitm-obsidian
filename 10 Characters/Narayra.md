@@ -25,7 +25,7 @@ canon: "confirmed"
 ---
 
 > [!abstract] At a glance
-> [[Rängay]]'s older sister and the Astikasya's envoy to other Na'vi clans. Talked about, never seen, until days after the [[Siege of the Falls]]. The clan's critic in [[The Wild Hunt]]. Ruled 2026-11-15; see `_inbox/2026-11-15 Narayra and the Falls Thread.md`.
+> [[Rängay]]'s older sister and the Astikasya's envoy to other Na'vi clans. Talked about, never seen, until days after the [[Siege of the Falls]]. The clan's critic in [[The Wild Hunt]]. Ruled 2026-11-15; see `_inbox/retired/2026-11-15 Narayra and the Falls Thread.md`.
 
 ## Profile
 

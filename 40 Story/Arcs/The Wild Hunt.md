@@ -196,7 +196,7 @@ Tsyokanì among them.
 
 ## The Falls thread (ruled 2026-11-15)
 
-The arc cross-cuts between the Hunt and the Falls, where the clan holds what is left. The Siege and the Hunt are only days apart. In six beats that run alongside Parts One to Six: Sänrri's silence ("The Contract"); [[Rängay]] shut out of Sänrri's shelter (*"Her song is gone."*); [[Narayra]], Rängay's older sister and the clan's envoy, arriving just after Tsu'lan leaves (*"You decided to show up, after all of this?"*); Narayra as the critic, answered by Kaymi, Tsu'ong, Ketxe, Syayvi (*"You are not wrong about me."*) and [[Lì'may]] (*"Sa'nu is MY SA'NU!"*); Rängay's "Backslide"; and the Hunt's return, where Yukeyo's question and Narayra's sit side by side. Full beats: `_inbox/2026-11-15 Narayra and the Falls Thread.md`.
+The arc cross-cuts between the Hunt and the Falls, where the clan holds what is left. The Siege and the Hunt are only days apart. In six beats that run alongside Parts One to Six: Sänrri's silence ("The Contract"); [[Rängay]] shut out of Sänrri's shelter (*"Her song is gone."*); [[Narayra]], Rängay's older sister and the clan's envoy, arriving just after Tsu'lan leaves (*"You decided to show up, after all of this?"*); Narayra as the critic, answered by Kaymi, Tsu'ong, Ketxe, Syayvi (*"You are not wrong about me."*) and [[Lì'may]] (*"Sa'nu is MY SA'NU!"*); Rängay's "Backslide"; and the Hunt's return, where Yukeyo's question and Narayra's sit side by side. Full beats: `_inbox/retired/2026-11-15 Narayra and the Falls Thread.md`.
 
 ## Themes
 
