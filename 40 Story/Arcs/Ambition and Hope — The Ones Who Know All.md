@@ -177,11 +177,11 @@ Source: `_inbox/2026-12-04 How Children Learn Kuru Consent.md`.
 
 Ruled 2026-12-08 (see the [[Rulings Log]]): will and enough health let a person resist; Kiri resists through her knowledge of Eywa, Sänrri through the counsel of Tunskxe and Yoko'fya; the gap for Na'vi is teaching, not ability. Everything below is proposal.
 
-A forced bond works like a siege. Three things hold the line. **Body** (rest, food, no restraint; Jake in chains has none left). **Will** (the refusal itself, which buys time, as with Quaritch). **Knowing** (something that tells you where you are inside the bond; Kiri's knowledge of the network, Sänrri's counsel). Proposed rule: body and will hold for a while; knowing lets a person hold and then turn the bond around, the "master it from inside" half. Take the body away through captivity, hunger or injury and even a strong person can fold, which fits [[Ketxe]] under Varang.
+A forced bond works like a siege. Three things hold the line. **Body** (rest, food, no restraint; Jake, chained and tortured, had little left). **Will** (the refusal itself, which buys time, as with Quaritch). **Knowing** (something that tells you where you are inside the bond; Kiri's knowledge of the network, Sänrri's counsel). Proposed rule: body and will hold for a while; knowing lets a person hold and then turn the bond around, the "master it from inside" half. Take the body away through captivity, hunger or injury and even a strong person can fold, which fits [[Ketxe]] under Varang.
 
 Costs, all open: pain is the Mangkwan's method, so resisting means taking it (shaking, failing grip, bioluminescence that flares and dims, recovery as long as the siege). Either the forcer feels the refusal and pushes harder, or sees only the result. Counsel can be passed on, so Sänrri's teaching gives the clan knowing but not a body that holds, which matters in a hungry, hurt Siege. Mastering a bond from inside costs more than refusing, and might leave a mark.
 
-Who holds and who folds: Kiri (knowing), Sänrri (counsel from long-dead teachers, so their voices and not their strength), Quaritch (will and a body that survived), Jake in the deleted scene (body gone), Spider (see below), Ketxe (captive before she heard the teaching), [[Tìmeyo]] and Kerevi (their system strengthens will, which is one leg of three and not immunity), the clan (counsel secondhand, body depending on the siege).
+Who holds and who folds: Kiri (knowing), Sänrri (counsel from long-dead teachers, so their voices and not their strength), Quaritch (will and a body that survived), Jake in the deleted scene (a half hold: body broken and the bond got in, but his will kept the secret; fan-reported, see below), Spider (see below), Ketxe (captive before she heard the teaching), [[Tìmeyo]] and Kerevi (their system strengthens will, which is one leg of three and not immunity), the clan (counsel secondhand, body depending on the siege).
 
 Open: in the Siege, Luka forces a bond on [[Sänrri]]; does she hold, half hold or fold until the Spears reach her? Is the three-part rule wanted, or only body and will? Does the forcer feel the refusal? Does Kiri's knowing count as one more face of her "sudo"? Do the Mangkwan know resistance is possible and adjust (restraint, hunger, pain first)? The deleted scene is Millie's report and was not verified by Claude.
 
@@ -189,13 +189,13 @@ Source: Millie's chat of 2026-12-08, folded in from an inbox note that has been 
 
 ### How Tunskxe and Yoko'fya learned to resist a forced bond
 
-The question: Sänrri learns resistance from the two ancient Toruk Makto, but how did they know it? Being Toruk Makto cannot be the whole answer, since Jake is Toruk Makto and still folds under Varang. Millie's reading: the toruk bond gives an experience, and an experience becomes teachable only once someone who lived through it names it. She calls it the scar. Everything below is proposal.
+The question: Sänrri learns resistance from the two ancient Toruk Makto, but how did they know it? Being Toruk Makto cannot be the whole answer, since Jake is Toruk Makto and Varang still forces the bond on him, though by fan reports he gave her no information. Millie's reading: the toruk bond gives an experience, and an experience becomes teachable only once someone who lived through it names it. She calls it the scar. Everything below is proposal.
 
 **Tunskxe survived it.** Once he was held inside another will, in a bond that felt like home, and he fought his way out by holding on to who he was. That is the "will" half: a person who knows what it was to be taken, and what it took to return. Who held him, when, and how are not set.
 
 **Yoko'fya witnessed it.** She was never seized herself. Through Eywa she felt everyone who was, one by one, and refused to let it go on. That is the "hope" half, which fits the ruling that Tunskxe teaches ambition and Yoko'fya teaches hope. Whether what she felt traces back to the Mangkwan, whose founder Txomì is her mate in the 2026-11-15 ruling, is open.
 
-**Together it becomes a teaching.** One lived through it and one carried everyone else's. Counsel is the form that lets a bond survived by one person reach someone who never was seized, which is how Sänrri receives it and how she passes it on to the Nine and then the clan. Jake had the toruk experience but never the lesson, and in the deleted scene he also had no body left.
+**Together it becomes a teaching.** One lived through it and one carried everyone else's. Counsel is the form that lets a bond survived by one person reach someone who never was seized, which is how Sänrri receives it and how she passes it on to the Nine and then the clan. Jake had the toruk experience but never the lesson, and his body was broken, so the bond got in even though his will kept the secret.
 
 **Why the Na'vi forgot it.** The Rulings Log says the knowledge is old and largely forgotten. Under this proposal it was learned the hard way by these two, then fell out of use because living in balance gave the Na'vi little reason to keep a defense against another mind, so the childhood teaching on [[Education]] never included it.
 
@@ -221,4 +221,19 @@ Implications to decide, none decided here:
 
 Open:
 - [ ] What happened to Spider, and does the bond hold, half hold or fold in AITM terms?
+
+### Jake as the half hold, Varang's fear line and Kiri's reversal
+
+Fan-reported and unverified. Millie pasted posts on X (2026-12-08) about a *Fire and Ash* deleted or extended scene. Claude has not seen the scene and is relying on those posts, which say: under Varang's forced tsaheylu and torture Jake gave her no information; Varang still talks as if she humiliated him in front of everyone and calls him broken; she says the only true power is fear; and Kiri later does a forced tsaheylu back to Varang. All of it is proposal, and it replaces this morning's reading that Jake simply gave up.
+
+- **Jake is a half hold.** The bond got in, but the secret did not. That separates two things the earlier text blurred: a forced bond can succeed as a bond and still fail as an interrogation. In the three-part rule, his body was broken and his will held the one thing that mattered. Millie's reading is that he resisted through ambition and hope. That fits the ruling that avatars and Recoms have the "ambition" Na'vi were never taught, and Jake is an avatar. It does not need Tunskxe and Yoko'fya.
+- **Varang's fear line.** She says the only true power is fear. That is the Mangkwan fire doctrine, which the overlay already pairs with Vialism, in her own mouth. Calling Jake broken when he gave her nothing can be read as the doctrine needing the bond to have worked: she declares it did, because it did not do what she wanted. This reading is an inference, not something the posts say.
+- **Kiri's reversal.** Kiri doing it back to Varang fits the ruling that Kiri is the one exception to the rule against forced tsaheylu, and her "sudo" over the network. In AITM terms it is the student using the system's own tool on it.
+- **Quaritch.** One of the posts wonders how Varang feels about him too. The vault's Captivity note has him resisting through will alone while paralyzed. How Varang regards that is not set.
+
+Open:
+- [ ] Does Millie want Jake as the half hold, with the bond in and the secret kept, as the standing example beside Quaritch?
+- [ ] Is "he resisted through ambition and hope" a ruling, or a reading to test once the scene is seen?
+- [ ] Does the fear line belong to Varang only, or to the Mangkwan teaching in AITM?
+- [ ] Does Kiri's reversal in AITM happen on the page, or only as backstory for her "sudo"?
 
