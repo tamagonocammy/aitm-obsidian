@@ -27,7 +27,7 @@ canon: "confirmed"
 
 While hiding, Sänrri finds a place where she can make tsaheylu with Eywa. The files do not name that place. There she meets the Second and Third Toruk Makto, Tunskxe (Simon from Gurren Lagann) and Yoko'fya (Madoka Kaname from Madoka Magica). The author casts them as Sänrri's Neds of Voldsøy. *(Era: Scaled and Icy; Rulings Log)*
 
-The author's theory of tsaheylu treats it as a consenting bond. The Mangkwan force it onto others to dominate them through pain. Na'vi lack the "ambition" to resist a forced bond, while avatars and Recoms have it. This theory comes from the author's notes on Fire and Ash. *(Rulings Log)*
+The author's theory of tsaheylu treats it as a consenting bond. The Mangkwan force it onto others to dominate them through pain. Na'vi were never taught to resist a forced bond (the gap is teaching, not ability, ruled 2026-12-08), while avatars and Recoms have the "ambition" to. This theory comes from the author's notes on Fire and Ash. *(Rulings Log)*
 
 Tunskxe and Yoko'fya teach Sänrri to resist a forced bond first, and then to master it from inside. The route runs through recovering "ambition" and "hope." The Astikasya never start a forced tsaheylu themselves, and Kiri is the one exception, since she holds "sudo" over the whole Eywa network. *(Rulings Log; Era: Scaled and Icy)*
 
@@ -172,3 +172,18 @@ views:
 If the childhood stages on [[Education]] are accepted, children learn two halves of consent (ask first, and the other person may refuse) and nobody teaches the third half, what to do when your no is ignored. Sänrri's teaching on resisting forced tsaheylu would fill that gap. Open: whether it counts as the third half.
 
 Source: `_inbox/2026-12-04 How Children Learn Kuru Consent.md`.
+
+### Resisting a forced bond: body, will and knowing, and what it costs
+
+Ruled 2026-12-08 (see the [[Rulings Log]]): will and enough health let a person resist; Kiri resists through her knowledge of Eywa, Sänrri through the counsel of Tunskxe and Yoko'fya; the gap for Na'vi is teaching, not ability. Everything below is proposal.
+
+A forced bond works like a siege. Three things hold the line. **Body** (rest, food, no restraint; Jake in chains has none left). **Will** (the refusal itself, which buys time, as with Quaritch). **Knowing** (something that tells you where you are inside the bond; Kiri's knowledge of the network, Sänrri's counsel). Proposed rule: body and will hold for a while; knowing lets a person hold and then turn the bond around, the "master it from inside" half. Take the body away through captivity, hunger or injury and even a strong person can fold, which fits [[Ketxe]] under Varang.
+
+Costs, all open: pain is the Mangkwan's method, so resisting means taking it (shaking, failing grip, bioluminescence that flares and dims, recovery as long as the siege). Either the forcer feels the refusal and pushes harder, or sees only the result. Counsel can be passed on, so Sänrri's teaching gives the clan knowing but not a body that holds, which matters in a hungry, hurt Siege. Mastering a bond from inside costs more than refusing, and might leave a mark.
+
+Who holds and who folds: Kiri (knowing), Sänrri (counsel from long-dead teachers, so their voices and not their strength), Quaritch (will and a body that survived), Jake in the deleted scene (body gone), Ketxe (captive before she heard the teaching), [[Tìmeyo]] and Kerevi (their system strengthens will, which is one leg of three and not immunity), the clan (counsel secondhand, body depending on the siege).
+
+Open: in the Siege, Luka forces a bond on [[Sänrri]]; does she hold, half hold or fold until the Spears reach her? Is the three-part rule wanted, or only body and will? Does the forcer feel the refusal? Does Kiri's knowing count as one more face of her "sudo"? Do the Mangkwan know resistance is possible and adjust (restraint, hunger, pain first)? The deleted scene is Millie's report and was not verified by Claude.
+
+Source: Millie's chat of 2026-12-08, folded in from an inbox note that has been removed.
+
