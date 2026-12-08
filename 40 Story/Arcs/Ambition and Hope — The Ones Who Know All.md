@@ -181,7 +181,7 @@ A forced bond works like a siege. Three things hold the line. **Body** (rest, fo
 
 Costs, all open: pain is the Mangkwan's method, so resisting means taking it (shaking, failing grip, bioluminescence that flares and dims, recovery as long as the siege). Either the forcer feels the refusal and pushes harder, or sees only the result. Counsel can be passed on, so Sänrri's teaching gives the clan knowing but not a body that holds, which matters in a hungry, hurt Siege. Mastering a bond from inside costs more than refusing, and might leave a mark.
 
-Who holds and who folds: Kiri (knowing), Sänrri (counsel from long-dead teachers, so their voices and not their strength), Quaritch (will and a body that survived), Jake in the deleted scene (body gone), Ketxe (captive before she heard the teaching), [[Tìmeyo]] and Kerevi (their system strengthens will, which is one leg of three and not immunity), the clan (counsel secondhand, body depending on the siege).
+Who holds and who folds: Kiri (knowing), Sänrri (counsel from long-dead teachers, so their voices and not their strength), Quaritch (will and a body that survived), Jake in the deleted scene (body gone), Spider (see below), Ketxe (captive before she heard the teaching), [[Tìmeyo]] and Kerevi (their system strengthens will, which is one leg of three and not immunity), the clan (counsel secondhand, body depending on the siege).
 
 Open: in the Siege, Luka forces a bond on [[Sänrri]]; does she hold, half hold or fold until the Spears reach her? Is the three-part rule wanted, or only body and will? Does the forcer feel the refusal? Does Kiri's knowing count as one more face of her "sudo"? Do the Mangkwan know resistance is possible and adjust (restraint, hunger, pain first)? The deleted scene is Millie's report and was not verified by Claude.
 
@@ -204,8 +204,21 @@ The question: Sänrri learns resistance from the two ancient Toruk Makto, but ho
 Open:
 - [ ] Who or what held Tunskxe, and when? The 2026-11-12 ruling leaves the circumstances of the founding unset, so this must not contradict that.
 - [ ] Did Tunskxe and Yoko'fya know each other in life? The ruling says not to invent it. Here they could combine the teaching only inside Eywa.
-- [ ] Does what Yoko'fya felt include the Mangkwan's forced bonds, given Txomì?
+- [ ] Does what Yoko'fya felt include the Mangkwan's forced bonds, given Txomì? Millie's tentative answer on 2026-12-08 was "i guess yea": a leaning, not a ruling.
 - [ ] Is "the scar" Millie's word for the teaching, or only a figure for it?
 
 Source: Millie's chat of 2026-12-08.
+
+### Spider also suffered a forced bond
+
+Millie, 2026-12-08: Spider also suffered a forced tsaheylu. This is her report from *Fire and Ash* or its deleted scenes, and Claude has not verified the scene, so what happened to him and how it ended are not stated here. It is not covered by the 2026-12-08 ruling and stays proposal.
+
+Implications to decide, none decided here:
+- Spider is human, so the Na'vi-only guesses above (the childhood teaching, a Na'vi body) may not apply to him. Quaritch is the model for an outsider who resisted better than a Na'vi, since he never had the belief that nobody would do this (the point on [[Education]]).
+- Under the body, will and knowing rule, which legs did he have, and did he hold, half hold or fold? The rule gives all three outcomes a cause.
+- If he held or recovered, was it his own will, his body's age and health, or someone's counsel? Counsel is the leg that can be passed on.
+- Does his case count as one more example beside Jake, Quaritch and Ketxe, or is it a different kind because a human body is involved?
+
+Open:
+- [ ] What happened to Spider, and does the bond hold, half hold or fold in AITM terms?
 
