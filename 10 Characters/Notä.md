@@ -60,6 +60,19 @@ Rules and exceptions: [[Na'vi Name Case Forms]]
 - **Gay (ruled 2026-11-21).** She got it from her moms, [[Mìreya]] and [[Atanvi]]. The vault has no orientation field, so it is recorded here.
 - **Kxayì (ruled 2026-11-21).** With Kxayì it is a bromance or a situationship, "Autofister but Na'vi", and Notä may not know which. She got over her crush on [[Nì'syu]], so she has an idea of what a crush looks like from outside.
 
+## Proposals (not canon)
+
+> [!warning] Proposals, not canon
+> Everything under this heading is a proposal. It becomes canon only when Millie rules and the Rulings Log records it.
+
+### Ketxe's three selves, as they touch Notä
+
+**Notä** learns explosive botany from Ketxe ([[Kxayì]] note), so Notä is the one who gets the Rina' lectures at full volume. Ketxe's teaching line, that real strength is choosing when to unleash and when to hold back, is the Siege lesson in advance.
+
+Notä is by @lindholm_lizzie; that credit stays.
+
+Source: [[2026-11-28 Ketxe's Three Selves]].
+
 ## Appears in
 
 ```base

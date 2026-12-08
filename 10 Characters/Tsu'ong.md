@@ -96,6 +96,23 @@ Rules and exceptions: [[Na'vi Name Case Forms]]
 
 - When drunk he tells the story of his duel with [[Atanvi]] himself, louder each time, and the mud gets deeper with every telling. (ruled by Millie, 2026-11-14; see [[Rulings Log]])
 - **Height (ruled 2026-11-23):** 3.12 m as an adult (human base 187 cm; 185 in source, +2 adult; × 5/3). See [[Rulings Log]] ("Ruled on 2026-11-23: Na'vi heights").
+- **Ruled 2026-11-28:** Tsu'ong is the only other person who knows [[Ketxe]]'s three names (Rina', Lrrtok, Pxorna'). He never learns them from the clan; Ketxe told him. See [[Rulings Log]].
+- **Ruled 2026-11-24:** he backs Ketxe completely ("yes babe, you do your thing, I support you"; Millie gave him "something better than either Suletta or Miorine: a freak"). He and Ketxe accept [[Sänrri]] because she is headstrong, kind, means it, and has no hidden agenda.
+
+## Proposals (not canon)
+
+> [!warning] Proposals, not canon
+> Everything under this heading is a proposal. It becomes canon only when Millie rules and the Rulings Log records it.
+
+### Ketxe's three selves and Tsu'ong
+
+He is the one who met her after all three were already made, and he does not ask her to pick. Per Millie's ruling he is the only other person who knows the three names, so he can say which one he is talking to. His profile has three layers of his own: the kind boy, the arrogant warrior his father built, and the man who killed that father in the dark in a battle where neither knew the other. The last of those is his Pxorna', harm done under a role without knowing the person. That is the "someone you are ashamed of" they share.
+
+At the Siege they fight in separate places, he against Ivan with Rewon and Mìreya, she against Till. Direction: let them see each other first in the Cave of Truth, with no words.
+
+The approved line that he backs her fully (inbox, 2026-11-15) is the Rina'-facing side of him.
+
+Source: [[2026-11-28 Ketxe's Three Selves]].
 
 ## Appears in
 

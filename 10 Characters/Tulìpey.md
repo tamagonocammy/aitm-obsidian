@@ -59,6 +59,17 @@ Rules and exceptions: [[Na'vi Name Case Forms]]
 - **Inspirations (ruled 2026-11-21).** She is mature, with an edge on her tongue from her mother [[Ketxe]] (Reze). The sources are Ino Yamanaka, Nami and Caitlyn. Ino is the closest fit: a healer in training, a flustered crush, and plants through the Tawkami, Ketxe's birth clan. Nami is second, for the strategy and the loyalty under the sharp tongue.
 - **Her twin (ruled 2026-11-21).** [[Eantu]] is loud about the test, and Tulìpey is precise about the target. Neither lets the other lie.
 
+## Proposals (not canon)
+
+> [!warning] Proposals, not canon
+> Everything under this heading is a proposal. It becomes canon only when Millie rules and the Rulings Log records it.
+
+### Ketxe's three selves, as they touch Tulìpey
+
+**Tulìpey** is the road Rina' did not take: a healer in training under Sänrri, with the Tawkami plants and her mother's edge. She is also fifteen during the Occupation, running a guerrilla with Rawìl and Anake, so the Occupation makes a weapon of her the way Varang made one of Ketxe. When the parents come home, Ketxe is the one adult who knows exactly what that is. If Tulìpey knows her mother's safe paths through the traps, she met Pxorna' as protection before her mother ever came home. Nothing in the vault says she knows them, so that is invented here.
+
+Source: [[2026-11-28 Ketxe's Three Selves]].
+
 ## Appears in
 
 ```base
