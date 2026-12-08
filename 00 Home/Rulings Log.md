@@ -458,7 +458,7 @@ Millie's statements in chat on 2026-12-01, logged with her yes on 2026-12-04.
 
 ## Ruled on 2026-12-08 resisting forced tsaheylu
 
-- A person with their will and enough health can resist a forced tsaheylu. Millie's reasoning: in a *Fire and Ash* deleted scene (a hint, not canon for the films; her report, not checked by Claude) Jake gives in to Varang only while weak and in chains. The deleted scene is a source of the idea, and the ruling is Millie's for AITM.
+- A person with their will and enough health can resist a forced tsaheylu. Millie's reasoning: in a *Fire and Ash* deleted scene (a hint, not canon for the films; her report, not checked by Claude) Jake, weak and in chains, takes Varang's forced bond but gives her no information. (Revised the same day on Millie's ruling: the first wording had him giving in. Fan-reported, not checked by Claude.) The deleted scene is a source of the idea, and the ruling is Millie's for AITM.
 - Kiri resists through her knowledge of Eywa. Sänrri resists through the counsel of the past Toruk Makto, Tunskxe and Yoko'fya.
 - Na'vi were never taught to resist a forced bond. The earlier line that they "lack the ambition" is softened to this: the gap is teaching, not ability. Avatars and Recoms still have the "ambition."
 - Still a proposal: the three-part rule (body, will, knowing), what resisting costs, who holds and who folds, and how Sänrri fares when Luka forces the bond in the Siege. These sit under Proposals in [[Ambition and Hope — The Ones Who Know All]], and the Siege outcome stays open.
