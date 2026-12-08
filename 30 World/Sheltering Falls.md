@@ -41,4 +41,4 @@ canon: "confirmed"
 - [[Mitsìyo]] weaves the big covers and [[Tse'hayu]] is fussy about the stew.
 - Timing for the scenes: after the clan knows Sänrri well and with the children around, somewhat before the Reckoning.
 - *somtskxe* is a compound, not a single Reykunyu entry, and was not checked against Kelutral's generator. The custom's scope is still open. The scenes are drafts and the platform, board, covers and stew rules in them are invented for the scenes.
-- Sources and the game research: `_inbox/2026-11-22 Warming the Falls.md`. Scenes: `_inbox/2026-11-22 Warm Platform Scenes.md`.
+- Sources and the game research: `_inbox/retired/2026-11-22 Warming the Falls.md`. Scenes: `_inbox/2026-11-22 Warm Platform Scenes.md`.
