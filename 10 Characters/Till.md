@@ -35,6 +35,25 @@ canon: "confirmed"
 
 - **Status.** Dead, confirmed by Millie, 2026-11-12. Fought Tsa'rawm and Ketxe; kuru severed; drowned in the aquifer.
 
+## Voice and personality notes (proposal, 2026-12-04)
+
+> [!note] Proposal, not canon
+> From Millie's *3D LIVE Alien Stage Museum in 2372* card, TV Tropes **[wiki]**, Tumblr fan posts **[fan]** (fan interpretation) and my own reasoning **[inferred]**. Millie's chat answers of 2026-12-04 are marked as such and are not yet in the [[Rulings Log]]. Recoms use contractions in speech. Group-wide material (the RDA guardians, the alienation emphasis, the theme) is in [[ANAKT Fireteam]].
+
+**Card [card].** ID 010525. Born Jun 21, age 21. 178 cm, 71 kg, RH+A. ANAKT Garden, 50th generation. Likes: MIZI, Graffiti, Songwriting. Dislikes: URAK and all other Segyeins. Skill: Flower art. Human-body figures, not applied to the Na'vi body.
+
+**Millie's answers (chat, 2026-12-04).** Till stays ISFP in the AU. The series' MBTI is INFP (a Tumblr post that cites the artbook **[fan, secondhand]**), and the AU departs from it. Card birthdays and ages carry into the AU.
+
+**Sound.** Rough, hot-tempered, swears at the aliens and refuses orders **[wiki]**. He is also the gentlest talker in the group about the one person he likes; fans note he is selfless and shy with Mizi and does not chase her the way Ivan chases him **[fan]**.
+
+**Habits.** Humming, already in this note's Profile. Songwriting, graffiti and flower art **[card]**.
+
+**Graffiti in a Na'vi world.** Canon graffiti is lettering. Recoms read and write, so he can keep it, and Na'vi cannot read it. In a Mangkwan camp his marks could pass for ash smears and clan marks to the raiders while Mizi reads the letters **[inferred]**.
+
+**Would not say.** A plain sentence about being hurt. It comes out as noise, a song, or a flower left somewhere **[inferred]**.
+
+**Guardian.** Major Urak, greedy, lower-born, stage-mom type, who beat Till to suppress his rebellion. In the AU he is a lower-born RDA officer chasing a payout and Unsha's rival; see [[ANAKT Fireteam]]. Canon implies Urak raped Till or allowed it as punishment **[wiki]**; keep it off the page.
+
 ## Appears in
 
 ```base
