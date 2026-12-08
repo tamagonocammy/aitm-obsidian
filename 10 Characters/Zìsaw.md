@@ -45,6 +45,17 @@ canon: "confirmed"
 
 Rules and exceptions: [[Na'vi Name Case Forms]]
 
+## Proposals (not canon)
+
+> [!warning] Proposals, not canon
+> Everything under this heading is a proposal. It becomes canon only when Millie rules and the Rulings Log records it.
+
+### Chocolate at the Falls
+
+One open suggestion: Zìsaw could be the one who tastes first. She is Aranahe by origin (see [[Allied Clans]]), which would match the game's taster if the Avatar wiki line holds. Her reaction is not established.
+
+Source: project draft `2026-12-04-chocolate-at-the-falls.md`.
+
 ## Appears in
 
 ```base

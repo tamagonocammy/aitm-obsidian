@@ -53,3 +53,20 @@ aliases:
 **Etiquette.** *Lal* "old" is for things, never for people: calling a person *lal* is an insult. For the elders, use their titles or *txanlal* only for ancient stories and objects (*vur atxanlal* "an ancient story").
 
 *Sources: Na'viteri — "Mrra tìpängkxotsyìp / Five little discussions" (Dec 2020); "’A’awa tìpängkxotsyìp… / A few little discussions about grammar" (Jan 2022); "Aylì’fyavi Lereyfya 1 & 2 — Cultural Terms" (2015); the post on mìftxele and inan. Part of the AITM project files.*
+
+## 5. Pawl's communication text (ruled 2026-11-26)
+
+Approved by Millie on 2026-11-26 ("it's from Paul sooooo it's canon regardless"). Pawl Frommer's Na'vi narration for *Expedition Pandora* Episode 9 (the communication episode) is canon reference for how Na'vi communicate in AITM. Source: naviteri.org, "Tskxekeng a mikyunfpi: Pamrel / Listening exercise: Text", 2026-06-20.
+
+- Language goes beyond the spoken and the written. Speech is one thread in a weaving of sound, gesture, song and memory.
+- One language is spoken across all clans. Dialect differences are minor, mostly between coastal clans and forest clans.
+- Song Cords (*aywaytelem*) and ceremonial singing carry stories across generations, and tsaheylu bonds help the Na'vi keep histories going back almost 18,000 years. Nothing is forgotten even without writing.
+- *Oel ngati kameie* is a greeting and also a declaration of recognition, presence and understanding. Seeing someone means perceiving them and their life, beyond the physical.
+- The greeting gesture: one hand extends to the forehead and comes back down to the other hand, paired with the *kaltxì*. The text does not say which hand.
+- Gestures are shaped by four-fingered hands and form a quiet, expressive sign language. Coastal clans use it most, underwater, on hunts and in ceremonies.
+- Sacred sites like the Hometree carry language beyond words, with memory and song carrying history through time.
+- *kaltxì* is now a noun meaning "a greeting" (*kaltxìti*), per Pawl's note in the same post.
+
+**How to apply.** Use the forehead-and-hand gesture for "I see you" scenes. [[Yawyay]] and the Ta'unui get silent signing as part of their speech, and [[Haykxa]] hunters can use it on hunts. Keep Astikasya accents light, since Pawl says dialect differences are small. New roots Pawl has not introduced yet (*tìplltxe*, *tìsar*, *nì'awnì'aw*) stay out of dialogue until his vocabulary post.
+
+**Still open:** which hand, and whether the gesture differs by clan; whether Neytiri's line about her grandfather's grandfather being Toruk Makto fits the Second and Third Toruk Makto timeline.

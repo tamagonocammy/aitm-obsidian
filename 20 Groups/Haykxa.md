@@ -48,3 +48,7 @@ views:
       - note.birthday
       - note.mbti
 ```
+
+## Notes
+
+- **Ruled 2026-11-26 (Pawl's communication text):** Haykxa hunters can use the four-finger sign language on hunts. See [[Notes from Na'viteri]].

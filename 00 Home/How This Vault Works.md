@@ -27,6 +27,10 @@ Your manual. Short on purpose.
 
 Set `canon` to `tentative`. It shows up under Rulings on [[Home]]. Use `discarded` for an idea you replaced but want to keep.
 
+## Where new details go
+
+Put a new detail in the note it belongs to: a character's detail goes into that character's note, a place's into the place, and so on. Open a character's note and you should see everything about them. Ruled facts go in as normal lines with their date. Ideas that Millie has not ruled on go under a "Proposals (not canon)" heading at the bottom of that note. Only scenes and stories get their own files.
+
 ## Where things live
 
 - `10 Characters`: one note per person. Named by the Na'vi name alone.
