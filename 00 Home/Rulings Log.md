@@ -11,7 +11,7 @@ aliases:
 - Sänrri, the Lost Cohort and Txafwe are captured by the Mangkwan. That captivity is the "Scaled and Icy" era. This replaces the older idea that Sänrri led the Cohort's rescue.
 - In hiding, Sänrri makes tsaheylu in a place where she can reach Eywa and meets the Second and Third Toruk Makto: Tunskxe (Simon, *Gurren Lagann*) and Yoko'fya (Madoka Kaname, *Madoka Magica*).
 - They teach her to resist the Mangkwan's forced tsaheylu and then master it from inside, by recovering "ambition" and "hope." The Astikasya never start a forced tsaheylu themselves. Kiri is the exception to the rule.
-- Millie's theory, from *Fire and Ash*: tsaheylu is a consenting bond; the Mangkwan force it to dominate through pain; Na'vi lack the "ambition" to resist it, while avatars and Recoms have it.
+- Millie's theory, from *Fire and Ash*: tsaheylu is a consenting bond; the Mangkwan force it to dominate through pain; Na'vi were never taught to resist it (updated 2026-12-08: the gap is teaching, not ability; see [[#Ruled on 2026-12-08 resisting forced tsaheylu]]), while avatars and Recoms have the "ambition" to.
 - Someone inside the Mangkwan helped Sänrri, and she never learned who. It was Roneyu, born Mangkwan, who escaped unnoticed. Roneyu is AITM's "Keons."
 - Kaymi and Tsu'lan go together to bring Sänrri home. It is those two, not the full Nine.
 - Her return to the Falls is AITM's "Overcompensate." She tells the clan about the two Toruk Makto and they take it as a good omen. She teaches the lesson to the Nine, then to the whole clan, before the Siege.
@@ -455,3 +455,11 @@ Millie's statements in chat on 2026-12-01, logged with her yes on 2026-12-04.
 - New details go into the note they belong to (character, group, place, arc), never into a new article. Opening a character's note must show everything about that character. Ruled lines go in as normal text with their date; ideas still waiting for a ruling go under a visible "Proposals (not canon)" heading at the bottom of that note.
 - Only scenes and stories get their own files. A new idea with no home yet goes to `_inbox` as a dated note and is merged into its notes once it is placed.
 - On 2026-12-04 the details from the `_inbox` notes and the project drafts were merged this way. The source notes stay in `_inbox` until Millie approves retiring them.
+
+## Ruled on 2026-12-08 resisting forced tsaheylu
+
+- A person with their will and enough health can resist a forced tsaheylu. Millie's reasoning: in a *Fire and Ash* deleted scene (a hint, not canon for the films; her report, not checked by Claude) Jake gives in to Varang only while weak and in chains. The deleted scene is a source of the idea, and the ruling is Millie's for AITM.
+- Kiri resists through her knowledge of Eywa. Sänrri resists through the counsel of the past Toruk Makto, Tunskxe and Yoko'fya.
+- Na'vi were never taught to resist a forced bond. The earlier line that they "lack the ambition" is softened to this: the gap is teaching, not ability. Avatars and Recoms still have the "ambition."
+- Still a proposal: the three-part rule (body, will, knowing), what resisting costs, who holds and who folds, and how Sänrri fares when Luka forces the bond in the Siege. These sit under Proposals in [[Ambition and Hope — The Ones Who Know All]], and the Siege outcome stays open.
+

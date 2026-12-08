@@ -1,7 +1,7 @@
 ---
 type: "proposal"
 canon: "proposal"
-status: "proposed"
+status: "partly accepted"
 date: 2026-12-08
 source: "Millie, chat 2026-12-08 (idea from a Fire and Ash deleted scene she reported; Kiri and Sänrri detail from her); mechanism drafted by Claude"
 tags: [proposal, worldbuilding, tsaheylu, seizing, resistance, kiri, sanrri]
@@ -13,7 +13,7 @@ characters:
 ---
 # Resisting Forced Tsaheylu
 
-A proposal. Nothing here is canon until Millie rules, and nothing in the vault has been edited.
+Partly accepted 2026-12-08: the Rulings Log records that will and health let a person resist, how Kiri and Sänrri resist, and that Na'vi were never taught (not unable). The rest, including the three-part rule, the costs and the Siege outcome, is still a proposal.
 
 ## Where this starts
 
