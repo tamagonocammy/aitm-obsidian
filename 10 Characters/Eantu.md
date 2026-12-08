@@ -58,6 +58,17 @@ Rules and exceptions: [[Na'vi Name Case Forms]]
 - **How respect arrives (ruled 2026-11-21).** Through something Rawìl does, not something Rawìl says.
 - **Build (open).** Millie described him as burly, while his profile says tall with natural agility. Not settled.
 
+## Proposals (not canon)
+
+> [!warning] Proposals, not canon
+> Everything under this heading is a proposal. It becomes canon only when Millie rules and the Rulings Log records it.
+
+### Ketxe's three selves, as they touch Eantu
+
+**Eantu** is loud about the test and Tulìpey is precise about the target (ruled 2026-11-21). Tidy option: Eantu knows the gentle mother and Tulìpey knows the edge of Rina', and neither has seen Pxorna'. Looser option: both know all of her and argue about which one is real. Direction: the looser one, because the neat split would make them symbols.
+
+Source: [[2026-11-28 Ketxe's Three Selves]].
+
 ## Appears in
 
 ```base

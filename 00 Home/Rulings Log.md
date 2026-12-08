@@ -413,3 +413,45 @@ Accepted from `_inbox/2026-11-28 Navigating - The Walk Up to the Falls.md`. Mill
 - **How it shows:** he keeps every day full, hides it when he is ill so nobody fusses over him, and holds everything in until it comes out all at once in sobbing or shouting. This agrees with the 2026-11-14 ruling that he cries over each sibling when drunk.
 - **Wording:** Kayan's note and the Working Reference now say "controlled" where they said "stoic" and "cold". Older records (AU Analysis, the drunk-personalities inbox note) keep their original wording.
 - **Not ruled:** any backstory for his family loss; the wiki's Gun Devil loss has no Na'vi counterpart in the vault.
+
+## Ruled on 2026-11-21 (logged 2026-12-04): the Nine Spears trivia pass
+
+Millie approved these four as canon on 2026-11-21 from the Nine Spears trivia pass. They were drafted then but never reached the vault; each is now on that character's note.
+
+- [[Rewon]] cannot stand seafood and will not eat anything from the Lake. The Nine tease her about it at kava.
+- [[Tsu'lan]] failed the Tsahìk's plant-lore lessons. He cannot hold the long spoken lists of plant uses and cures, and the clan knows it. All of that lore is oral.
+- [[Txewan]] hides in a hollow log or a large seed pod before gatherings. The Ngotxì children know where to find her and pretend not to.
+- [[Kaymi]] refers to herself by her own name only in private, with [[Sänrri]], and drops it in front of the clan. It connects to the "we both" in Overcompensate.
+- Held, not ruled: Syayvi's keepsake from her mother, the yearly mourning day, and Tsu'lan running toward fire stay as proposals.
+
+## Ruled on 2026-11-26 (logged 2026-12-04): Pawl's communication text
+
+- Pawl Frommer's Na'vi narration for *Expedition Pandora* Episode 9 (naviteri.org, "Tskxekeng a mikyunfpi: Pamrel / Listening exercise: Text", 2026-06-20) is canon reference for how Na'vi communicate. Millie: "it's from Paul sooooo it's canon regardless."
+- The details are in [[Notes from Na'viteri]], section 5: one language across clans, Song Cords, the forehead-and-hand greeting gesture, the four-finger sign language (used most by coastal clans), and *kaltxì* as a noun.
+- Still open: which hand, and whether the gesture differs by clan; whether Neytiri's line about her grandfather's grandfather fits the Second and Third Toruk Makto timeline.
+
+## Ruled on 2026-11-30 (logged 2026-12-04): Sänrri's epithet
+
+- **Yapayä Rolyu**, *Singer of the Mist*, is the affectionate name her friends use. Millie chose it on 2026-11-30 and confirmed on 2026-12-04. Every piece parses on Reykunyu (2026-11-30), but it is our title, not an attested idiom. See [[Sänrri]].
+- The formal epithet ("The Unseized") stays open; options are on her note under Proposals.
+
+## Ruled on 2026-12-01 (logged 2026-12-04): the ANAKT dice scene and the Mangkwan
+
+Millie's statements in chat on 2026-12-01, logged with her yes on 2026-12-04.
+
+- The dice game happens **after General Ardmore's death** in *Fire and Ash*, on the eve of the first push toward the Falls (the start of the Occupation). The scene never names her.
+- The ANAKT were with a **Mangkwan detachment in the Western Frontier throughout**. They were not at the Battle at the Cove of the Ancestors.
+- **The Mangkwan do not observe the Three Laws of Eywa.** Metal, guns and human tech in Mangkwan hands are not a violation. The Laws still bind the Astikasya and other Na'vi who keep them. This is an exception to the 2026-11-26 rule above. See [[Hostile Forces]].
+
+## Ruled on 2026-12-03 (logged 2026-12-04): Sìlpey
+
+- **Sìlpey te Kilvay Syayvi'itu** (source name Hazuki Togawa) is the child of [[Syayvi]] and [[Nì'syu]], born after the Siege, some months after the Siege and the Wild Hunt. "Kilvay" is Syayvi's family line.
+- Gender, pronouns and transition are not established, so the ending is -'itu. Lines that call Sìlpey a son are the earlier version; Nì'syu's note now says "child".
+- Temperament: quiet, calm like Syayvi, and "a very uppity baby" (wants to be held up and carried).
+- Sìlpey has no note of their own yet. Millie chose to keep the details inside Syayvi's and Nì'syu's notes for now (2026-12-04).
+
+## Ruled on 2026-12-04: where details live
+
+- New details go into the note they belong to (character, group, place, arc), never into a new article. Opening a character's note must show everything about that character. Ruled lines go in as normal text with their date; ideas still waiting for a ruling go under a visible "Proposals (not canon)" heading at the bottom of that note.
+- Only scenes and stories get their own files. A new idea with no home yet goes to `_inbox` as a dated note and is merged into its notes once it is placed.
+- On 2026-12-04 the details from the `_inbox` notes and the project drafts were merged this way. The source notes stay in `_inbox` until Millie approves retiring them.

@@ -55,6 +55,7 @@ Rules and exceptions: [[Na'vi Name Case Forms]]
 
 - **Ruled 2026-11-15 (Wild Hunt, Falls thread):** In the Falls thread she goes to Sänrri's shelter uninvited and finds the songcords Sänrri has been knotting in her silence, a song she will not sing aloud. Na'vi do not write; the songcords are the AITM stand-in for Tomori's lyrics. See `_inbox/2026-11-15 Falls Thread Fallout - Cohort and Families.md`.
 - **Height (ruled 2026-11-23):** 2.67 m as an adult (human base 160 cm; × 5/3). See [[Rulings Log]] ("Ruled on 2026-11-23: Na'vi heights").
+- **Ruled 2026-11-24 (pet names):** Apayì calls [[Sänrri]] *ma oeyä 'eylan* ("my friend") and [[Pxayu]] *ma yawnetu* ("loved one"). *Ma* is the vocative marker; *'eylan* and *yawnetu* are on Reykunyu. Na'vi has no regular diminutive system, so there are no clipped names. The live parser was not rerun on the exact phrases. Her arrows with the Cohort are in [[Relationship Lore]].
 
 ## Appears in
 

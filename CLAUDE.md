@@ -23,7 +23,8 @@ These came from later rulings. Check them on every draft.
 - Before editing existing notes, save a pre-edit copy as a dated `.tar.gz` in `90 Sources`, as earlier writers did.
 - Before showing Millie any edit to a lore note, run the canon check on the notes you changed: `"60 Meta/_admin/.venv/bin/python" -B "60 Meta/_admin/canon_check.py" --notes "<note path>"`. Fix or explain every error and list the review items for her. Its findings are leads, not rulings, and it never fixes anything.
 - Check every Na'vi word, form, and sentence against the Reykunyu lexicon in `50 Language` (the navi-reykunyu-check skill, when installed) before showing it. Kelutral wins over the Wikibooks grammar.
-- Save new ideas to `_inbox` as dated notes. They are proposals, not canon. Canon changes only through the Rulings Log after Millie approves; she is the only canon authority.
+- Integrate, do not multiply (Millie, 2026-12-04): a new detail goes into the note it belongs to (character, group, place, arc), so a character's note shows everything about them. Ruled facts go in as dated lines; unruled ideas go under a "Proposals (not canon)" heading at the bottom of that note. Only scenes and stories get their own files.
+- Save new ideas to `_inbox` as dated notes only when they have no home yet. They are proposals, not canon. Canon changes only through the Rulings Log after Millie approves; she is the only canon authority.
 - Never force push, rebase, auto-resolve conflicts, delete originals, or rerun migration builders. This folder is a git repo that tracks the private GitHub repo aitm-obsidian. Changes reach GitHub's `main` only through a branch that Millie reviews and merges on GitHub, and `main` comes back into the vault only through a clean fast-forward (`git pull --ff-only`).
 - When a technical step comes up, explain it in plain, simple terms.
 

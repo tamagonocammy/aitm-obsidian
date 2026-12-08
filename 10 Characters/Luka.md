@@ -42,6 +42,25 @@ If the other Recoms are tragedies, Luka is a perfected blasphemy: a soul not res
 - **Ruled 2026-11-16:** Luka is the ANAKT's selling point to the Mangkwan: Ardmore's reprintable leader, a god who returns from death, unlike Varang. His fixation on Tomori/Sänrri mirrors Quaritch's on Jake; *"Hello, Dr. Takamatsu"* is him greeting his Jake. See `_inbox/2026-11-16 Why the ANAKT Exists.md`.
 - **Ruled 2026-11-16:** Luka's kuru is severed at the end of the Wild Hunt and Tsu'lan carries it back to the Falls. Dying, Luka tells the hunters he is printed and there are more of him above. Tsu'lan cuts it, a parallel to Yuji ending Mahito in *Jujutsu Kaisen Modulo* (chapter 22).
 
+## Voice and personality notes (proposal, 2026-12-04)
+
+> [!note] Proposal, not canon
+> From Millie's *3D LIVE Alien Stage Museum in 2372* card, TV Tropes **[wiki]**, Tumblr fan posts **[fan]** (fan interpretation) and my own reasoning **[inferred]**. Millie's chat answers of 2026-12-04 are marked as such and are not yet in the [[Rulings Log]]. Recoms use contractions in speech. Group-wide material (the RDA guardians, the alienation emphasis, the theme) is in [[ANAKT Fireteam]].
+
+**Card [card].** ID 010401. Born Dec 23, age 30. 174 cm, 63 kg, RH-AB. ANAKT Garden, 49th generation. Likes and dislikes undisclosed. Skill: Splits. These are human-body figures and are not applied to the Na'vi body.
+
+**Millie's answers (chat, 2026-12-04).** The heart condition, asthma, migraines and purple fingertips of canon belong to his *human* body. The Recom body does not have them. He still keeps things about himself that he hates. Hyunwoo: see [[Hyuna]], where Millie ruled that Hyunwoo was Hyuna's twin and that Luka killed him on purpose in the AU.
+
+**Sound.** Calm, polite, exact. He smiles through everything and rarely shows anything else on his face **[wiki]**. He never raises his voice, so a flat statement does the work other characters need volume for ("Liar," in [[2026-12-01 Bone-Reading]]).
+
+**Habits.** Counts a heartbeat or a breath before he answers (canon: he keeps his pulse between 70 and 90 on purpose) **[wiki]**. Stands close, touches the other person's hand or face, and chooses a gesture of reverence so cruelty arrives as courtesy; in canon he kisses a bloody hand **[wiki]**. He uses the other person's dead as material: he waited for Mizi's worst memory and spoke into it **[wiki]**. The card skill suits a dancer's care for his body, used once in a fight or before one **[inferred]**.
+
+**With others.** Hyuna is the one person he does not perform for; a tall, easy hug is what he loved about her **[wiki]**. With Till he borrows Ivan's gestures to break him **[wiki]**.
+
+**Would not say.** Anything plainly afraid. Canon fear is death, so it comes out sideways: backups, reprints, "there are more of me" (see the 2026-11-16 ruling above) **[wiki, ruling]**. His Na'vi among the Mangkwan can be a convert's, a little too correct **[inferred]**.
+
+**Guardian.** Dr. Heperu adopted him as a weapon against Phan, once stopped his heart as training, and is already the scientist behind Luka's body in the vault; see [[ANAKT Fireteam]] **[wiki]**.
+
 ## Appears in
 
 ```base

@@ -35,6 +35,23 @@ canon: "confirmed"
 
 - **What the Siege did to her (ruled 2026-11-12).** All of it is canon: she was burned, she was blinded by shrapnel from Till's blast, and she fell from a cliff. She lives, blind and hurt, almost a ghost.
 
+## Voice and personality notes (proposal, 2026-12-04)
+
+> [!note] Proposal, not canon
+> From Millie's *3D LIVE Alien Stage Museum in 2372* card, TV Tropes **[wiki]**, Tumblr fan posts **[fan]** (fan interpretation) and my own reasoning **[inferred]**. Millie's chat answers of 2026-12-04 are marked as such and are not yet in the [[Rulings Log]]. Recoms use contractions in speech. Group-wide material (the RDA guardians, the alienation emphasis, the theme) is in [[ANAKT Fireteam]].
+
+**Card [card].** ID 020205. Born Aug 20, age 22. 162 cm, 50 kg, RH+O. ANAKT Garden, 50th generation. Likes: SUA, Artificial Flowers by ANAKT, Toothbrush. Dislikes: Vegetables, Studying. Skill: Horror stories. Human-body figures, not applied to the Na'vi body.
+
+**Millie's answers (chat, 2026-12-04).** Mizi has a guardian in the AU: Dr. Shine, and canon's event of Shine accidentally killing Mizi's mother at the purchase stays; see [[ANAKT Fireteam]].
+
+**Sound.** Bright, chatty, openly emotional, the red oni to Sua's blue **[wiki]**. Warm to everyone, which Till misreads. After Sua the brightness goes flat and quick.
+
+**Habits.** Horror stories **[card]**. In canon she is a horror fan who gets excited about body horror **[wiki]**. In the AU she can be the person who tells the scary story around the fire, a talent the Mangkwan would treat as a gift, and the reason her later "ghost in the mist" role can have a voice **[inferred]**. The toothbrush and the artificial flowers made by ANAKT **[card]** are small human habits; a toothbrush in a war camp is a detail to keep exact.
+
+**Temper.** She slaps when overloaded and apologizes afterward **[wiki]**. Keep it rare and keep it hers.
+
+**Would not say.** She does not name Sua unless someone else does first **[inferred]**.
+
 ## Appears in
 
 ```base
