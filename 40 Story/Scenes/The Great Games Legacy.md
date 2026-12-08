@@ -40,7 +40,7 @@ Rewon shook her head with amusement, her usual reserved demeanor softened by the
 
 From the neighboring fire, Txewan's gentle voice drifted over. "We should probably rest soon. Tomorrow's journey back to Sheltering Falls is long..."
 
-"Srane, ma txe'lan," Syulang agreed with a yawn. "The little ones will be excited to hear about everything we've seen."
+"Srane, ma txe'lan," Syulang agreed with a yawn. "The little ones will be excited to hear about everything we have seen."
 
 The two couples bid their goodnights, leaving the remaining four around the dying embers. The air grew thick with unspoken tension as meaningful glances passed between mates.
 
@@ -70,7 +70,7 @@ She rounded the corner of the path and nearly collided with Rewon, who looked eq
 
 "You too?" Mìreya's strategic mind immediately began connecting dots. "The nausea? The strange aversions?"
 
-Rewon nodded grimly. "Tsa'rawm's favorite breakfast nearly made me lose what little I'd managed to eat yesterday. And certain scents..." She shuddered.
+Rewon nodded grimly. "Tsa'rawm's favorite breakfast nearly made me lose what little I had managed to eat yesterday. And certain scents..." She shuddered.
 
 They looked at each other for a long moment, the same realization dawning on both faces.
 
@@ -82,11 +82,11 @@ They looked at each other for a long moment, the same realization dawning on bot
 
 Inside the hut, they found 'Ipxerey grinding medicinal herbs while Sänrri organized ceremonial supplies. Both elder women looked up with knowing smiles as the younger Na'vi entered together.
 
-"Let me guess," 'Ipxerey said with twinkling eyes, "you're both here about some mysterious illness that's been plaguing you for the past few weeks?"
+"Let me guess," 'Ipxerey said with twinkling eyes, "you are both here about some mysterious illness that has been plaguing you for the past few weeks?"
 
-Sänrri giggled, a sound that had become more frequent since her bonding with Kaymi. "The timing is rather coincidental, isn't it?"
+Sänrri giggled, a sound that had become more frequent since her bonding with Kaymi. "The timing is rather coincidental, is it not?"
 
-"It's not coincidental at all," 'Ipxerey said warmly, gesturing for them to sit. "Tell me, when did these symptoms begin?"
+"It is not coincidental at all," 'Ipxerey said warmly, gesturing for them to sit. "Tell me, when did these symptoms begin?"
 
 After a thorough examination and some gentle questioning, the verdict was clear. Both women sat in stunned silence as 'Ipxerey confirmed what they'd suspected.
 
@@ -94,11 +94,11 @@ After a thorough examination and some gentle questioning, the verdict was clear.
 
 Mìreya and Rewon looked at each other and burst into simultaneous laughter and tears.
 
-"Atanvi's going to faint," Mìreya said through her tears.
+"Atanvi is going to faint," Mìreya said through her tears.
 
-"Tsa'rawm's going to shout so loud the whole clan will know before I can tell him properly," Rewon added, wiping her eyes.
+"Tsa'rawm is going to shout so loud the whole clan will know before I can tell him properly," Rewon added, wiping her eyes.
 
-"That's what makes it beautiful," Sänrri said softly. "New life born from celebration and joy."
+"That is what makes it beautiful," Sänrri said softly. "New life born from celebration and joy."
 
 ## Part III: Fifteen Years Later
 
@@ -108,19 +108,19 @@ The afternoon sun filtered through the canopy as Atanvi, Mìreya, Rewon, and sev
 
 "Jealous," Anake shot back with a grin, landing another perfect hit.
 
-"They're like night and day," Rewon observed, settling beside Mìreya on the woven mat. "Yet they work so well together."
+"They are like night and day," Rewon observed, settling beside Mìreya on the woven mat. "Yet they work so well together."
 
-"That's the way with the best partnerships," Mìreya replied, unconsciously reaching for Atanvi's hand. "Different strengths, shared heart."
+"That is the way with the best partnerships," Mìreya replied, unconsciously reaching for Atanvi's hand. "Different strengths, shared heart."
 
 Atanvi squeezed her mate's fingers gently. "Do you ever think about that night? At the Great Games?"
 
 "Every time I look at them," Mìreya admitted. "How could two people who started life at the same celebration be so perfectly suited as friends and rivals?"
 
-"Eywa's plan," Rewon said simply. "She knew they'd need each other."
+"Eywa's plan," Rewon said simply. "She knew they would need each other."
 
 They watched as Rawìl helped Anake adjust his stance for a more difficult shot, the quiet leader supporting his boisterous friend without being asked. When Anake succeeded, his celebration was loud enough to startle nearby birds, but Rawìl's small smile showed genuine pride.
 
-"Sometimes I wonder what our lives would have been like if we hadn't gotten quite so... enthusiastic that night," Atanvi said with a rare giggle.
+"Sometimes I wonder what our lives would have been like if we had not gotten quite so... enthusiastic that night," Atanvi said with a rare giggle.
 
 "Quieter," Mìreya said immediately.
 
