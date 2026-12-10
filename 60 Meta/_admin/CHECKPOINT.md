@@ -3,6 +3,8 @@ type: "meta"
 ---
 # AITM vault checkpoint
 
+**2026-12-10 (later), Claude project thread, writer at Millie's instruction:** added Millie's two answers to `_inbox/2026-12-10 Sua's Hidden Faces.md`: Txewan's face falling apart follows from her being Hitori, and Mizi knows about Sua's faces and does not care. Still proposals, not canon. Open question about Mizi removed from the note; the look on a Na'vi face stays open. Canon check: 0 errors, 3 review items that are false positives (Millie's quoted chat has contractions; "wrote" and "write" in my prose). No lore note edited, so no pre-edit copy. Pushed to `claude/project-thread-ed8msg`.
+
 **2026-12-10, Claude project thread, writer at Millie's instruction:** added proposal `_inbox/2026-12-10 Sua's Hidden Faces.md` (Millie's headcanon that Sua can make "hideous" faces, trained them away, and is insecure about them, in her own words, plus one marked Claude suggestion about the mask slipping in the duel with Txewan; not canon until Millie rules; open questions at the bottom). Canon check: 0 errors, 2 review items that are false positives ("wrote" and "write" in my own prose). No existing lore note edited, Rulings Log untouched, so no pre-edit copy. Pushed to the branch `claude/project-thread-ed8msg` for Millie to review.
 
 **2026-12-08, Claude Code (Bogotá), writer at Millie's instruction:** merged `claude/project-thread-15ueuz` into branch `vault-sync-2026-12-08-0935` with a normal merge (resisting forced tsaheylu ruling, proposal folded into Ambition and Hope and Prelude to Fire, inbox copy removed). The only conflict was this note; both entries below are kept. No note edited by hand.
