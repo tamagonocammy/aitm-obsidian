@@ -8,6 +8,9 @@ Avatar: Into the Mists --- Working Reference
 
 Oct 23, 2026 · \@Millie
 
+> [!warning] Snapshot from Oct 23, 2026
+> Some lines here are older than the Rulings Log (for example Notä's minigun, Kaymi and "the other eight Spears" bringing Sänrri home, and the open items on Ivan and Luka). Where this page and the [[Rulings Log]] disagree, the Rulings Log wins.
+
 Premise
 -------
 
@@ -133,7 +136,7 @@ Rängay began at odds with Kaymi over Sänrri. That rivalry became respect, then
   Name               Source                    Role                                 Key notes
   ------------------ ------------------------- ------------------------------------ ------------------------------------------------------------------------------------------------------------------------------------------------------
   Syayvi             Sakiko Togawa             Leader; the Penitent (Ashen Spear)   Exiled with her twin for killing their father, renamed Tswa\'avä; earned her Spear in the Siege, carved from wood burned there; pregnant with Sìlpey
-  Tìmeyo / Kerevi    Mutsumi Togawa / Mortis   Ashes member                         DID system; was once destined to be tsakarem and Kaymi\'s mate before exile; Yawyay\'s mate after the Siege
+  Tìmeyo / Kerevi    Mutsumi Togawa / Mortis   Ashes member                         plural system; was once destined to be tsakarem and Kaymi\'s mate before exile; Yawyay\'s mate after the Siege
   Nì\'syu / \'Awll   Uika Misumi               Ashes member                         Born \'Awll, living as her dead twin Nì\'syu to keep an alliance; only Syayvi knows, through tsaheylu
   Txafwe             Umiri Yahata              Rhythm-keeper                        Tayrangi, from the Eastern Sea; coordinated the Ashes in battle with drum calls; mate of Rängay
   Yawyay             Nyamu Yūtenji             Ashes member                         Ta\'unui, a coastal clan; sought out the Mangkwan for revenge on Quaritch and carries shame for it

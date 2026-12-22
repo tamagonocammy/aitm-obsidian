@@ -39,7 +39,7 @@ aliases:
 - Sänrri's ikran is Towa. Ketxe's ikran is Kxäng.
 - Lì'may, Miri Sugo and the children Anake, Kxayì, Mìyo, Mìrì, Netezu, Lawarey, Nìla, Mawpay and Oarä are Millie's original characters. Rawìl, Notä, Tulìpey and Eantu are original characters by @lindholm_lizzie.
 - Yueyla is an outsider like Tìfyaw and keeps the name te Mayfam.
-- Tìmeyo and Kerevi are a DID system and share one note. 'Awll took Nì'syu's name and knows who she is. Txewì is a nickname for Txewan.
+- Tìmeyo and Kerevi are a DID system and share one note ("DID" wording replaced by "plural system" on 2026-12-22, Millie). 'Awll took Nì'syu's name and knows who she is. Txewì is a nickname for Txewan.
 - When a character has two profiles, the long Master List version is the profile.
 - The nine arcs, in order: [[A Torchlight]], [[The Great Games]], [[The Thanator and the Slinger]], [[Scattered Ashes, Burning Hearts]] (a flashback arc), [[The Reckoning]], [[Ambition and Hope — The Ones Who Know All]] (working title), [[Prelude to Fire]], [[Siege of the Falls]], [[The Wild Hunt]].
 - [[I Am Sänrri]] is Overcompensate and belongs to Prelude to Fire. [[The Great Games Legacy]] belongs to The Great Games. [[Kava with the Nine]] and [[The Night the Warriors Lost Their Dignity]] are side stories.
@@ -102,9 +102,9 @@ From Millie's brief for the gender and pronoun metadata. The working list of ope
 - Millie's full list of trans characters, by source name: Hitori, Suletta, Taki, Anon, Kikuri, PA-san, Umiri, Angel, Crona, Ryou and Runa. Of them, Umiri and Angel are trans men; Ryou, Runa and Crona are nonbinary; the rest are trans women. In AITM names: Txewan, Atanvi, Rängay, Apayì, Tìfyaw and Zìsaw are trans women; Txafwe and Txolaw are trans men; Tswesya, Oarä and Roneyu are nonbinary.
 - Name endings: -'itan is for sons, -'ite for daughters, and **-'itu is for nonbinary people**.
 - Every trans Na'vi character transitioned through the Eye of Eywa: Txewan, Atanvi, Rängay, Apayì, Tìfyaw, Zìsaw, Txafwe, Txolaw, Tswesya and Oarä. The one exception is Roneyu, who is Mangkwan-born and did not.
-- Oarä (Runa) is nonbinary and uses she/they. Kerevi uses they/them; Tìmeyo uses she/her.
+- Oarä (Runa) is nonbinary and uses she/they. Kerevi uses they/them; Tìmeyo uses she/her *(superseded 2026-11-26: both use they/them)*.
 - Oarä's full name is **Oarä te Hafyon Katirì'itu**, following the -'itu rule (it was Katirì'ite). The old form stays as an alias; [[MBTI Reference]] is a carried original and keeps it.
-- Tìmeyo is a cis woman. Kerevi is Kerevi: no other gender label applies.
+- Tìmeyo is a cis woman *(superseded 2026-11-26: nonbinary, agender, plural system)*. Kerevi is Kerevi: no other gender label applies.
 - Every character not on the trans list is cis. Their notes record cis woman or cis man with the pronouns their profiles already use, approved by Millie in bulk.
 - Character notes carry three separate properties: `gender`, `pronouns` (a list) and `transition`. They are independent of one another.
 - A blank value means "not established." It never means cisgender. Gender is never inferred from pronouns, appearance, anatomy, the source franchise or a Na'vi name, and a source character's identity does not decide the AITM character's.
@@ -203,7 +203,7 @@ Millie approved all of the following in chat and asked for it to be recorded as 
 | [[Tsa'rawm]] | Denji | 173 in source, +2 adult | 2.92 |
 | [[Tsu'lan]] | Yuji | 173 in source, +2 adult | 2.92 |
 | [[Atanvi]] | Suletta | 170 | 2.83 |
-| [[Kaymi]] | Ericht (Suletta's height) | 170 | 2.83 |
+| [[Kaymi]] | Ericht (Suletta's height) | 170 | 2.83 *(replaced 2026-11-26: 2.82)* |
 | [[Lamaytxa]] | Power | 170 | 2.83 |
 | [[Txewan]] | Hitori | 156 in source; growth spurt to 169 (Millie's exception) | 2.82 |
 | [[Ketxe]] | Reze | 167 (fan estimate) | 2.78 |

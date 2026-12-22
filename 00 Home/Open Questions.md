@@ -70,10 +70,10 @@ Carried over from the end of the Story Timeline, word for word.
 
 1. The prologue tragedy that drove the migration.
 2. The order of the transfer and the bonding with Kaymi, and when Lì'may was adopted.
-3. Whether "the Nine Spears" existed by name before the Siege (Miri's ambush).
-4. The exact length of the Occupation.
-5. The Siege's length: the docs say "hours"; the working reading is one day and night of fighting inside a longer era of reclamation and burial.
-6. Ivan's fate: killed or vanished.
+3. Whether "the Nine Spears" existed by name before the Siege. **Ruled:** Miri was found by the clan's warriors, not ambushed; who found him is still open.
+4. The exact length of the Occupation. **Ruled:** days to weeks.
+5. The Siege's length: the docs say "hours"; the working reading is one day and night of fighting inside a longer era of reclamation and burial. **Ruled:** the fighting lasts about two to four hours over the Lake, maybe more inside.
+6. Ivan's fate. **Ruled:** dead.
 7. Defender casualties.
 8. Whether Roneyu and Syayvi knew each other inside the Mangkwan.
 9. The older memory note that Sänrri led the Cohort's rescue is **superseded**: she was captured with them, and Kaymi and Tsu'lan came for her.

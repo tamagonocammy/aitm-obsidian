@@ -149,7 +149,7 @@ Tsu'lan lets Luka go. He escapes wounded: "There are many of us." Unlike the son
 ## Still open
 
 - [ ] **Do any main characters die?** Undecided. The old list (Eyfuwen, Kayan, Lamaytxa, Tìfyaw) is not canon.
-- [ ] **Exact length of the Occupation.**
+- [x] **Exact length of the Occupation.** Ruled: days to weeks.
 
 > [!quote]- Earlier version — the original summary this note was built from
 > The Siege of the Falls Arc - Summary

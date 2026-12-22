@@ -101,7 +101,7 @@ A complete reference of MBTI personality types for the cast of *Avatar: Into the
 | Character | Role | MBTI |
 |---|---|---|
 | Nika Nanaura-Fardin ("Silver Hand") | General · Engineer | INTJ — The Architect |
-| Chutaury "Chuchu" Panlunch | Fighter | ESFP — The Entertainer |
+| Chuatury "Chuchu" Panlunch | Fighter | ESFP — The Entertainer |
 | Aliya Mahvash | Diviner · Stabilizer | INFJ — The Advocate |
 | Cpl. Kobeni Higashiyama | Intelligence Asset | ISFJ — The Defender |
 | Cpl. Miri Sugo | Engineer | ESFP — The Entertainer |
@@ -169,6 +169,6 @@ A complete reference of MBTI personality types for the cast of *Avatar: Into the
 - **INTJ** — Mìreya, Nika, Ivan, Rawìl *(4 characters)*
 
 ### Notes
-- Tìmeyo and Kerevi are listed separately as they are a DID system with two distinct alters — Tìmeyo (INTP) and Kerevi (ENFP).
+- Tìmeyo and Kerevi are listed separately as they are a plural system with two distinct alters — Tìmeyo (INTP) and Kerevi (ENFP).
 - Types for source canon characters reflect community votes from their respective fandoms and may differ slightly from how they present in the AU adaptation.
 - The AU contains a notably high density of introverted feeling types (INFP, ISFP, INFJ, ISFJ), which reflects the AU's core thematic focus on trauma, healing, spiritual depth, and found family.
