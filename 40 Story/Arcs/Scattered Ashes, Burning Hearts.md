@@ -52,7 +52,7 @@ The files end the arc at the gathering. Syayvi's return to the Falls is Overcomp
 
 - Syayvi: the arc's centre, exiled as Tswa'avä, then the one who gathers the Ashes.
 - Tìmeyo: Syayvi's twin, who loses the tsakarem path and the promised mating with Kaymi.
-- Kerevi: Tìmeyo's alter in the same DID system, drawn to the Mangkwan rituals.
+- Kerevi: Tìmeyo's alter in the same plural system, drawn to the Mangkwan rituals.
 - 'Awll (Nì'syu): took the name Nì'syu herself, knows who she is, and is Syayvi's mate.
 - Txafwe: Tayrangi rhythm-keeper, captured by the Mangkwan, later one of the Ashes.
 - Yawyay: Ta'unui drummer who joins the Mangkwan willingly and turns against their rule.

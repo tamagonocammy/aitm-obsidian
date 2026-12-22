@@ -169,6 +169,6 @@ A complete reference of MBTI personality types for the cast of *Avatar: Into the
 - **INTJ** — Mìreya, Nika, Ivan, Rawìl *(4 characters)*
 
 ### Notes
-- Tìmeyo and Kerevi are listed separately as they are a DID system with two distinct alters — Tìmeyo (INTP) and Kerevi (ENFP).
+- Tìmeyo and Kerevi are listed separately as they are a plural system with two distinct alters — Tìmeyo (INTP) and Kerevi (ENFP).
 - Types for source canon characters reflect community votes from their respective fandoms and may differ slightly from how they present in the AU adaptation.
 - The AU contains a notably high density of introverted feeling types (INFP, ISFP, INFJ, ISFJ), which reflects the AU's core thematic focus on trauma, healing, spiritual depth, and found family.

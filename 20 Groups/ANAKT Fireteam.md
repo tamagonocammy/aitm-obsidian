@@ -8,7 +8,7 @@ aliases:
 source_series: "Alien Stage"
 ---
 
-Born from the ashes of the RDA's Phoenix Project, the **ANAKT Fireteam** were six Recombinant soldiers: hybrid beings of human memory and Na'vi flesh, neither alive nor truly dead. Created in the Gardens, an experimental facility masquerading as a training paradise, they were conditioned through psychological warfare that weaponized emotion into obedience and twisted loyalty into obsession. These soldiers were not linked to human pilots like avatars; they were their own resurrected copies, minds transplanted into engineered Na'vi bodies built for speed and strength. Deployed as the unholy blade of Recom Miles Quaritch's alliance with Varang's Mangkwan clan, they became the RDA's perfect instrument of terror in Pandora's Western Frontier.
+Born from the ashes of the RDA's Phoenix Project, the **ANAKT Fireteam** were six Recombinant soldiers: hybrid beings of human memory and Na'vi flesh, neither alive nor truly dead. Created in the Gardens, an experimental facility masquerading as a training paradise, they were conditioned through psychological warfare that weaponized emotion into obedience and twisted loyalty into obsession. These soldiers were not linked to human pilots like avatars; they were their own resurrected copies, minds transplanted into engineered Na'vi bodies built for speed and strength. Deployed as General Ardmore's own unit in Mangkwan colors, they became the RDA's perfect instrument of terror in Pandora's Western Frontier.
 
   
 
@@ -47,7 +47,7 @@ views:
 
 ## Notes
 
-- **Ruled 2026-11-16:** The ANAKT is General Ardmore's own unit, built because Quaritch's vendetta made him persona non grata to her. She put them in Mangkwan colors with carte blanche to win the clan away from Varang, with Luka's reprintable body as the selling point. When Ardmore dies in *Fire and Ash* they lose their leash. This supersedes "the unholy blade of Recom Miles Quaritch's alliance" in the paragraph above. See `_inbox/retired/2026-11-16 Why the ANAKT Exists.md`.
+- **Ruled 2026-11-16:** The ANAKT is General Ardmore's own unit, built because Quaritch's vendetta made him persona non grata to her. She put them in Mangkwan colors with carte blanche to win the clan away from Varang, with Luka's reprintable body as the selling point. When Ardmore dies in *Fire and Ash* they lose their leash. The paragraph above now says so. See `_inbox/retired/2026-11-16 Why the ANAKT Exists.md`.
 
 ## Voice, guardians and theme (proposal, 2026-12-04)
 

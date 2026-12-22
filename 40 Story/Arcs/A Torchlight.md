@@ -87,7 +87,7 @@ Jake Sully: the path Tomori follows after she defects. The files give him no pro
 - [ ] The date of Lì'may's adoption: the Era note leaves it open.
 - [ ] The Mangkwan captivity: the Rulings Log places Sänrri, the Lost Cohort and [[Txafwe]] in captivity, but the author's summary does not name it, so the files do not say whether it falls inside this arc.
 - [ ] The Delta-7 raid where Kobeni meets Sänrri: no excerpt dates it.
-- [ ] Sänrri's ikran: her profile names Zìsya, but the Rulings Log rules Towa. The profile line has not been corrected yet.
+- [x] Sänrri's ikran: Towa (ruled 2026-11-11; the profile now says Towa).
 - [ ] Txafwe: the Rulings Log counts him among the captured Cohort, but the Lost Cohort note tags him as [[The Scattered Ashes|Scattered Ashes]].
 
 ## Scenes
