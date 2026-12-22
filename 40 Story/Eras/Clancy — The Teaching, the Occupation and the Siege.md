@@ -42,7 +42,7 @@ canon: "confirmed"
 
 **The Siege (long).** The ANAKT gauntlet:
 
-**Ivan** is brought down by Mìreya, Rewon and the children, with Rewon's arrow at the end. **OPEN: the Character Database says both "killed" and "vanished."**
+**Ivan** is dead, brought down by Mìreya, Rewon, Tsu'ong and the children, with Rewon's arrow at the end (ruled 2026-11-12).
 
 **Sua** threatens Syulang and the children. Txewan kills her in silence and never speaks of it.
 

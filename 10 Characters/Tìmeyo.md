@@ -44,7 +44,7 @@ canon: confirmed
 
 *Tìmeyo / Kerevi*
 - **Twin:** [[Syayvi]]
-- **DID system:** Tìmeyo (core) and Kerevi (alter)
+- **Plural system:** Tìmeyo (core) and Kerevi (alter)
 - **Once destined for:** tsakarem role and mating with [[Kaymi]] — severed by exile
 
 ## Name forms
@@ -58,7 +58,7 @@ Rules and exceptions: [[Na'vi Name Case Forms]]
 ## Notes
 
 - **Nonbinary system (ruled 2026-11-26).** Tìmeyo and Kerevi are a nonbinary, agender, plural system and use they/them. The full name ends in -'itu: Tìmeyo te Kilvay Luey'itu. Transition is not established. The "Earlier version" callout above keeps the old prose untouched.
-- **One note, two names.** Tìmeyo and Kerevi are a DID system, so they share this note (ruled by Millie, 2026-11-12).
+- **One note, two names.** Tìmeyo and Kerevi are a plural system, so they share this note (ruled by Millie, 2026-11-12).
 - **Kerevi** has a separate entry in the MBTI Reference: (alter, same body as Tìmeyo) · Tìmeyo's alter · ENFP — The Campaigner
 - **Height (ruled 2026-11-23):** 2.55 m as an adult (human base 153 cm; × 5/3). See [[Rulings Log]] ("Ruled on 2026-11-23: Na'vi heights").
 

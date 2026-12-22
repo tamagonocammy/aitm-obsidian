@@ -30,7 +30,7 @@ canon: "confirmed"
 
 ## Synopsis
 
-The files's picture of Pandora starts about six months before the Siege. Varang's corruption is spreading through the Mangkwan, and she has allied herself with Quaritch. The Mangkwan occupy Bridgehead, and Cpl. [[Miri Sugo]] defects, runs through the jungle, and gets past an ambush by calling out [[Nika]]'s name before he is sent on to the Resistance. *(Era: Blurryface)*
+The files's picture of Pandora starts about six months before the Siege. Varang's corruption is spreading through the Mangkwan, and she has allied herself with Quaritch. The Mangkwan occupy Bridgehead, and Cpl. [[Miri Sugo]] defects, runs through the jungle, and is found by the clan's warriors and saves himself by calling out [[Nika]]'s name before he is sent on to the Resistance. *(Era: Blurryface)*
 
 In the same stretch of months, the Astikasya raid Mining Outpost Delta-7. [[Kobeni]] hides behind the air filters, hears [[Sänrri]] speaking Japanese, and defects. The ikran-mounted crossbow is being developed at this time. *(Era: Blurryface)*
 
@@ -103,7 +103,7 @@ Check against your own timeline before using any of them: the Siege is set weeks
 - [ ] Apayì's message to [[Tsu'lan]]. The Scaled and Icy note places it there, but the summary stops at captivity, so it is unclear whether it is shown here.
 - [ ] How the children are cared for while their parents are held. Nothing in the files describe it.
 - [ ] Whether Txafwe belongs to the Lost Cohort. The Rulings Log lists him beside the Cohort, not inside it, the Lost Cohort note leaves it open, and his note tags him as Scattered Ashes.
-- [ ] A contradiction. The Blurryface era note says Miri's profile has him ambushed by "the [[Nine Spears of the Mists|Nine Spears]]," and the Rulings Log says Miri being ambushed by Nine Spears is not canon.
+- [x] Resolved 2026-12-22: Miri was found by the clan's warriors, not ambushed (Rulings Log). Earlier flag: the Blurryface era note said Miri's profile has him ambushed by "the [[Nine Spears of the Mists|Nine Spears]]," and the Rulings Log says Miri being ambushed by Nine Spears is not canon.
 - [ ] How the other clans and the wider state of Pandora fare here. The summary promises the overall state of affairs, and the files give Varang, the Mangkwan, the RDA and a few raids, but not the rest.
 
 ## Scenes
