@@ -42,3 +42,16 @@ canon: "confirmed"
 - Timing for the scenes: after the clan knows Sänrri well and with the children around, somewhat before the Reckoning.
 - *somtskxe* is a compound, not a single Reykunyu entry, and was not checked against Kelutral's generator. The custom's scope is still open. The scenes are drafts and the platform, board, covers and stew rules in them are invented for the scenes.
 - Sources and the game research: `_inbox/retired/2026-11-22 Warming the Falls.md`. Scenes: `_inbox/2026-11-22 Warm Platform Scenes.md`.
+
+## Proposals (not canon)
+
+**Middle-earth parallels (Millie, 2026-12-19, chat; proposal until she rules):** Millie's picks for how the places of *Avatar: Frontiers of Pandora* map onto Tolkien's. They describe position, mood and siege logic only. Minas Tirith and Erebor are built the way the Three Laws of Eywa forbid, so nothing of their architecture goes into a Na'vi scene.
+- Sheltering Falls = Minas Tirith. The match is a city set into a mountain with the whole region as its wall, which fits the ruled "inside the mountain" settlement and the Siege arc.
+- The Circle (Zeswa camp, Upper Plains) = Edoras. The Zeswa keep direhorses at the Pa'li Grounds and fly celebration kites, much as the Rohirrim keep horses.
+- Aranahe Hometree = Lothlórien. A living tree home, with the Aranahe camp High Loom on a raised trunk platform nearby.
+- The Hollows (Kame'tire) = Erebor. The match is the story: a closed, craft-proud people kept inside by their advisor Mokasa while the tsahìk Anufi was in exile. The Hollows themselves are wood-shaped homes, not a hollowed mountain.
+- Bridgehead (RDA) = Barad-dûr, the seat of the dominating power.
+- Grinder Facility Omega (RDA, north-east of the Spires) = Orthanc, an industrial tower watching over the land below it.
+- Awa'atlu (Metkayina reef village) = the Grey Havens, a sea village where people set out from.
+
+Sources: the Avatar wiki (james-camerons-avatar.fandom.com) pages for Sheltering Falls (a one-line stub), Spires of the Clouded Forest, Kame'tire Clan, The Circle and High Loom. The Bridgehead, Awa'atlu and Hometree pages were not read, only their names in the wiki's location table. All pairings are Millie's; the reasons given are Claude's reading.
