@@ -7,20 +7,34 @@ source: "Claude project thread, 2026-12-23; idea from a reaction image Millie sh
 characters:
   - "[[Luka]]"
   - "[[Sänrri]]"
+  - "[[Kaymi]]"
 ---
 # Luka's dangerous bend mark (proposal, not canon)
 
-Nothing here is ruled. Millie answered "yea" to saving the idea to the inbox, so this is a proposal for her to accept, change or drop. No character note, scene or Rulings Log entry has been touched.
+Nothing here is ruled. Millie said yes to saving the idea to the inbox, and on 2026-12-25 yes to adding the "Overcompensate" link and scene beat, so this is a proposal for her to accept, change or drop. No character note, scene or Rulings Log entry has been touched.
 
 ## The idea
 
-Luka wears one painted bend in his Mangkwan ash: a line that comes down off the nose, swerves across the cheek and drops off the jaw, the shape of the Bourbaki "dangerous bend" sign. The Na'vi who see it read it as body paint. Sänrri reads it as a warning, because Tomori's old habits of reading do it before Luka opens his mouth.
+Luka wears one painted bend in his Mangkwan ash: a line that comes down off the nose, swerves across the cheek and drops off the jaw, the shape of the Bourbaki "dangerous bend" sign. The Na'vi who see it read it as body paint (or a strange flourish). Sänrri reads it as a warning, because Tomori's old habits of reading do it before Luka opens his mouth.
 
 ## The source behind it
 
 **Sourced** (Wikipedia, "Bourbaki dangerous bend symbol", read 2026-12-23): the sign ☡ (U+2621 CAUTION SIGN) was created by the Nicolas Bourbaki group of mathematicians and appears in the margins of their books. It resembles a road sign for a "dangerous bend" ahead. Wikipedia quotes the group's own description: some passages are meant to guard the reader against serious errors, and are flagged in the margin with the sign. The same article says it marks passages tricky on a first reading or with an especially difficult argument.
 
-**Not checked:** the exact shape Millie's picture used. Bourbaki's printed sign is a road-sign bend, and Donald Knuth later drew his own American-style version for TeX. The note says "bend" and leaves the exact lines to Millie.
+**Sourced** (Songfacts, "Overcompensate" by Twenty One Pilots, read 2026-12-25): the song's chorus names a dangerous bend symbol. Songfacts quotes Tyler Joseph speaking to BBC Radio 1's Clara Amfo: it is "like a zigzag sign" that tells you to slow down because a sharp turn is ahead, and an analogy for seasons of his life when he ignored such signs and went full speed ahead. He says "Overcompensate" is about over-correcting your steering when trying to get back on course. He also says the UK version of the sign differs from the American one and that he pictured the UK one. This is the "zigzag" detail the first draft of this note could not confirm. Songfacts is a secondary source; the interview itself was not heard. No lyrics are reproduced here.
+
+**Not checked:** the exact shape Millie's picture used. Bourbaki's printed sign is a road-sign bend, Donald Knuth later drew his own American-style version for TeX, and Joseph describes a zigzag. The note says "bend" and leaves the exact lines to Millie.
+
+## The "Overcompensate" link
+
+The Rulings Log already makes "Overcompensate" Sänrri's song, and its "we both" Sänrri and Kaymi. Its chorus is the one that names the dangerous bend symbol, so the sign Luka paints on his face is a line out of her song. Sänrri is the one who flies by it. Luka, who reads her better than anyone, puts it where she will see it.
+
+Scene beat (the coordinator's idea, which Millie said yes to adding; still a proposal): in City Walls Sänrri is the only one of the Nine who can read the mark. She knows what it means and goes straight at Luka anyway. Later Kaymi asks what the crooked line was.
+
+> "It means slow down," Sänrri says.
+> "You did not slow down," Kaymi says.
+
+Both lines are Na'vi speech, so no contractions. Dialogue tags and framing are open.
 
 ## How it fits what the vault already has
 
