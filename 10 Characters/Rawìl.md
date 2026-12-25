@@ -54,6 +54,7 @@ Rules and exceptions: [[Na'vi Name Case Forms]]
 - **Counting (ruled 2026-11-21).** He counts exits and works out who will move next in a room.
 - **Anake (ruled 2026-11-21).** His stillness reads as calm to the adults. [[Anake]], his best friend, reads it as something else and keeps joking to loosen him.
 - **The scar (ruled 2026-11-21).** The cousins he protected, the reason for the large scar on his back, are [[Mìrì]] and [[Mìyo]], cousins by the sworn bond. When it happened and what attacked them is not established.
+- **Where "Ravell" comes from (2026-12-25, creator's notes, relayed by Millie).** His source name comes from Ravel, a crater on Mercury, the planet his father [[Atanvi]] (Suletta) is from. Rembran, his mother's family name, matches Rembrandt, another Mercury crater, so the name is a wink at how attached he is to [[Mìreya]]. It also nods to Ravel's Boléro. Raphael and Rikyu were the other candidates, and Ravell won. Credit: @lindholm_lizzie. Lookup note: the creator described the two craters as side by side, but on Wikipedia's coordinates they are far apart (Ravel at 12° S, 38° W, 78 km wide; Rembrandt at 33° S, 88° E, 716 km wide, about 4,750 km away), so only the shared planet is recorded here. This is about the source name; the Na'vi name Rawìl is unchanged.
 - **Golden boy, not the fate (ruled 2026-11-21).** The comparison to Neteyam is about his role as the dutiful eldest son. It says nothing about his fate, and whether any main character dies is still open.
 
 ## Appears in
