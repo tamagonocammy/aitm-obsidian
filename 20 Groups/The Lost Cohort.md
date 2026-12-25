@@ -21,7 +21,7 @@ They were formed around Sänrri's spiritual training under 'Ipxerey, and each me
 - [x] Whether Sänrri is a member or the center. Her note has no Cohort tag, so the member table shows only four. **Ruled 2026-11-12:** Sänrri is part of the Cohort. Her note now carries the tag.
 - [ ] Whether Txafwe belongs here. He was captured with the Cohort and is Rängay's mate, but his note tags him as Scattered Ashes.
 - [ ] Why the group is called "Lost". No note explains the name.
-- [ ] How Syayvi relates to the Cohort. The arc summary of Scattered Ashes, Burning Hearts mentions her "friendship with the Cohort" and nothing else says more.
+- [ ] How Syayvi relates to the Cohort. The arc summary of Scattered Ashes, Burning Hearts mentions her "friendship with the Cohort" and nothing else says more. **Partly ruled 2026-12-23:** Rängay's feeling toward Syayvi is peace on the surface with envy underneath (see [[Rängay]]). How Syayvi and the Cohort met is still open.
 
 ## Members
 

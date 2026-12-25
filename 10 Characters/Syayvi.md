@@ -61,6 +61,7 @@ Rules and exceptions: [[Na'vi Name Case Forms]]
 ## Notes
 
 - Drunk Syayvi belongs to the flashback arc (Scattered Ashes, Burning Hearts): her cold dignity cracks and she laughs like the girl from before the exile. In the Siege era she is pregnant and does not drink. (ruled by Millie, 2026-11-14; see [[Rulings Log]])
+- **Ruled in chat 2026-12-23:** [[Rängay]]'s feeling toward Syayvi is peace on the surface with envy underneath. See [[Rulings Log]] ("Ruled on 2026-12-23: Rängay and Syayvi").
 - **Height (ruled 2026-11-23):** 2.58 m as an adult (human base 155 cm; × 5/3). See [[Rulings Log]] ("Ruled on 2026-11-23: Na'vi heights").
 - **Ruled in chat 2026-12-03:** Sìlpey te Kilvay Syayvi'itu is the child of Syayvi and [[Nì'syu]], born **after the Siege**, some months after the Siege and the Wild Hunt (days apart). "Kilvay" is Syayvi's family line. Gender, pronouns and transition are **not established**, so the ending is -'itu. Source name: Hazuki Togawa (Millie's own coinage, not checked against any anime source). Temperament: quiet, calm like Syayvi, and "a very uppity baby" (read as: wants to be held up and carried). Older lines calling Sìlpey "their son" are the earlier version. Sìlpey has no note of their own yet; Millie chose to keep them inside their parents' notes for now (2026-12-04). See [[Rulings Log]].
 

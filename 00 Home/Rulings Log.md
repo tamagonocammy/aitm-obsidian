@@ -463,3 +463,9 @@ Millie's statements in chat on 2026-12-01, logged with her yes on 2026-12-04.
 - Na'vi were never taught to resist a forced bond. The earlier line that they "lack the ambition" is softened to this: the gap is teaching, not ability. Avatars and Recoms still have the "ambition."
 - Still a proposal: the three-part rule (body, will, knowing), what resisting costs, who holds and who folds, and how Sänrri fares when Luka forces the bond in the Siege. These sit under Proposals in [[Ambition and Hope — The Ones Who Know All]], and the Siege outcome stays open.
 
+
+## Ruled on 2026-12-23: Rängay and Syayvi
+
+- Rängay's feeling toward [[Syayvi]] is peace on the surface with envy underneath. She believes she is over it until Syayvi does something easy in front of her. Millie chose this option (C) on a decision card, after a fan essay on Taki and Sakiko prompted the question. The essay is a fan's reading and was not checked against the show.
+- Before this, no note said anything about Rängay and Syayvi. How Syayvi and the Lost Cohort met stays open.
+- Still proposals: seven related ideas and a first-try-melody scene, filed in `_inbox/2026-12-23 Rängay Essay Proposals.md`.
