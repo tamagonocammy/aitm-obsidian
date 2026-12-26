@@ -59,7 +59,7 @@ Rules and exceptions: [[Na'vi Name Case Forms]]
 - **Birthday (ruled 2026-11-21).** Both keep 1 February, since they are twins.
 - **Cousins (ruled 2026-11-21).** [[Notä]] and [[Kxayì]] are their older cousins because their parents are sworn siblings ([[Txewan]], [[Atanvi]] and [[Tsa'rawm]]), not blood siblings.
 - **Parents (ruled 2026-11-21).** Mìrì, Mìyo and [[Netezu]] are all children of Txewan and [[Syulang]]. Syulang bore all three.
-- **The name joke (2026-12-26, Millie).** The source names are a running gag with her twin. Millie's string for Muri is Hitori / Futari / Muri, after Hitori Gotou (Bocchi). My reading from the sounds, not Millie's words: hitori "one person", futari "two people", muri "impossible". Millie has not given kanji for Muri, so that is not established. Not a canon ruling about the character.
+- **The name joke (2026-12-26, Millie).** The source names are a running gag with her twin. Millie's string for Muri is Hitori / Futari / Muri, after Hitori Gotou (Bocchi). My reading from the sounds, not Millie's words: hitori "one person", futari "two people", muri "impossible". Millie says Muri is spelled in hiragana (むり). Not a canon ruling about the character.
 
 ## Appears in
 

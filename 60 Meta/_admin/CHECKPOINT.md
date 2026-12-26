@@ -3,6 +3,8 @@ type: "meta"
 ---
 # AITM vault checkpoint
 
+**2026-12-26 (later still), Claude project thread (Bogotá), writer at Millie's instruction:** updated the name-joke bullets: Miyo is the "beautiful" kanji then 代 (read as 美代, first character my reading) and Muri is hiragana (むり). Canon check run. Claude was the writer.
+
 **2026-12-26 (later), Claude project thread (Bogotá), writer at Millie's instruction ("yeah!!!"):** added a dated Notes bullet on the source-name joke to `10 Characters/Mìyo.md` (Kuruyo / Ikuyo / Miyo) and `10 Characters/Mìrì.md` (Hitori / Futari / Muri). Kita Kuruyo as Kita Ikuyo's mother checked on the pixiv encyclopedia. Meanings marked as my reading of the sounds; no kanji for Miyo or Muri. Canon check run. Claude was the writer.
 
 **2026-12-26, Claude project thread (Bogotá), writer at Millie's instruction ("yeah it was on purpose"):** added a dated Notes bullet to `10 Characters/Anake.md` that Shū was chosen on purpose as autumn (秋) to pair with Natsumi; Millie did not state the kanji herself. Canon check run. Claude was the writer.
