@@ -3,6 +3,8 @@ type: "meta"
 ---
 # AITM vault checkpoint
 
+**2026-12-26, Claude project thread (Bogotá), writer at Millie's instruction ("yeah it was on purpose"):** added a dated Notes bullet to `10 Characters/Anake.md` that Shū was chosen on purpose as autumn (秋) to pair with Natsumi; Millie did not state the kanji herself. Canon check run. Claude was the writer.
+
 **2026-12-25 (later), Claude project thread (Bogotá), writer at Millie's instruction ("yeah!!!"):** from the screenshot of Millie's chat with the creator, added a dated Notes bullet on his shy childhood to `10 Characters/Rawìl.md` (@lindholm_lizzie's words, credit kept) and one on why Millie chose the name Natsumi to `10 Characters/Kxayì.md`. Shū's possible autumn meaning left out, not covered by the yes. Canon check run on both notes. Claude was the writer.
 
 **2026-12-25, Claude project thread (Bogotá), writer at Millie's instruction ("yeah!!!"):** added one dated Notes bullet to `10 Characters/Rawìl.md` with the origin of his source name Ravell (Mercury's Ravel crater, a nod to Miorine's Rembran/Rembrandt; also Ravel's Boléro; Raphael and Rikyu were the alternatives), credited to @lindholm_lizzie. Left out the creator's "right next to each other" claim: the craters are about 4,750 km apart. Canon check: 0 errors, 0 review items. No `90 Sources` pre-edit copy, because that folder is not in this clone; git history holds the original. Claude was the writer.
