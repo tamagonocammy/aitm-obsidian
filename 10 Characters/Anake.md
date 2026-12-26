@@ -54,6 +54,7 @@ Rules and exceptions: [[Na'vi Name Case Forms]]
 - **The careful side (ruled 2026-11-21).** His pranks look improvised but are scouted and planned twice, a habit from Rewon, who checks her work twice. The late-night archery is the same habit in private. The clown is his father's face and the archer is his mother's hands. He hides the archery because a joke is allowed to fail and shown skill gets measured, which fits his fear of being seen as only the funny one.
 - **He feeds people (ruled 2026-11-21).** Tsa'rawm grew up not knowing whether there would be food, and Anake cannot watch someone go hungry. He cooks for friends after a bad day, for the younger kids, and for anyone he is sorry to. Rewon's care with measuring shows in the cooking.
 - **The nervous grin (ruled 2026-11-21).** From Shinra: when he is frightened he grins. It is the same reflex as the joke that cracks in his voice during the [[Siege of the Falls]].
+- **Why Shū (2026-12-26, Millie).** Millie chose the source name Shū on purpose, to pair with Kxayì's Natsumi (summer): Shū as autumn (秋, read shū). Millie answered "yeah it was on purpose" to that question but did not write the kanji herself, so the 秋 is the question's wording, not hers. Not a canon ruling about the character.
 
 ## Appears in
 
