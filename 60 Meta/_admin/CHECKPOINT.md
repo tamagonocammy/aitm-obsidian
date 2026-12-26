@@ -3,6 +3,8 @@ type: "meta"
 ---
 # AITM vault checkpoint
 
+**2026-12-26 (later), Claude project thread (Bogotá), writer at Millie's instruction ("yeah!!!"):** added a dated Notes bullet on the source-name joke to `10 Characters/Mìyo.md` (Kuruyo / Ikuyo / Miyo) and `10 Characters/Mìrì.md` (Hitori / Futari / Muri). Kita Kuruyo as Kita Ikuyo's mother checked on the pixiv encyclopedia. Meanings marked as my reading of the sounds; no kanji for Miyo or Muri. Canon check run. Claude was the writer.
+
 **2026-12-26, Claude project thread (Bogotá), writer at Millie's instruction ("yeah it was on purpose"):** added a dated Notes bullet to `10 Characters/Anake.md` that Shū was chosen on purpose as autumn (秋) to pair with Natsumi; Millie did not state the kanji herself. Canon check run. Claude was the writer.
 
 **2026-12-25 (later), Claude project thread (Bogotá), writer at Millie's instruction ("yeah!!!"):** from the screenshot of Millie's chat with the creator, added a dated Notes bullet on his shy childhood to `10 Characters/Rawìl.md` (@lindholm_lizzie's words, credit kept) and one on why Millie chose the name Natsumi to `10 Characters/Kxayì.md`. Shū's possible autumn meaning left out, not covered by the yes. Canon check run on both notes. Claude was the writer.

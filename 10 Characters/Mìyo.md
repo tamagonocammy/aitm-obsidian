@@ -59,6 +59,7 @@ Rules and exceptions: [[Na'vi Name Case Forms]]
 - **Birthday (ruled 2026-11-21).** Both keep 1 February, since they are twins.
 - **Cousins (ruled 2026-11-21).** [[Notä]] and [[Kxayì]] are her older cousins because their parents are sworn siblings ([[Txewan]], [[Atanvi]] and [[Tsa'rawm]]), not blood siblings.
 - **Parents (ruled 2026-11-21).** Mìyo, Mìrì and [[Netezu]] are all children of Txewan and [[Syulang]]. Syulang bore all three.
+- **The name joke (2026-12-26, Millie).** The source names are a running gag with her twin. Millie's string for Miyo is Kuruyo / Ikuyo / Miyo: Kuruyo is Kita's mother (喜多久留代, per the pixiv encyclopedia), Ikuyo is Kita (喜多郁代), and Miyo follows the same ending. My reading from the sounds, not Millie's words: kuru yo "coming", iku yo "let's go", miyo "look". Millie has not given kanji for Miyo, so that is not established. Not a canon ruling about the character.
 
 ## Appears in
 
