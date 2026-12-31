@@ -23,7 +23,7 @@ In her words: "nuestros Torquemacto tal vez sí sean santos de alguna manera. Co
 - **Yoko'fya** is the Third Toruk Makto. Both lived many thousands of years before Sänrri and never overlap with the present clan. She died in a great storm (Rulings Log, 2026-11-26). Txomì, founder of the Mangkwan, is her mate (Rulings Log, 2026-11-15 section).
 - **Only the Samaya line kept Tunskxe's memory.** The Astikasya are the ancient clan long since absorbed into the Kame'tire; the 2138 leavers took the name back (Rulings Log, 2026-11-17).
 - **Sänrri brings the two back to the whole clan.** After her return she tells the clan she met them, and the clan takes it as a good omen ([[Ambition and Hope — The Ones Who Know All]]).
-- **Limits that already hold.** The ancient heroes do not come back to fight for their descendants. Sänrri keeps the Japanese farewell and the spiral and golden eyes secret. No looks are approved for either of them as living Na'vi.
+- **Limits that already hold.** The ancient heroes do not come back to fight for their descendants. Sänrri keeps the Japanese farewell and the spiral and golden eyes secret. No design is approved for either of them as living Na'vi; Sänrri's words in [[I Am Sänrri]] describe Yoko'fya as small, sweet and tired.
 - **The Three Laws of Eywa still apply to any devotion.** No stacked stone, no wheel, no metal of the ground. That rules out cairns, stone altars and metal charms.
 - **Na'vi have no writing.** A devotion here is spoken, sung, hung, painted or woven, never carved or written.
 
@@ -31,7 +31,7 @@ In her words: "nuestros Torquemacto tal vez sí sean santos de alguna manera. Co
 
 1. **Why a saint at all.** In the first film Neytiri says Eywa does not take sides and only protects the balance of life. I am quoting that from memory and have not rechecked it. If it holds, nobody asks Eywa to find a lost knife. A person who once was hungry and afraid is a better one to ask.
 2. **Tunskxe as the household saint of the Samaya line.** The family that kept his memory when the rest of the clan did not. He would be the saint the grandmothers kept alive after nobody else prayed to him. No grandmother is named here, because the vault names none.
-3. **Yoko'fya as a newer devotion, brought by Sänrri.** Hers would be the saint of people who have stopped daring to ask for anything, spoken to quietly at the edge of the Lake. The idea that wanting something good is allowed is my paraphrase of the ruled hope teaching, not words anyone has ruled she said. I described her in chat as small and tired. That describes a look and a mood that no ruling gives her, so drop it.
+3. **Yoko'fya as a newer devotion, brought by Sänrri.** Hers would be the saint of people who have stopped daring to ask for anything, spoken to quietly at the edge of the Lake. The source is Sänrri's account in [[I Am Sänrri]] (the Overcompensate scene, in Spanish): "Yoko'fya era pequeña, y dulce, y estaba muy cansada. Me dijo que desear cosas buenas está permitido. Incluso ahora. Incluso después de todo." So small, sweet, tired, and the line about wanting good things being allowed, all come from that scene. The scene is Sänrri's telling to Kaymi, not a ruled design of her body.
 4. **A folk custom, not clan doctrine.** Something nobody ordered. [['Ipxerey]] finds it tender. That reaction is mine, not hers on record.
 5. **Parallels.** Tunskxe as Finwë, first king of the Noldor, with the living Samaya as his line. Yoko'fya as Elbereth, the name said in the dark when afraid. One flaw to know about: Elbereth is Varda, a Vala and not a mortal, so she fits what the prayer does, not what the saint was. Eyfuwen's note shows a warm, jovial man, so the chat joke of an "insufferable descendant" does not fit him and should not be used.
 6. **The saint can be scolded.** A beat for later, only if Millie asks for a scene. [[Tsa'rawm]] leaves a piece of fruit for Tunskxe before a hunt, catches nothing, and comes back for the fruit. [[Lì'may]] (three) wants to know whether the saint was going to eat it. Any line of hers must avoid contractions, and the fruit echoes the fruit joke in the Rängay proposals.
@@ -40,7 +40,7 @@ In her words: "nuestros Torquemacto tal vez sí sean santos de alguna manera. Co
 
 - **Answering.** Nothing in the vault says the saints hear or help. Keeping devotion a belief, never confirmed in the story, stays inside "ancestors choose" and the ruling that the heroes do not return.
 - **Samaya standing.** Calling Tunskxe a household saint of the Samaya must read as kinship and memory. It cannot read as rank, which the 2026-11-12 ruling closed.
-- **Sänrri's secrets.** Devotional images, songs and body paint cannot use the spiral eyes or the golden eyes. No portrait of either is possible while their looks stay unruled.
+- **Sänrri's secrets.** Devotional images, songs and body paint cannot use the spiral eyes or the golden eyes. No portrait of either is possible while their looks stay unruled beyond that scene.
 - **Yoko'fya and Txomì.** A devotion to Yoko'fya sits oddly beside the Mangkwan founder being her mate and the Mangkwan fire doctrine. Open.
 
 ## Open questions for Millie
