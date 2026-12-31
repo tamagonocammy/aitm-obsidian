@@ -15,6 +15,7 @@ date: "2026-12-31"
 - Her conclusion: the ancient Toruk Makto ([[Astikasya]] lore: Tunskxe and Yoko'fya) may be saints of a kind, like the High Kings of the Noldor.
 
 In her words: "nuestros Torquemacto tal vez sí sean santos de alguna manera. Como, no sé, como los altos reyes de los Noldor."
+- **Her answer on who the saints belong to (2026-12-31):** they are the whole clan's. Yoko'fya (Madoka) is the one pregnant women call on, and one devout follower of hers is [[Syulang]] (Ikuyo). In her words: "son de todo el clan, y a Madoka la llaman las mujeres embarazas, sobretodo una devota de ella es Ikuyo." Syulang bore Netezu, Mìrì and Mìyo (Rulings Log, 2026-11-21). This replaces my suggestion below that Tunskxe belongs only to the Samaya line and Yoko'fya only to those who follow Sänrri.
 
 ## What the vault already says (checked against the current files)
 
@@ -45,7 +46,7 @@ In her words: "nuestros Torquemacto tal vez sí sean santos de alguna manera. Co
 
 ## Open questions for Millie
 
-- [ ] Are the saints a belief of the whole clan, or only the Samaya line for Tunskxe and the people who follow Sänrri for Yoko'fya?
+- [x] Whole clan or one line? **Millie, 2026-12-31:** the whole clan. Still open: whether Tunskxe has a calling of his own like Yoko'fya's.
 - [ ] Do other Na'vi, beyond these two, have saints, or is this an Astikasya habit?
 - [ ] Na'vi words: the project lexicon lists *aho* (to pray), *saho* (prayer) and *tìaho* (prayer in general). It has no word for "saint" (I searched it for saint, holy, worship and pray), so none is used or invented here; the idea is described in English. Millie confirms any Na'vi term.
 - [ ] Which other ancestors might the clan hold dear in the same way, if any?
