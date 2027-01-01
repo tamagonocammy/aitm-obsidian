@@ -3,6 +3,8 @@ type: "meta"
 ---
 # AITM vault checkpoint
 
+**2027-01-01, Claude project thread (Bogotá), writer at Millie's instruction:** filed two `_inbox` proposals from the Ave Mujica film *prima aurora* (released 2026-10-16): `2026-12-06 Prima Aurora - The Ave Mujica Film and the Scattered Ashes.md` (what the film shows, with sources and the official relationship chart; tripwire check; proposals for the flashback arc and for the present-day Falls, with Nì'syu the first to know Syayvi's decision per the chart) and the scene draft `2026-12-06 The Ninth Spear's Partner.md` (Nì'syu with the Nine). No script or subtitle file was found. Canon check: 0 errors on both; the review items are false positives from the notes' own commentary. No existing lore note, the Rulings Log or the arc note was touched. Once Millie rules, the pieces go into the notes they belong to per the integrate-don't-multiply rule.
+
 **2026-12-26 (later still), Claude project thread (Bogotá), writer at Millie's instruction:** updated the name-joke bullets: Miyo is the "beautiful" kanji then 代 (read as 美代, first character my reading) and Muri is hiragana (むり). Canon check run. Claude was the writer.
 
 **2026-12-26 (later), Claude project thread (Bogotá), writer at Millie's instruction ("yeah!!!"):** added a dated Notes bullet on the source-name joke to `10 Characters/Mìyo.md` (Kuruyo / Ikuyo / Miyo) and `10 Characters/Mìrì.md` (Hitori / Futari / Muri). Kita Kuruyo as Kita Ikuyo's mother checked on the pixiv encyclopedia. Meanings marked as my reading of the sounds; no kanji for Miyo or Muri. Canon check run. Claude was the writer.
