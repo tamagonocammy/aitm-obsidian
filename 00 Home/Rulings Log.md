@@ -469,3 +469,11 @@ Millie's statements in chat on 2026-12-01, logged with her yes on 2026-12-04.
 - Rängay's feeling toward [[Syayvi]] is peace on the surface with envy underneath. She believes she is over it until Syayvi does something easy in front of her. Millie chose this option (C) on a decision card, after a fan essay on Taki and Sakiko prompted the question. The essay is a fan's reading and was not checked against the show.
 - Before this, no note said anything about Rängay and Syayvi. How Syayvi and the Lost Cohort met stays open.
 - Still proposals: seven related ideas and a first-try-melody scene, filed in `_inbox/2026-12-23 Rängay Essay Proposals.md`.
+
+## Ruled on 2027-01-02: Syayvi and Sänrri before the exile
+
+Millie's statement in chat, 2027-01-02.
+
+- [[Syayvi]] and [[Sänrri]] were friends before the exile.
+- Syayvi was one of the Na'vi who found Sänrri.
+- Not yet applied: the Prologue still places the exile before the main story, and Syayvi's and Sänrri's notes do not yet say this. Whether the exile came before or after Sänrri and Kaymi bonded is open. The notes that this touches are listed in `_inbox/2027-01-02 Nì'syu Taught Sänrri to Sing.md`.

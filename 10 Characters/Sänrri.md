@@ -116,6 +116,10 @@ Options 1 and 2 are grammatical but not attested idioms.
 
 Source: project draft `2026-11-30-sanrri-epithets-proposal.md` (words checked live on Reykunyu 2026-11-30).
 
+### Who taught her that a feeling can be sung (proposal, 2027-01-02)
+
+From the official MyGO!!!!! chart arrow Tomori to Uika: Nì'syu is the one who showed Sänrri a feeling can be handed over in a song. Three options, with the captivity in Scaled and Icy recommended, and nothing ruled: `_inbox/2027-01-02 Nì'syu Taught Sänrri to Sing.md`. Her voice already existed, so the teaching is permission and not skill.
+
 ## Appears in
 
 ```base
