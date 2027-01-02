@@ -75,6 +75,10 @@ Rules and exceptions: [[Na'vi Name Case Forms]]
 
 Source: `_inbox/2026-12-03 Sìlpey (Hazuki Togawa) Character Proposal.md`. Open: birth date and a newborn naming custom.
 
+### Taught Sänrri to sing her feelings (proposal, 2027-01-02)
+
+From the official chart arrow Tomori to Uika: Nì'syu, who lets her own feelings out only in song, is the one who taught Sänrri that a feeling can be handed over in a song. Recommended setting: the Mangkwan captivity, with the name already taken. Option 2 would put her first meeting with Sänrri before the twin's death, which risks "only Syayvi knows." Nothing ruled: `_inbox/2027-01-02 Nì'syu Taught Sänrri to Sing.md`.
+
 ## Appears in
 
 ```base
