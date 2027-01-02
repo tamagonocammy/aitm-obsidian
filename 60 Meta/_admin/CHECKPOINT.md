@@ -3,7 +3,7 @@ type: "meta"
 ---
 # AITM vault checkpoint
 
-**2027-01-02, Claude project thread (Bogotá), writer at Millie's instruction ("heck y yeah"):** added the proposal `_inbox/2027-01-02 Nì'syu Taught Sänrri to Sing.md` (three options, nothing ruled) and a short dated pointer under Proposals (not canon) in `10 Characters/Sänrri.md` and `10 Characters/Nì'syu.md`. Canon check run on the proposal: 0 errors, 4 review items, all false positives (it discusses human writing). Claude was the writer.
+**2027-01-02, Claude project thread (Bogotá), writer at Millie's instruction ("heck y yeah"):** added the proposal `_inbox/2027-01-02 Nì'syu Taught Sänrri to Sing.md` (three options, nothing ruled) and a short dated pointer under Proposals (not canon) in `10 Characters/Sänrri.md` and `10 Characters/Nì'syu.md`. Canon check run on the proposal: 0 errors, 4 review items, all false positives (it discusses human writing). Later the same day, added the Rulings Log entry "Ruled on 2027-01-02: Syayvi and Sänrri before the exile" (Millie's line only; Prologue and character notes not yet changed). Claude was the writer.
 
 **2026-12-26 (later still), Claude project thread (Bogotá), writer at Millie's instruction:** updated the name-joke bullets: Miyo is the "beautiful" kanji then 代 (read as 美代, first character my reading) and Muri is hiragana (むり). Canon check run. Claude was the writer.
 
